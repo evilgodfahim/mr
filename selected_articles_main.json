@@ -164084,5 +164084,563 @@
     "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
     "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/11/28/ganges_treaty.jpg",
     "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.dhakatribune.com/bangladesh/426102/bb-suspends-over-1.5-lakh-mfs-accounts-most",
+    "title": "BB suspends over 1.5 lakh MFS accounts, most registered in Gopalganj",
+    "link": "https://www.dhakatribune.com/bangladesh/426102/bb-suspends-over-1.5-lakh-mfs-accounts-most",
+    "description": "<b>Importance:</b> 36.0 | <b>Covered by:</b> 3 feeds | <b>Reputation:</b> 12.0<br /><br /><b>Matched titles:</b><br />- <a href=\"https://www.tbsnews.net/economy/banking/over-1-lakh-mfs-accounts-closed-including-those-opened-gopalganj-over-suspicious\">Over 1 lakh MFS accounts suspended, including those opened in Gopalganj, over suspicious transactions: BB</a><br />- <a href=\"https://today.thefinancialexpress.com.bd/last-page/170000-mfs-accounts-suspended-in-gopalganj-1795973382\">170,000 MFS accounts  suspended in Gopalganj</a>",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.dhakatribune.com/bangladesh/foreign-affairs/426074/bangladesh-pakistan-sign-5-year-mou-to-boost",
+    "title": "Bangladesh, Pakistan sign 5-year MoU to boost essential commodities trade",
+    "link": "https://www.dhakatribune.com/bangladesh/foreign-affairs/426074/bangladesh-pakistan-sign-5-year-mou-to-boost",
+    "description": "<b>Importance:</b> 33.7 | <b>Covered by:</b> 3 feeds | <b>Reputation:</b> 7.3<br /><br /><b>Matched titles:</b><br />- <a href=\"https://www.daily-sun.com/diplomacy/911989/bangladesh-pakistan-sign-five-year-deal-to-boost-essential-goods-trade\">Bangladesh, Pakistan sign five-year deal to boost essential goods trade</a><br />- <a href=\"https://en.prothomalo.com/business/local/aazex771gl\">Bangladesh signs 5-year trade deal with Pakistan to import rice, onions, potatoes, oil</a>",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/trade/edible-oil-imports-gain-pace-as-palm-oil-shipments-surge",
+    "title": "Edible oil imports gain pace as palm oil shipments surge",
+    "link": "https://thefinancialexpress.com.bd/trade/edible-oil-imports-gain-pace-as-palm-oil-shipments-surge",
+    "description": "<b>Importance:</b> 23.8 | <b>Covered by:</b> 2 feeds | <b>Reputation:</b> 7.5",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.dhakatribune.com/business/banks/426042/tk47-of-every-tk100-default-loan-at-risk",
+    "title": "Tk47 of every Tk100 default loan at risk",
+    "link": "https://www.dhakatribune.com/business/banks/426042/tk47-of-every-tk100-default-loan-at-risk",
+    "description": "<b>Importance:</b> 16.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 13.0",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.dhakatribune.com/business/426043/agricultural-exports-rise-26.5%25",
+    "title": "Agricultural exports rise 26.5%",
+    "link": "https://www.dhakatribune.com/business/426043/agricultural-exports-rise-26.5%25",
+    "description": "<b>Importance:</b> 16.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 13.0",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.dhakatribune.com/business/426041/govt-unveils-incentive-for-bringing-in-foreign",
+    "title": "Govt unveils incentive for bringing in foreign investment",
+    "link": "https://www.dhakatribune.com/business/426041/govt-unveils-incentive-for-bringing-in-foreign",
+    "description": "<b>Importance:</b> 16.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 13.0",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/icb-plans-tk200cr-push-revive-beximcos-stalled-korotoa-solar-repay-sukuk-investors-1618056",
+    "title": "ICB plans Tk200cr push to revive Beximco’s stalled Korotoa Solar to repay sukuk investors",
+    "link": "https://www.tbsnews.net/economy/icb-plans-tk200cr-push-revive-beximcos-stalled-korotoa-solar-repay-sukuk-investors-1618056",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/energy/unused-coal-plant-land-could-generate-5461mw-solar-power-bangladesh-study-1617651",
+    "title": "Unused coal plant land could generate 5,461MW of solar power in Bangladesh: Study",
+    "link": "https://www.tbsnews.net/economy/energy/unused-coal-plant-land-could-generate-5461mw-solar-power-bangladesh-study-1617651",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/tcb-signs-five-year-mou-pakistans-tcp-stabilise-essential-commodity-market-1617246",
+    "title": "TCB signs five-year MoU with Pakistan's TCP to stabilise essential commodity market",
+    "link": "https://www.tbsnews.net/economy/tcb-signs-five-year-mou-pakistans-tcp-stabilise-essential-commodity-market-1617246",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/middle-east/pakistan-deploys-troops-saudi-arabia-army-says-1617456",
+    "title": "Pakistan deploys troops in Saudi Arabia, army says",
+    "link": "https://www.tbsnews.net/worldbiz/middle-east/pakistan-deploys-troops-saudi-arabia-army-says-1617456",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/world/south-asia/myanmar-opposition-groups-say-over-70-killed-military-airstrikes-1617356",
+    "title": "Myanmar opposition groups say over 70 killed in military airstrikes",
+    "link": "https://www.tbsnews.net/world/south-asia/myanmar-opposition-groups-say-over-70-killed-military-airstrikes-1617356",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+    "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+    "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+    "title": "Kim Jong Un to visit China, says state media",
+    "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/asia/explainer-rodrigo-dutertes-icc-trial-what-know-1617581",
+    "title": "Rodrigo Duterte's ICC trial: What to know",
+    "link": "https://www.tbsnews.net/worldbiz/asia/explainer-rodrigo-dutertes-icc-trial-what-know-1617581",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+    "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+    "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+    "title": "Pedro Sanchez concedes defeat in Spanish election",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+    "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+    "link": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/taiwan-votes-to-scrap-nuclear-free-policy-reopening-door-to-nuclear-power/201527",
+    "title": "Taiwan votes to scrap nuclear-free policy, reopening door to nuclear power",
+    "link": "https://unb.com.bd/category/World/taiwan-votes-to-scrap-nuclear-free-policy-reopening-door-to-nuclear-power/201527",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/russian-strikes-kill-3-in-ukraine-as-moscow-reports-downing-over-1000-drones/201551",
+    "title": "Russian strikes kill 3 in Ukraine as Moscow reports downing over 1,000 drones",
+    "link": "https://unb.com.bd/category/World/russian-strikes-kill-3-in-ukraine-as-moscow-reports-downing-over-1000-drones/201551",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-two-tankers-hit-naval-mines-strait-hormuz",
+    "title": "Iran says two tankers hit naval mines in Strait of Hormuz",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-two-tankers-hit-naval-mines-strait-hormuz",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/sayeed-khokon-placed-2-day-remand-third-time-july-uprising-murder-case-1617511",
+    "title": "Sayeed Khokon placed on 2-day remand for third time in July Uprising murder case",
+    "link": "https://www.tbsnews.net/bangladesh/sayeed-khokon-placed-2-day-remand-third-time-july-uprising-murder-case-1617511",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/foreign-policy/uae-invites-pm-tarique-attend-world-governments-summit-february-1617436",
+    "title": "UAE invites PM Tarique to attend World Governments Summit in February",
+    "link": "https://www.tbsnews.net/foreign-policy/uae-invites-pm-tarique-attend-world-governments-summit-february-1617436",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/banking/over-1-lakh-mfs-accounts-closed-including-those-opened-gopalganj-over-suspicious",
+    "title": "Over 1 lakh MFS accounts suspended, including those opened in Gopalganj, over suspicious transactions: BB",
+    "link": "https://www.tbsnews.net/economy/banking/over-1-lakh-mfs-accounts-closed-including-those-opened-gopalganj-over-suspicious",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/health/men-account-85-bangladeshs-2305-new-hiv-cases-1617331",
+    "title": "Men account for 85% of Bangladesh’s 2,305 new HIV cases",
+    "link": "https://www.tbsnews.net/bangladesh/health/men-account-85-bangladeshs-2305-new-hiv-cases-1617331",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/banned-awami-leagues-blockade-dhaka-ctg-highway-cumilla-leads-vandalism-arson-1617086",
+    "title": "Banned Awami League's blockade on Dhaka-Ctg highway in Cumilla leads to vandalism, arson",
+    "link": "https://www.tbsnews.net/bangladesh/banned-awami-leagues-blockade-dhaka-ctg-highway-cumilla-leads-vandalism-arson-1617086",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+    "title": "Saudi-led coalition strikes Houthi targets in Yemen",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/opec-puts-off-contentious-production-capacity-decision-101795974508117.html",
+    "title": "OPEC puts off contentious production capacity decision",
+    "link": "https://www.hindustantimes.com/world-news/opec-puts-off-contentious-production-capacity-decision-101795974508117.html",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/pakistan-measles-cases-rise-as-who-warns-of-vaccination-gaps/article71756980.ece",
+    "title": "Pakistan measles cases rise as WHO warns of vaccination gaps",
+    "link": "https://www.thehindu.com/news/international/pakistan-measles-cases-rise-as-who-warns-of-vaccination-gaps/article71756980.ece",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/jensen-huang-in-hot-seat-as-us-congress-prepares-to-probe-nvidia-s-china-links-ai-chip-smuggling-allegations-101795942990097.html",
+    "title": "Jensen Huang in hot seat as US Congress prepares to probe Nvidia’s China links, AI chip smuggling allegations",
+    "link": "https://www.hindustantimes.com/world-news/jensen-huang-in-hot-seat-as-us-congress-prepares-to-probe-nvidia-s-china-links-ai-chip-smuggling-allegations-101795942990097.html",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/us-news/opec-to-hold-oil-output-targets-steady-in-q1-2027-amid-iran-war-and-supply-concerns-101795973710571.html",
+    "title": "OPEC+ to hold oil output targets steady in Q1 2027 amid Iran war and supply concerns",
+    "link": "https://www.hindustantimes.com/world-news/us-news/opec-to-hold-oil-output-targets-steady-in-q1-2027-amid-iran-war-and-supply-concerns-101795973710571.html",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/taiwans-ruling-party-secures-decade-best-result-in-local-polls-opposition-retains-taipei-what-it-means-for-china-101795934188347.html",
+    "title": "Taiwan's ruling party secures decade-best result in local polls, opposition retains Taipei: What it means for China",
+    "link": "https://www.hindustantimes.com/world-news/taiwans-ruling-party-secures-decade-best-result-in-local-polls-opposition-retains-taipei-what-it-means-for-china-101795934188347.html",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
+    "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+    "link": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/911672/bangladesh-germany-discuss-strengthening-development-cooperation",
+    "title": "Bangladesh, Germany discuss strengthening development cooperation",
+    "link": "https://www.daily-sun.com/diplomacy/911672/bangladesh-germany-discuss-strengthening-development-cooperation",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+    "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+    "link": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+    "description": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza City on Friday.",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/org/daily_feed.xml"
+  },
+  {
+    "id": "https://www.dawn.com/news/2048045/bangladesh-rescues-317-people-from-malaysia-bound-boat",
+    "title": "Bangladesh rescues 317 people from Malaysia-bound boat",
+    "link": "https://www.dawn.com/news/2048045/bangladesh-rescues-317-people-from-malaysia-bound-boat",
+    "description": "<p>DHAKA: Bangladesh’s coast guard said on Sunday it had rescued 317 people, including Rohingya refugees, from a boat bound for Malaysia and arrested seven suspected human traffickers after intercepting the vessel.</p>\n<p>The operation was launched in Teknaf, near the Myanmar border, after authorities received intelligence about a trafficking network moving people illegally to Malaysia by sea, the coast guard said in a statement.</p>\n<p>“During the operation, a suspicious boat was signalled to stop. However, it ignored the signal and attempted to flee rapidly towards the sea,” it said. The coast guard pursued the vessel and successfully intercepted it off the coast.</p>\n<p>Questioning of the rescued individuals revealed that several trafficking syndicates had been smuggling Bangladeshi and Rohingya nationals to Malaysia. “The syndicates lured these individuals with promises of a better life abroad, high-paying jobs, and low-cost travel,” said the coast guard’s media officer, Lieutenant Commander Suman Al Mukit.</p>\n<p>Bangladesh hosts more than a million Rohingya refugees, most of whom fled a brutal military crackdown in neighbouring Myanmar in 2017. Many live in sprawling camps around Cox’s Bazar, near the Myanmar border, where trafficking gangs prey on refugees seeking work or passage abroad.</p>\n<p>The arrests come days after the International Court of Justice found that Myanmar perpetrated genocide against its mostly Muslim Rohingya minority during the 2017 crackdown.</p>\n<p>The court also ordered refugees be given safe passage home and awarded compensation. Myanmar, which has always denied carrying out a genocide against the Rohingya, has slammed the genocide ruling as unfair.</p>\n<p><em>Published in Dawn, November 30th, 2026</em></p>",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bangladesh/feed.xml",
+    "thumbnail": "https://i.dawn.com/large/2026/11/30083501ebb3d7d.webp",
+    "thumbnail_type": "image/webp"
+  },
+  {
+    "id": "https://www.dawn.com/news/2047883/two-killed-in-bangladesh-clashes-ahead-of-ex-pm-hasinas-avowed-return",
+    "title": "Two killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
+    "link": "https://www.dawn.com/news/2047883/two-killed-in-bangladesh-clashes-ahead-of-ex-pm-hasinas-avowed-return",
+    "description": "<p>Machete-wielding supporters of ousted Bangladeshi leader Sheikh Hasina rallied in her hometown on Sunday ahead of her planned return from exile, while two people were killed in clashes between rival political groups elsewhere in the country.</p>\n<p>Hasina, 79, has <a href=\"https://www.dawn.com/news/2045064\">vowed</a> to return from exile in India in December, despite facing <a href=\"https://www.dawn.com/news/1955627\">a death sentence</a> for crimes against humanity over a deadly crackdown during a 2024 student-led uprising that toppled her government.</p>\n<p>Her former ruling party, the Awami League, whose <a href=\"https://www.dawn.com/news/1910290\">activities are now banned</a>, has called for a two-day nationwide strike to protest against what they call political retribution.</p>\n<p>On Sunday, <em>AFP</em> reporters saw Awami League supporters brandishing machetes, sticks and other weapons as they joined street rallies in Gopalganj, Hasina’s hometown and political stronghold, adding to unrest there in recent weeks.</p>\n<p>Violence involving Awami League activists and supporters of the ruling Bangladesh Nationalist Party (BNP) in another district, Shariatpur, resulted in the death of Ibrahim Sepahi, police said.</p>\n    <figure class=\"media  w-full  sm:w-full  media--  \">\n        <div class=\"media__item  \"><img alt=\"A supporter of the banned Awami League party carries portraits of Bangladesh&rsquo;s first president and founding father Sheikh Mujibur Rahman installed over his motorcycle during unrest over the ousted Bangladeshi prime minister Sheikh Hasina&rsquo;s return, in Gopalganj on November 29, 2026. &mdash; AFP\" height=\"480\" src=\"https://i.dawn.com/large/2026/11/29233648aeff62c.webp\" width=\"800\" /></div>\n        <figcaption class=\"media__caption  \">A supporter of the banned Awami League party carries portraits of Bangladesh’s first president and founding father Sheikh Mujibur Rahman installed over his motorcycle during unrest over the ousted Bangladeshi prime minister Sheikh Hasina’s return, in Gopalganj on November 29, 2026. — AFP</figcaption>\n    </figure>\n<p>“There was an exchange of Molotov cocktails during the clash,” senior police officer Md Zakaria Rahman told <em>AFP</em>, adding that Sepahi died on the way to hospital.</p>\n<p>Local media reports said Sepahi was an activist with the Awami League.</p>\n<p>Similar clashes in the central Madaripur district killed a labourer, local council official Runa Akhter said.</p>\n<p>Rioting was also reported around the key Padma Bridge link connecting the southwest of the country with the capital Dhaka, where rival political groups had gathered overnight.</p>\n<p>They erected barricades and set fire to several shops, roadside stalls and motorcycles, witnesses told <em>AFP</em>. Two people were severely injured, according to local media.</p>\n<p>The southwestern city of Gopalganj has emerged as the focal point of the unrest ahead of Hasina’s anticipated return, with a series of arson attacks and flash processions reported in recent weeks.</p>\n    <figure class=\"media  w-full  sm:w-full  media--  \">\n        <div class=\"media__item  \"><img alt=\"A youth sets ablaze tyres as activists of the banned Awami League party block the Dhaka-Barishal highway during a rally in Madaripur on November 29, 2026. &mdash; AFP\" height=\"480\" src=\"https://i.dawn.com/large/2026/11/292333553d0496a.webp\" width=\"800\" /></div>\n        <figcaption class=\"media__caption  \">A youth sets ablaze tyres as activists of the banned Awami League party block the Dhaka-Barishal highway during a rally in Madaripur on November 29, 2026. — AFP</figcaption>\n    </figure>\n<h2><a class=\"heading-permalink\" href=\"https://evilgodfahim.github.io/bangladesh/feed.xml#just-the-beginning\" id=\"just-the-beginning\" tabindex=\"-1\" title=\"Permalink\"></a>‘Just the beginning’</h2>\n<p>Hamid Gazi, a veteran Awami League member, said party supporters wanted the BNP government, which <a href=\"https://www.dawn.com/news/1972909\">came to power</a> in February, to revoke the ban on its activities.</p>\n<p>“Some 97 per cent of people in Gopalganj are Awami League supporters, yet we voted for the BNP. But the BNP never tried to make peace with us,” Gazi told <em>AFP</em>.</p>\n<p>“My wife and three sons — all five of us — have locked our doors and joined the procession.”</p>\n<p>Awami League was <a href=\"https://www.dawn.com/news/1910911\">banned from contesting</a> the February election.</p>\n<p>Hundreds of extra paramilitary troops have been deployed to contain the unrest in Gopalganj, where shops and other business establishments were mostly shut on Sunday.</p>\n<p>Folk music blared in some areas, alternating between songs lamenting Hasina’s absence and thumping tracks praising the former prime minister who ruled the country for 15 years.</p>\n<p>“The protest programme will continue until our leader returns,” supporter Rois Khan told <em>AFP</em> as he joined one of the processions.</p>\n<p>“This is just the beginning,” said Khan, 47.</p>\n    <figure class=\"media  w-full  sm:w-full  media--  \">\n        <div class=\"media__item  \"><img alt=\"A supporter of the banned Awami League party shouts slogans amid unrest over the ousted Bangladeshi prime minister Sheikh Hasina&rsquo;s return, in Gopalganj on November 29, 2026. &mdash; AFP\" height=\"480\" src=\"https://i.dawn.com/large/2026/11/292338336e500a3.webp\" width=\"800\" /></div>\n        <figcaption class=\"media__caption  \">A supporter of the banned Awami League party shouts slogans amid unrest over the ousted Bangladeshi prime minister Sheikh Hasina’s return, in Gopalganj on November 29, 2026. — AFP</figcaption>\n    </figure>\n<p>Using loudspeakers, Awami League leaders urged protesters not to attack government property.</p>\n<p>The paramilitary Border Guard Bangladesh said it was “performing its duties with the highest level of professionalism, patience and restraint” to ensure “public safety and maintain law and order”.</p>\n<p>Hasina has repeatedly said she wants to return to Bangladesh in December, telling <em>AFP</em> in an email this month that she was “fully aware” she could be hanged. She has said she wants to be back on December 16.</p>",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bangladesh/feed.xml",
+    "thumbnail": "https://i.dawn.com/large/2026/11/292332423b777df.webp",
+    "thumbnail_type": "image/webp"
+  },
+  {
+    "id": "https://indianexpress.com/article/explained/explained-global/sheikh-hasina-return-bangladesh-passport-extradition-explained-10982610/",
+    "title": "Hasina eyes return to Bangladesh: Can Dhaka deny her a passport?",
+    "link": "https://indianexpress.com/article/explained/explained-global/sheikh-hasina-return-bangladesh-passport-extradition-explained-10982610/",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bangladesh/feed.xml",
+    "thumbnail": "https://images.indianexpress.com/2026/11/hasina-bangla-return.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://indianexpress.com/article/explained/explained-global/ganga-water-treaty-india-bangladesh-expiry-farakka-renewal-explained-10982499/",
+    "title": "Ganga Water Treaty: The history & uncertain future of India-Bangladesh water sharing",
+    "link": "https://indianexpress.com/article/explained/explained-global/ganga-water-treaty-india-bangladesh-expiry-farakka-renewal-explained-10982499/",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bangladesh/feed.xml",
+    "thumbnail": "https://images.indianexpress.com/2026/11/ch1827618.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/policy-rate-should-be-cut-7-boost-investment-titumir-1616481",
+    "title": "Policy rate should be cut to 7% to boost investment: Titumir",
+    "link": "https://www.tbsnews.net/bangladesh/policy-rate-should-be-cut-7-boost-investment-titumir-1616481",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/28/935789515_1882325709577919_7592898633880645439_n.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/brotherhood-will-remain-intact-bangladesh-pakistan-move-beyond-past-strengthen-ties-says",
+    "title": "'Brotherhood will remain intact': Bangladesh, Pakistan to move beyond past, strengthen ties, says Speaker Hafiz Uddin",
+    "link": "https://www.tbsnews.net/bangladesh/brotherhood-will-remain-intact-bangladesh-pakistan-move-beyond-past-strengthen-ties-says",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/08/15/speaker_hafiz.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/suspicious-drones-spotted-rangamati-bgb-fires-several-rounds-1616251",
+    "title": "'Suspicious drones' spotted in Rangamati, BGB fires several rounds",
+    "link": "https://www.tbsnews.net/bangladesh/suspicious-drones-spotted-rangamati-bgb-fires-several-rounds-1616251",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/09/8304771.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/politics/bangladesh-considers-moving-icj-sheikh-hasinas-extradition-india-speaker-1616241",
+    "title": "Bangladesh considers moving ICJ for Sheikh Hasina's extradition from India: Speaker",
+    "link": "https://www.tbsnews.net/bangladesh/politics/bangladesh-considers-moving-icj-sheikh-hasinas-extradition-india-speaker-1616241",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/06/21/speaker.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.thedailystar.net/opinion/views/news/bangladesh-must-learn-trade-electricity-not-just-import-it-4334796",
+    "title": "Bangladesh must learn to trade electricity, not just import it",
+    "link": "https://www.thedailystar.net/opinion/views/news/bangladesh-must-learn-trade-electricity-not-just-import-it-4334796",
+    "description": "By Khondaker Golam MoazzemMd Mehadi Hasan Shamim",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://bdnews24.com/bangladesh/e4qedts40g",
+    "title": "Rajshahi power substation attacked again",
+    "link": "https://bdnews24.com/bangladesh/e4qedts40g",
+    "description": "[Bangladesh] Rajshahi power substation attacked again",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://media.assettype.com/bdnews24-english/2026-11-28/shax2r6k/rajshahi_electricity_281126_01.jpg?w=300",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/national/govt-to-distribute-102-billion-in-agri-assistance-among-500000-farmers",
+    "title": "Govt to give 1.02bn agri aid to 500,000 farmers",
+    "link": "https://thefinancialexpress.com.bd/national/govt-to-distribute-102-billion-in-agri-assistance-among-500000-farmers",
+    "description": "Govt to give 1.02bn agri aid to 500,000 farmers",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/national/govt-plans-500-km-expressway-network-in-five-years-aims-to-connect-all-districts",
+    "title": "Govt plans 500 km expressway network in five years",
+    "link": "https://thefinancialexpress.com.bd/national/govt-plans-500-km-expressway-network-in-five-years-aims-to-connect-all-districts",
+    "description": "Govt plans 500 km expressway network in five years",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/sci-tech/openai-countersues-apple-for-stealing-trade-secrets",
+    "title": "OpenAI countersues Apple for stealing trade secrets",
+    "link": "https://thefinancialexpress.com.bd/sci-tech/openai-countersues-apple-for-stealing-trade-secrets",
+    "description": "OpenAI countersues Apple for stealing trade secrets",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/health/uganda-begins-africas-first-trial-of-mrna-vaccine-against-bundibugyo-ebola",
+    "title": "Uganda begins Africa’s first trial of mRNA vaccine against Bundibugyo Ebola",
+    "link": "https://thefinancialexpress.com.bd/health/uganda-begins-africas-first-trial-of-mrna-vaccine-against-bundibugyo-ebola",
+    "description": "Uganda begins Africa’s first trial of mRNA vaccine against Bundibugyo Ebola",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/world/911820/pakistan-picks-moazam-ali-for-key-diplomatic-post-in-india",
+    "title": "Pakistan picks Moazam Ali for key diplomatic post in India",
+    "link": "https://www.daily-sun.com/world/911820/pakistan-picks-moazam-ali-for-key-diplomatic-post-in-india",
+    "description": "Pakistan has decided to appoint Moazam Ali as its new Chargé d’Affaires in India, ARY News reported, citing sources.",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/11/28/medium/For-News-(1)-6b0aa801b3b3f.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/bangladesh/911802/petrol-bomb-attack-on-rajshahi-power-substation-transformer-catches-fire",
+    "title": "Petrol bomb attack on Rajshahi power substation, transformer catches fire",
+    "link": "https://www.daily-sun.com/bangladesh/911802/petrol-bomb-attack-on-rajshahi-power-substation-transformer-catches-fire",
+    "description": "A group of eight to 10 people attacked the facility, hurling petrol bombs and firing shots",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/11/28/medium/Petrol-bomb-attack-on-Rajshahi-power-substation,-transformer-catches-fire-6b0a7b696ebcc.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/world/911800/russia-moves-closer-to-pakistan-raising-concerns-in-india",
+    "title": "Russia moves closer to Pakistan, raising concerns in India",
+    "link": "https://www.daily-sun.com/world/911800/russia-moves-closer-to-pakistan-raising-concerns-in-india",
+    "description": "Moscow has expressed particular interest in assisting Pakistan in space and satellite technology",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/11/28/medium/Russia-Moves-to-Strengthen-Ties-with-Pakistan-6b0a74296792a.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "435265aa4ba9505eafc55b0e90659e4a",
+    "title": "Jamaat chief accuses govt of reneging on July Charter pledge",
+    "link": "https://en.bonikbarta.com/bangladesh/2E97s7yUBqVlZ9vC/",
+    "description": "Speaking at a party meeting in Dhaka, Shafiqur said Jamaat will not abandon its movement to implement the verdict.",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "6007f303f09bc2ad29472906f1614f28",
+    "title": "Bajus raises 22-carat gold price to BDT 201,554",
+    "link": "https://en.bonikbarta.com/business/Qcd471183IPGF8D4/",
+    "description": "The latest increase takes the price of 22-carat gold above BDT 200,000 a bhori, including VAT.",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/ec-hold-dialogue-55-political-parties-ensure-fair-polls-1616876",
+    "title": "EC to hold three-day dialogue with 55 political parties from Sunday",
+    "link": "https://www.tbsnews.net/bangladesh/ec-hold-dialogue-55-political-parties-ensure-fair-polls-1616876",
+    "description": "The EC will hold talks with 18 parties on 29 November, 19 on 30 November and another 18 on 1 December.",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/11/23/image-449051-1795413474.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://daily-sun.com/business/911706/global-fashion-brands-shift-orders-from-bangladesh-to-india-amid-unrest",
+    "title": "Global brands shift hundreds of millions in orders from Bangladesh to India",
+    "link": "https://daily-sun.com/business/911706/global-fashion-brands-shift-orders-from-bangladesh-to-india-amid-unrest",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/911863/govt-aims-to-bring-inflation-down-to-6-finance-minister",
+    "title": "Govt aims to bring inflation down to 6%: Finance minister",
+    "link": "https://www.daily-sun.com/business/911863/govt-aims-to-bring-inflation-down-to-6-finance-minister",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.dhakatribune.com/bangladesh/health/426002/shock-syndrome-behind-36%25-of-dengue-deaths",
+    "title": "Dengue death toll hits 530, shock syndrome a major killer",
+    "link": "https://www.dhakatribune.com/bangladesh/health/426002/shock-syndrome-behind-36%25-of-dengue-deaths",
+    "description": "Dengue shock syndrome was identified in 36% of reviewed dengue fatalities this year, making it the most common severe complication among patients who died, according to an analysis by the Institute of Epidemiology, Disease Control and Research (IEDCR).\n\nThe findings come as Bangladesh's dengue death toll reached 530 by 8am on Saturday, exceeding the 413 deaths recorded throughout last year. A total of 179,708 patients have been hospitalised since January, according to the Directorate General of Health Services (DGHS).\n\nThe monthly death toll rose from 13 in June to 36 in July and 43 in August, before surging to 148 in September and 174 in October. Another 111 people died in the first 28 days of November, indicating that fatalities have remained high even after the monsoon season.\n\nThe IEDCR reviewed 119 dengue deaths recorded between the beginning of the year and mid-November. It found that 36% of the patients had dengue shock syndrome when admitted to hospital, while 26% had expanded dengue syndrome, 17% dengue haemorrhagic fever and 18% dengue fever.\n\nIn shock syndrome, plasma leaks from blood vessels, causing blood pressure to fall and reducing blood flow to vital organs. Without prompt treatment and close monitoring, the condition can lead to organ failure and death.\n\nIEDCR Director Professor Dr Kazi Ahmed Zaki said patients with shock syndrome could deteriorate rapidly and required more than fluid replacement, including intensive monitoring and other necessary treatment.\n\nThe danger was illustrated by the death of 15-year-old Jannat, who was admitted to Mugda Medical College Hospital with a high fever on November 23. Her condition worsened as she developed vomiting, bleeding and fluid accumulation in her abdomen. Doctors later told her family that she had died from dengue shock syndrome.\n\nAnother victim, 60-year-old Ruhul Amin of Khulna, died in September after his blood pressure dropped sharply and he was placed on life support. His family said doctors identified shock syndrome as the cause of death.\n\nPublic health expert Dr Mushtaq Hossain said this year's patients were showing signs of internal bleeding and plasma leakage, sometimes without visible external bleeding. This could make it difficult for families to recognise the severity of the illness.\n\nThe IEDCR review found that patients took an average of three days to reach hospital after symptoms appeared. Of 83 patients for whom data were available, 56 — or 68% — sought treatment more than three days after symptoms began.\n\nThe review also found that 35% had taken painkillers, 33% antibiotics and 8% steroids before hospitalisation. Experts cautioned against taking such medicines without medical advice.\n\nPatients' conditions can worsen even as their fever subsides, experts warned. Severe abdominal pain, repeated vomiting, extreme weakness, restlessness, breathing difficulties, bleeding or reduced urination require urgent medical attention.\n\nThe review found that patients who died spent an average of only two days in hospital. Of 113 cases with available data, 43 — or 38% — died on the day of admission or the following day.\n\nIt also identified possible gaps in treatment, including delays or errors in disease classification, inadequate or late fluid administration and delays in blood transfusion in some cases.\n\nExperts stressed the need for early diagnosis, close monitoring and timely referral of critically ill patients to appropriate facilities.\n\nThe IEDCR review also found that women accounted for a slightly higher proportion of dengue deaths than men. Of the 117 cases with gender data, 52% were women and 48% men.\n\nMeanwhile, among 89 cases with residential information, 55% were from rural areas and 45% from urban areas.\n\nExperts said the growing spread of dengue in rural areas was making the situation more challenging. Limited mosquito control measures, delays in diagnosis and inadequate access to advanced treatment facilities for critically ill patients in these areas could increase the risk of deaths.\n\nDGHS Director (Disease Control) Professor Dr Md Halimur Rashid said the risk did not end when a patient's fever subsided and urged families to seek hospital care if warning signs appeared. He said treatment facilities were available from upazila to divisional and national levels.",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://ecdn.dhakatribune.net/contents/uploads/media/2026/09/19/958cfbf205e63e7c775081d4e1ddadc2-6aae7a0138572.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://www.dhakatribune.com/bangladesh/power-energy/426001/bangladesh-risks-26bn-annual-lng-bill-under-20bn",
+    "title": "Bangladesh risks $26bn annual LNG bill under $20bn fossil fuel expansion plan",
+    "link": "https://www.dhakatribune.com/bangladesh/power-energy/426001/bangladesh-risks-26bn-annual-lng-bill-under-20bn",
+    "description": "Bangladesh could face up to $25.8 billion in annual liquefied natural gas (LNG) import costs under a proposed $20 billion fossil fuel expansion plan in Chittagong, raising concerns over energy security, economic stability, public health and climate risks, according to a new report.\n\nThe report, jointly published by Market Forces, Waterkeepers Bangladesh and Dhoritri Rokhhay Amra (DHORA), warns that the Moheshkhali-Matarbari Integrated Infrastructure Development Initiative (MIDI) could lock the country into decades of dependence on expensive imported gas.\n\nTitled LNG’s Last Ditch: The MIDI Master Plan for Bangladesh, the report estimates that the proposed infrastructure would require $20 billion, including $19 billion for gas-fired power plants and $1 billion for a land-based LNG terminal.\n\nAccording to Market Forces, annual LNG import costs could reach $25.8 billion if forecast average prices for 2027 persist under long-term import arrangements beyond the 2030s. Even under a lower-price scenario, the bill could reach $7 billion annually.\n\nThe report warns that rising fuel costs could increase electricity prices, put pressure on manufacturing industries and expose Bangladesh to international market volatility.\n\nMunira Chowdhury, Asia Energy Transition Director at Market Forces and an author of the report, said Japanese companies and interests were pushing Bangladesh towards dangerous dependence on imported LNG.\n\n“Japanese companies and interests are coercing Bangladesh into a last-ditch dangerous dependence on liquefied natural gas, risking the lives of millions of people and a safe climate,” she said.\n\n“Locking in new, expensive fossil fuels places Bangladesh in double jeopardy: thousands already die from toxic pollution, and the soaring costs of imported gas are battering the manufacturing sector, costing livelihoods and hundreds of millions of dollars in lost production,” she added.\n\nThe MIDI master plan, designed by the Japan International Cooperation Agency (JICA), proposes around 13GW of new LNG-fired power generation in the Chittagong region, alongside a land-based LNG terminal with a capacity of 1,000 million cubic feet per day.\n\nMarket Forces estimates that the proposed fossil fuel power plants could generate more than one billion tons of greenhouse gas emissions over their operational lifetimes, exceeding ten times Bangladesh's current fossil fuel emissions.\n\nThe report warns that additional emissions, air pollution and potential LNG supply disruptions could threaten public health, climate resilience and the country's export-oriented industries.\n\nThe report highlights the vulnerability of Bangladesh's readymade garment sector to energy price shocks and climate-related disruptions, as international brands increasingly strengthen their environmental commitments.\n\nIt also points to calls for brands, including Uniqlo, to support renewable energy, battery storage and electrification in Bangladesh's garment industry.\n\nSharif Jamil, coordinator of Waterkeepers Bangladesh and member secretary of DHORA, said the proposed investment could deepen environmental and economic risks.\n\n“Pouring US$20 billion into new gas infrastructure under the MIDI master plan would lock Bangladesh into severe air pollution, mangrove destruction, debt and energy price shocks that directly impact our garment industries,” he said.\n\n“Instead of funding outdated fossil fuel assets, international financiers must back our 2030 renewable targets to secure genuine grid resilience.”\n\nThe report also draws attention to the 1,200MW Matarbari 1 coal-fired power plant, an approximately $6 billion Japan-backed project involving JICA and Japanese companies, including Sumitomo Corporation, Toshiba and IHI.\n\nJICA signed its first loan agreement in 2014, with further commitments between 2014 and 2021. The plant began operating in 2024, and JICA provided an additional $381 million loan in 2025.\n\nAccording to the report, more than 20,000 salt farmers, fisherfolk and other local producers lost their livelihoods during construction. It also raises concerns over displacement, river damage, pollution, debt and corruption allegations.\n\nThe report estimates Bangladesh has the potential to develop up to 240GW of solar power and 30GW of onshore wind capacity.\n\nThe government has set a target of 10GW of renewable energy by 2030 and introduced incentives, including a zero per cent tax rate for the solar power sector until 2035 and zero-duty benefits on solar component imports.\n\nMunira Chowdhury said Bangladesh needed affordable renewable energy and cleaner air rather than greater dependence on imported gas.\n\n“Bangladeshi people need affordable renewable energy and cleaner air, rather than gas power making our pollution deadlier and climate disasters more dangerous,” she said.\n\nShe urged Japanese companies, including JERA, Sumitomo and Itochu Corporation, to invest in solar and wind energy to support a safer and more secure economy for Bangladesh.\n\nThe report calls for greater investment in renewable energy, battery storage and grid modernisation, warning that decisions on new fossil fuel infrastructure could shape Bangladesh's energy security, industrial competitiveness and climate resilience for decades.",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://ecdn.dhakatribune.net/contents/uploads/media/2026/11/28/55c7f4b593151622181c6e2b178dceb1-6b0ad26f2b898.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/trade/barta-to-reduce-trade-costs-simplify-transactions-bb-governor",
+    "title": "BARTA to reduce trade costs, simplify transactions: BB Governor",
+    "link": "https://thefinancialexpress.com.bd/trade/barta-to-reduce-trade-costs-simplify-transactions-bb-governor",
+    "description": "BARTA to reduce trade costs, simplify transactions: BB Governor",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/bangladesh/controlling-inflation-remains-govts-top-economic-policy-priority-finance-minister",
+    "title": "Controlling inflation remains govt’s top economic policy priority: Finance minister",
+    "link": "https://thefinancialexpress.com.bd/bangladesh/controlling-inflation-remains-govts-top-economic-policy-priority-finance-minister",
+    "description": "Controlling inflation remains govt’s top economic policy priority: Finance minister",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/first-page/nbr-in-predicament-with-higher-revenue-target-smaller-manpower-1795889776",
+    "title": "NBR in predicament with higher revenue target, smaller manpower",
+    "link": "https://today.thefinancialexpress.com.bd/first-page/nbr-in-predicament-with-higher-revenue-target-smaller-manpower-1795889776",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://today.thefinancialexpress.com.bd/uploads/1795889776.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/politics-policies/jamaat-chief-urges-govt-to-implement-referendum-verdict-1795890311",
+    "title": "Jamaat chief urges govt to implement referendum verdict",
+    "link": "https://today.thefinancialexpress.com.bd/politics-policies/jamaat-chief-urges-govt-to-implement-referendum-verdict-1795890311",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://today.thefinancialexpress.com.bd/uploads/1795890311.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/politics-policies/120-bgb-platoons-deployed-in-dhaka-six-other-districts-1795890354",
+    "title": "120 BGB platoons deployed in Dhaka, six other districts",
+    "link": "https://today.thefinancialexpress.com.bd/politics-policies/120-bgb-platoons-deployed-in-dhaka-six-other-districts-1795890354",
+    "description": "A total of 120 platoons of Border Guard Bangladesh (BGB)...",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/last-page/president-for-transparency-in-financial-sector-to-restore-investor-confidence-1795890837",
+    "title": "President for transparency in financial sector to restore investor confidence",
+    "link": "https://today.thefinancialexpress.com.bd/last-page/president-for-transparency-in-financial-sector-to-restore-investor-confidence-1795890837",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://today.thefinancialexpress.com.bd/uploads/1795890837.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/last-page/banking-sector-needs-accountability-legal-safeguards-to-restore-public-trust-1795890919",
+    "title": "Banking sector needs ‘accountability, legal safeguards to restore public trust’",
+    "link": "https://today.thefinancialexpress.com.bd/last-page/banking-sector-needs-accountability-legal-safeguards-to-restore-public-trust-1795890919",
+    "description": "",
+    "published": "Mon, 30 Nov 2026 15:01:28 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://today.thefinancialexpress.com.bd/uploads/1795890919.jpg",
+    "thumbnail_type": "image/jpeg"
   }
 ]
