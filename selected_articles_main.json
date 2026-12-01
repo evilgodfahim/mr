@@ -164642,5 +164642,581 @@
     "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
     "thumbnail": "https://today.thefinancialexpress.com.bd/uploads/1795890919.jpg",
     "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.dhakatribune.com/bangladesh/power-energy/426249/final-uranium-shipment-reaches-rooppur-securing",
+    "title": "Final uranium shipment reaches Rooppur, securing two-year fuel supply",
+    "link": "https://www.dhakatribune.com/bangladesh/power-energy/426249/final-uranium-shipment-reaches-rooppur-securing",
+    "description": "<b>Importance:</b> 26.2 | <b>Covered by:</b> 2 feeds | <b>Reputation:</b> 12.5<br /><br /><b>Matched titles:</b><br />- <a href=\"https://www.tbsnews.net/economy/energy/rooppur-n-plant-secures-two-years-fuel-supply-both-units-1619296\">Rooppur receives final uranium shipment, secures 2 years' fuel for both units</a>",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/trade/banks-asked-to-conduct-inland-lc-transactions-thru-barta",
+    "title": "Banks asked to conduct inland LC transactions thru BARTA",
+    "link": "https://thefinancialexpress.com.bd/trade/banks-asked-to-conduct-inland-lc-transactions-thru-barta",
+    "description": "<b>Importance:</b> 23.8 | <b>Covered by:</b> 2 feeds | <b>Reputation:</b> 7.5<br /><br /><b>Matched titles:</b><br />- <a href=\"https://unb.com.bd/category/Business/bb-asks-banks-to-conduct-inland-lc-transactions-through-barta/201662\">BB asks banks to conduct inland LC transactions through BARTA</a>",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.dhakatribune.com/bangladesh/426027/btma-moves-to-revise-textile-workers%E2%80%99-minimum",
+    "title": "BTMA moves to revise textile workers’ minimum wages",
+    "link": "https://www.dhakatribune.com/bangladesh/426027/btma-moves-to-revise-textile-workers%E2%80%99-minimum",
+    "description": "<b>Importance:</b> 23.5 | <b>Covered by:</b> 2 feeds | <b>Reputation:</b> 7.0<br /><br /><b>Matched titles:</b><br />- <a href=\"https://www.daily-sun.com/business/911959\">BTMA moves to revise textile workers’ minimum wages by Feb 2027</a>",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.thedailystar.net/business/economy/news/bangladesh-could-lose-30-farmland-climate-threats-4337146",
+    "title": "Bangladesh could lose 30% of farmland to climate threats",
+    "link": "https://www.thedailystar.net/business/economy/news/bangladesh-could-lose-30-farmland-climate-threats-4337146",
+    "description": "<b>Importance:</b> 17.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 14.0",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.thedailystar.net/business/news/hackers-set-fake-bangladesh-government-websites-global-spying-campaign-cyber-agency-warns-4336871",
+    "title": "Hackers set up fake Bangladesh government websites in global spying campaign, cyber agency warns",
+    "link": "https://www.thedailystar.net/business/news/hackers-set-fake-bangladesh-government-websites-global-spying-campaign-cyber-agency-warns-4336871",
+    "description": "<b>Importance:</b> 17.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 14.0",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.thedailystar.net/business/economy/aviation/news/bangladesh-signs-15-year-deal-japanese-consortium-operate-dhaka-airports-third-terminal-4337021",
+    "title": "Bangladesh signs 15-year deal with Japanese consortium to operate Dhaka airport’s third terminal",
+    "link": "https://www.thedailystar.net/business/economy/aviation/news/bangladesh-signs-15-year-deal-japanese-consortium-operate-dhaka-airports-third-terminal-4337021",
+    "description": "<b>Importance:</b> 17.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 14.0",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/govt-cut-tax-rates-textile-agriculture-livestock-fisheries-sectors-1619046",
+    "title": "Govt to cut tax rates for textile, agriculture, livestock, fisheries sectors",
+    "link": "https://www.tbsnews.net/economy/govt-cut-tax-rates-textile-agriculture-livestock-fisheries-sectors-1619046",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/stock-corporate/power-outages-bleed-economy-despite-surplus-capacity-1796058879",
+    "title": "[STOCK & CORPORATE] Power outages bleed economy despite surplus capacity",
+    "link": "https://today.thefinancialexpress.com.bd/stock-corporate/power-outages-bleed-economy-despite-surplus-capacity-1796058879",
+    "description": "<b>Importance:</b> 15.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 11.0",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/economy/gdp-rebasing-work-underway-to-reflect-bangladeshs-changing-economy",
+    "title": "GDP rebasing work underway to reflect Bangladesh's changing economy",
+    "link": "https://thefinancialexpress.com.bd/economy/gdp-rebasing-work-underway-to-reflect-bangladeshs-changing-economy",
+    "description": "<b>Importance:</b> 15.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 11.0",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/economy/nbr-in-predicament-with-higher-revenue-target-smaller-manpower",
+    "title": "NBR in predicament with higher revenue target, smaller manpower",
+    "link": "https://thefinancialexpress.com.bd/economy/nbr-in-predicament-with-higher-revenue-target-smaller-manpower",
+    "description": "<b>Importance:</b> 15.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 11.0",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.newagebd.net/post/economy/324688/bangladesh-may-have-to-accept-slower-growth-for-now-khosru",
+    "title": "Bangladesh may have to accept slower growth for now: Khosru",
+    "link": "https://www.newagebd.net/post/economy/324688/bangladesh-may-have-to-accept-slower-growth-for-now-khosru",
+    "description": "<b>Importance:</b> 14.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 9.0",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://en.prothomalo.com/business/local/6zang2rdce",
+    "title": "Bangladesh faces the most acute pressure on food security in South Asia",
+    "link": "https://en.prothomalo.com/business/local/6zang2rdce",
+    "description": "<b>Importance:</b> 14.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 8.0",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/912003/nearly-2-lakh-mfs-accounts-frozen-amid-security-concerns-say-bb-sources",
+    "title": "‘Nearly 2 lakh MFS accounts frozen amid security concerns,’ say BB sources",
+    "link": "https://www.daily-sun.com/business/912003/nearly-2-lakh-mfs-accounts-frozen-amid-security-concerns-say-bb-sources",
+    "description": "<b>Importance:</b> 10.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 1.0",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/world/ex-philippine-leader-duterte-faces-icc-murder-trial-1618106",
+    "title": "Ex-Philippine leader Duterte faces ICC murder trial",
+    "link": "https://www.tbsnews.net/world/ex-philippine-leader-duterte-faces-icc-murder-trial-1618106",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/usa/earthquake-magnitude-75-strikes-near-alaska-tsunami-warning-issued-1618141",
+    "title": "Earthquake of magnitude 7.5 strikes near Alaska, tsunami warning issued",
+    "link": "https://www.tbsnews.net/worldbiz/usa/earthquake-magnitude-75-strikes-near-alaska-tsunami-warning-issued-1618141",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss",
+    "title": "Estonia shuts its border with Russia",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/iranian-official-threatens-greatest-economic-crisis-of-the-century-if-war-resumes/201634",
+    "title": "Iranian official threatens ‘greatest economic crisis of the century’ if war resumes",
+    "link": "https://unb.com.bd/category/World/iranian-official-threatens-greatest-economic-crisis-of-the-century-if-war-resumes/201634",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/asia/pakistani-astronaut-returns-earth-after-historic-trip-chinas-space-station-1618171",
+    "title": "Pakistani astronaut returns to Earth after historic trip to China's space station",
+    "link": "https://www.tbsnews.net/worldbiz/asia/pakistani-astronaut-returns-earth-after-historic-trip-chinas-space-station-1618171",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china/article71762744.ece",
+    "title": "Trump administration issues new warning to U.S. companies about risks in China",
+    "link": "https://www.thehindu.com/news/international/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china/article71762744.ece",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/chinas-xi-to-host-north-korean-leader-kim-jong-un-on-state-visit/201621",
+    "title": "China's Xi to host North Korean leader Kim Jong Un on state visit",
+    "link": "https://unb.com.bd/category/World/chinas-xi-to-host-north-korean-leader-kim-jong-un-on-state-visit/201621",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+    "title": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+    "title": "Nine nations sign charter for world’s first global defence bank",
+    "link": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/us-news/trumpbacked-world-liberty-financial-faces-crypto-crisis-as-wlfi-plunges-50-and-usd1-briefly-loses-dollar-peg-101796042793690.html",
+    "title": "Trump-backed World Liberty Financial faces crypto crisis as WLFI plunges 50% and USD1 briefly loses dollar peg",
+    "link": "https://www.hindustantimes.com/world-news/us-news/trumpbacked-world-liberty-financial-faces-crypto-crisis-as-wlfi-plunges-50-and-usd1-briefly-loses-dollar-peg-101796042793690.html",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/nvidia-jensen-huang-set-to-face-us-congress-in-closed-doors-interview-on-chinese-spy-scandal-101796091287543.html",
+    "title": "Nvidia’s Jensen Huang set to face US Congress today in closed doors interview on spy scandal",
+    "link": "https://www.hindustantimes.com/world-news/nvidia-jensen-huang-set-to-face-us-congress-in-closed-doors-interview-on-chinese-spy-scandal-101796091287543.html",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/us-news/mexico-earthquake-pemex-halts-salina-cruz-refinery-operations-as-thick-smoke-billows-from-plant-watch-101796050977610.html",
+    "title": "Mexico earthquake: Pemex halts Salina Cruz refinery operations as thick smoke billows from plant | Watch",
+    "link": "https://www.hindustantimes.com/world-news/us-news/mexico-earthquake-pemex-halts-salina-cruz-refinery-operations-as-thick-smoke-billows-from-plant-watch-101796050977610.html",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/bangladesh-deploys-extra-troops-amid-sheikh-hasina-return-unrest-malaysian-pm-postpones-visit-101796048611321.html",
+    "title": "Bangladesh deploys extra troops amid Sheikh Hasina return unrest; Malaysian PM postpones visit",
+    "link": "https://www.hindustantimes.com/world-news/bangladesh-deploys-extra-troops-amid-sheikh-hasina-return-unrest-malaysian-pm-postpones-visit-101796048611321.html",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/icc-holds-annual-meeting-in-the-hague-amid-washington-sanctions/201659",
+    "title": "ICC holds annual meeting in The Hague amid Washington sanctions",
+    "link": "https://unb.com.bd/category/World/icc-holds-annual-meeting-in-the-hague-amid-washington-sanctions/201659",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
+    "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/israel-clears-pilot-deployment-of-multinational-force-in-gaza-aimed-at-disarming-hamas-101796008602918.html",
+    "title": "Israel clears pilot deployment of multinational force in Gaza; aimed at disarming Hamas",
+    "link": "https://www.hindustantimes.com/world-news/israel-clears-pilot-deployment-of-multinational-force-in-gaza-aimed-at-disarming-hamas-101796008602918.html",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/us-news/pak-pm-sharif-leaves-for-russia-on-four-day-visit-to-hold-talks-with-putin-101796035066730.html",
+    "title": "Pak PM Sharif leaves for Russia on four-day visit, to hold talks with Putin",
+    "link": "https://www.hindustantimes.com/world-news/us-news/pak-pm-sharif-leaves-for-russia-on-four-day-visit-to-hold-talks-with-putin-101796035066730.html",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/us-news/russia-hits-ukrainian-energy-sites-in-6-regions-before-eu-and-nato-officials-meet-in-kyiv-101796065271940.html",
+    "title": "Russia hits Ukrainian energy sites in 6 regions before EU and NATO officials meet in Kyiv",
+    "link": "https://www.hindustantimes.com/world-news/us-news/russia-hits-ukrainian-energy-sites-in-6-regions-before-eu-and-nato-officials-meet-in-kyiv-101796065271940.html",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.scmp.com/news/world/middle-east/article/3376235/israel-approves-international-stabilisation-force-enter-gaza",
+    "title": "Israel approves international stabilisation force to enter Gaza",
+    "link": "https://www.scmp.com/news/world/middle-east/article/3376235/israel-approves-international-stabilisation-force-enter-gaza",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.themoscowtimes.com/2026/11/30/fsb-arrests-4-teenagers-over-alleged-terror-plots-linked-to-ukraine-a812405",
+    "title": "FSB Arrests 4 Teenagers Over Alleged Terror Plots Linked to Ukraine",
+    "link": "https://www.themoscowtimes.com/2026/11/30/fsb-arrests-4-teenagers-over-alleged-terror-plots-linked-to-ukraine-a812405",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-responsibility-attack-gas-facility-saudi-arabia",
+    "title": "Houthis claim responsibility for attack on gas facility in Saudi Arabia",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-responsibility-attack-gas-facility-saudi-arabia",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/foreign-peacekeepers-expected-to-enter-gaza-as-soon-as-january-sources-say/article71762525.ece",
+    "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say",
+    "link": "https://www.thehindu.com/news/international/foreign-peacekeepers-expected-to-enter-gaza-as-soon-as-january-sources-say/article71762525.ece",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-prepared-break-us-blockade-says-top-security-official",
+    "title": "Iran prepared to ‘break US blockade’, says top security official",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-prepared-break-us-blockade-says-top-security-official",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.ipsnews.net/2026/12/artificial-intelligence-at-un-when-the-human-in-the-loop-becomes-the-human-on-the-way-out/",
+    "title": "Artificial Intelligence at UN: When the “Human in the Loop” Becomes the Human on the Way Out",
+    "link": "https://www.ipsnews.net/2026/12/artificial-intelligence-at-un-when-the-human-in-the-loop-becomes-the-human-on-the-way-out/",
+    "description": "The UN says AI will make staff more efficient, not replace them. In the language services, efficiency looks like unfilled posts, higher productivity standards and fewer people accountable for more machine output. Without collective bargaining, who gets the gains? Asked at the 24 November 2026 noon briefing whether AI is replacing UN personnel, the Secretary-General&#8217;s [&#8230;]",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/org/daily_feed.xml"
+  },
+  {
+    "id": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+    "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
+    "link": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+    "description": "The first review conference of the treaty banning nuclear weapons opened at UN Headquarters in New York on Monday, with UN Secretary-General António Guterres warning that nuclear risks are rising and urging all countries that have yet to do so to ratify it.",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/org/daily_feed.xml"
+  },
+  {
+    "id": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+    "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+    "link": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+    "description": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter the enclave – but only to disarm Hamas. Strikes continue, aid remains restricted and more than a million people face winter living in tents.",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/org/daily_feed.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/two-killed-several-injured-clashes-near-padma-bridge-amid-al-lockdown-1617946",
+    "title": "Two killed, several injured in clashes near Padma Bridge amid AL 'lockdown'",
+    "link": "https://www.tbsnews.net/bangladesh/two-killed-several-injured-clashes-near-padma-bridge-amid-al-lockdown-1617946",
+    "description": "The violence disrupted road links between Dhaka and 21 southern and southwestern districts, prompting heightened security, BGB deployment and police operations amid fears of further unrest.",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/11/29/gopalganj_road_blockade_0.jpeg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/govt-aims-build-diversified-energy-structure-reduce-import-dependence-titumir-1617856",
+    "title": "Govt aims to build diversified energy structure to reduce import dependence: Titumir",
+    "link": "https://www.tbsnews.net/economy/govt-aims-build-diversified-energy-structure-reduce-import-dependence-titumir-1617856",
+    "description": "The government plans to issue four types of bonds, recapitalise struggling banks, digitise tax administration and expand renewable energy capacity to 5,000MW within the next 12 months.",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/11/29/titumir_1.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/stocks/bangladesh-moves-main-board-thematic-bond-trading-1617831",
+    "title": "Bangladesh moves to main-board thematic bond trading",
+    "link": "https://www.tbsnews.net/economy/stocks/bangladesh-moves-main-board-thematic-bond-trading-1617831",
+    "description": "BSEC is working to move thematic bonds to the DSE main board as speakers highlight their potential to finance social development, women’s empowerment and climate adaptation.",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/10/18/bsec_stock.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/banking/dollar-rate-crosses-tk130-open-market-tk5-above-bank-rates-1617791",
+    "title": "Dollar rate crosses Tk130 in open market, Tk5 above bank rates",
+    "link": "https://www.tbsnews.net/economy/banking/dollar-rate-crosses-tk130-open-market-tk5-above-bank-rates-1617791",
+    "description": "Bankers say the central bank's rate cap has pushed buyers towards the open market, where seasonal demand is adding to pressure.",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/11/16/collage-dollar.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/911963",
+    "title": "NBR a major concern for businesses: Khosru",
+    "link": "https://www.daily-sun.com/business/911963",
+    "description": "BB governor hints at further policy rate cut as inflation eases",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "976ada8f-e66c-4785-a926-8e8ef23d19a4",
+    "title": "46th BCS: Gazette published; 1,416 candidates make list after 3-year wait",
+    "link": "https://en.prothomalo.com/youth/employment/tfck2wnj50",
+    "description": "<p>The Ministry of Public Administration has published the final recruitment gazette for the 46th BCS, ending a long three-year wait and uncertainty.</p><p>This notification was issued on the ministry's website on Sunday afternoon, paving the way for 1,416 candidates, who were finally recommended by the Bangladesh Public Service Commission (PSC), to join their cadre positions.</p><p>The notification instructs the appointed candidates to join their respective ministries or departments by a specified date. With the publication of this much-anticipated gazette, the anxiety that lasted for over nine months since the announcement of the final results has ended for the job seekers.</p><h3>Resolution of 50th BCS results issue</h3><p>With the publication of the 46th BCS gazette, the issue concerning the final results of the 50th BCS is also set to be resolved. To avoid the complexity of ''repeat candidates'' and to prevent 200 to 250 cadre positions from remaining vacant, the PSC was awaiting the coordination of the 46th BCS gazette and the joining process.</p><p>According to commission sources, with the issuance of the 46th BCS notification, the final results of the 50th BCS can now be published in the quickest possible time.</p><h3>46th BCS: A lengthy journey of 3 years  </h3><p>According to PSC sources, the notification for the 46th BCS was published on 30 November 2023, for the recruitment of 3,140 vacant posts. A total of 337,986 candidates applied. On 26 April 2024, some 254,561 candidates participated in the preliminary examination. Although the preliminary results were published on 9 May of that year, they were later reassessed.</p><p>As a result, on 27 November, a new list of 21,397 candidates was declared eligible for the written examination. This reevaluation process took a considerable amount of time.</p><p>Thereafter, the written examination was held in July-August 2025, and the results were published on 27 November of that year. After rectifying technical errors, 4,050 candidates appeared for the viva-voce exam.</p><p>After all stages, on 8 February this year, 1,457 candidates were finally recommended by the PSC for appointment to various cadres.</p><p>The process took over two years and two months from the publication of the notification to the announcement of the final results. Subsequently, more than nine months were spent completing police verification and health examinations through the Ministry of Public Administration. In total, the entire process for one BCS took three years to complete.</p><h3>Need to reduce delays\n\n</h3><p>Although candidates expressed relief at the publication of the gazette after three years, public administration experts have raised concerns about the extended duration of the recruitment process.</p><p>They argue that taking three years to complete a recruitment process wastes the valuable time of talented young individuals. Additionally, keeping posts vacant for a long time disrupts administrative and civic services.</p><p>Stakeholders hope that in the future, the PSC's announced roadmap will be implemented and the verification and gazette publication process by the Ministry of Public Administration will be modernised to reduce these delays.</p>",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://media.prothomalo.com/prothomalo-english/2026-08-21/kj26wuwy/prothomalo-english2026-08-069mtacl06prothomalo-english2021-07de4f0548-c64c-40d0-8a21-e1a0c289eb6dMinistryofPublicAdministration1.avif?w=280",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/court/court-freezes-8-aircraft-st-kitts-resort-linked-sikder-family-1617796",
+    "title": "Court freezes 8 aircraft, St Kitts resort linked to Sikder family",
+    "link": "https://www.tbsnews.net/bangladesh/court/court-freezes-8-aircraft-st-kitts-resort-linked-sikder-family-1617796",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2024/04/03/4807295_new-project1-300x170.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/court/abrar-fahad-murder-sc-sets-1-december-appeal-hearing-1617681",
+    "title": "Abrar Fahad murder: SC sets 1 December for appeal hearing",
+    "link": "https://www.tbsnews.net/bangladesh/court/abrar-fahad-murder-sc-sets-1-december-appeal-hearing-1617681",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2025/10/07/whatsapp_image_2025-10-07_at_5.49.23_pm.jpeg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/foreign-policy/bangladesh-seeks-renewal-ganges-water-sharing-treaty-india-shama-obaed-1617676",
+    "title": "Bangladesh seeks renewal of Ganges Water Sharing Treaty with India: Shama Obaed",
+    "link": "https://www.tbsnews.net/foreign-policy/bangladesh-seeks-renewal-ganges-water-sharing-treaty-india-shama-obaed-1617676",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/28/ganges_treaty.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/health/dengue-death-toll-reaches-532-2-more-die-1617571",
+    "title": "Dengue: Death toll reaches 532 as 2 more die",
+    "link": "https://www.tbsnews.net/bangladesh/health/dengue-death-toll-reaches-532-2-more-die-1617571",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/03/dengue.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/bpdb-issues-security-directive-power-plants-amid-arson-attacks-1617546",
+    "title": "BPDB issues security directive for power plants amid arson attacks",
+    "link": "https://www.tbsnews.net/bangladesh/bpdb-issues-security-directive-power-plants-amid-arson-attacks-1617546",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2024/04/01/bpdb.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/violence-pushing-country-towards-destruction-president-1617506",
+    "title": "Violence pushing country towards destruction: President",
+    "link": "https://www.tbsnews.net/bangladesh/violence-pushing-country-towards-destruction-president-1617506",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/29/70a25965-65a2-4884-8ce0-e910fd27b107.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/health/measles-death-toll-reaches-1389-3-more-children-die-1617441",
+    "title": "Measles: Death toll reaches 1,389 as 3 more children die",
+    "link": "https://www.tbsnews.net/bangladesh/health/measles-death-toll-reaches-1389-3-more-children-die-1617441",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/07/23/measles_outbreak.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://bdnews24.com/business/o9dpza4wok",
+    "title": "Electricity, LNG subsidies may reach Tk 1tn: study",
+    "link": "https://bdnews24.com/business/o9dpza4wok",
+    "description": "[Business] Electricity, LNG subsidies may reach Tk 1tn: study",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://media.assettype.com/bdnews24-english/2026-11-29/rnoxzsdl/lng_cargo_gas_180624_1718734566.jpg?w=300",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/trade/govt-to-stop-spot-lng-buying-after-march-titumir",
+    "title": "Govt to stop spot LNG buying after March: Titumir",
+    "link": "https://thefinancialexpress.com.bd/trade/govt-to-stop-spot-lng-buying-after-march-titumir",
+    "description": "Govt to stop spot LNG buying after March: Titumir",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "b63046fd4fd007a83ab87f1cbcee5e57a20f270f",
+    "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+    "link": "https://apnews.com/article/pakistan-saudi-arabia-iran-war-troops-581f201c5b710f57282ba1965c81b68a",
+    "description": "<img alt=\"\" src=\"https://dims.apnews.com/dims4/default/c34fa36/2147483647/strip/true/crop/4804x3202+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F2e%2Fcf%2F7e47d3d05ccb22dd9e1ad9b00532%2Fd7b140717a2c4198a01faaedf5d0f426\" /><br />Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dims.apnews.com/dims4/default/c34fa36/2147483647/strip/true/crop/4804x3202+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F2e%2Fcf%2F7e47d3d05ccb22dd9e1ad9b00532%2Fd7b140717a2c4198a01faaedf5d0f426",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "be14e0153f833b3ed0d2aed597d574e6f69ac9fc",
+    "title": "2 dead, scores hurt in Bangladesh after ex-premier Sheikh Hasina’s announcement to end exile",
+    "link": "https://apnews.com/article/bangladesh-sheikh-hasina-violence-b41f6a307f402252416c56e6bdc902b5",
+    "description": "<img alt=\"\" src=\"https://dims.apnews.com/dims4/default/651b95a/2147483647/strip/true/crop/4032x2688+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F55%2F2c%2F95c84805810314e3ab2b3651a4aa%2Fb57353414606474c985d31133b2c2d31\" /><br />2 dead, scores hurt in Bangladesh after ex-premier Sheikh Hasina’s announcement to end exile",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dims.apnews.com/dims4/default/651b95a/2147483647/strip/true/crop/4032x2688+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F55%2F2c%2F95c84805810314e3ab2b3651a4aa%2Fb57353414606474c985d31133b2c2d31",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/bangladesh/912013/5-4gw-solar-power-can-be-generated-on-unused-land-of-fossil-fuel-run-plants-study",
+    "title": "5.4GW solar power can be generated on unused land of fossil-fuel-run plants: Study",
+    "link": "https://www.daily-sun.com/bangladesh/912013/5-4gw-solar-power-can-be-generated-on-unused-land-of-fossil-fuel-run-plants-study",
+    "description": "Bangladesh could generate more than 5,461 megawatts (MW) of solar power by utilising unused land acquired for coal-fired power plants",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/11/29/medium/study-solar-power--6b0c1ea34797e.jpeg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/bangladesh/911998/aids-patients-increase-by-22-in-bangladesh-this-year",
+    "title": "AIDS patients in Bangladesh increase by 22% this year",
+    "link": "https://www.daily-sun.com/bangladesh/911998/aids-patients-increase-by-22-in-bangladesh-this-year",
+    "description": "Around 87% of AIDS patients in the country are currently under treatment...",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/11/29/medium/AIDS-ribbon-collected-6b0c13606c46b.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://daily-sun.com/world/911965/france-falls-into-recession",
+    "title": "France falls into recession",
+    "link": "https://daily-sun.com/world/911965/france-falls-into-recession",
+    "description": "",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "bacdcf8a27c667e7f149a934b47f2531",
+    "title": "Bangladesh’s LNG bill could top $10bn in 2030, report warns",
+    "link": "https://en.bonikbarta.com/business/grbUiHBtqJuH1bvg/",
+    "description": "A Market Forces report warns that plans for new gas-fired power plants and LNG infrastructure could sharply increase the country’s future import costs.",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/govt-sends-16-addl-joint-secretaries-compulsory-retirement-defence-secy-transferred",
+    "title": "Govt sends 16 addl, joint secretaries into forced retirement; defence secy transferred",
+    "link": "https://www.tbsnews.net/bangladesh/govt-sends-16-addl-joint-secretaries-compulsory-retirement-defence-secy-transferred",
+    "description": "12 additional secretaries and 4 joint secretaries have been retired under Section 45 of the Government Service Act, 2018, while 7 other senior officials have been reshuffled.",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/11/30/forced_retirement.jpeg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://bdnews24.com/business/tzqirxdo50",
+    "title": "Halal certification dispute stalls export ambitions",
+    "link": "https://bdnews24.com/business/tzqirxdo50",
+    "description": "[Business] Halal certification dispute stalls export ambitions",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://media.assettype.com/bdnews24-english/2026-11-29/z993y1h1/halal-certification-201126.jpg?w=300",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/views/icj-ruling-validates-genocide-claims-against-myanmar",
+    "title": "ICJ ruling validates genocide claims against Myanmar",
+    "link": "https://thefinancialexpress.com.bd/views/icj-ruling-validates-genocide-claims-against-myanmar",
+    "description": "ICJ ruling validates genocide claims against Myanmar",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/last-page/bangladesh-eyes-exit-from-spot-lng-market-after-march-1795973089",
+    "title": "Bangladesh eyes exit from spot LNG market after March",
+    "link": "https://today.thefinancialexpress.com.bd/last-page/bangladesh-eyes-exit-from-spot-lng-market-after-march-1795973089",
+    "description": "The government plans to stop buying liquefied natural gas (LNG)...",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/stock-corporate/bangladeshs-first-gender-lens-bond-closes-subscription-1795969440",
+    "title": "Bangladesh's first gender-lens bond closes subscription",
+    "link": "https://today.thefinancialexpress.com.bd/stock-corporate/bangladeshs-first-gender-lens-bond-closes-subscription-1795969440",
+    "description": "Bangladesh's capital market has reached a significant milestone with the...",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "ed2f927a41f7daa283bec4d8508d602ab4600947",
+    "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+    "link": "https://apnews.com/article/opec-oil-production-iran-russia-2027-e5c80bd54ebd8c28e051ccdc209a0baa",
+    "description": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "dbfaf6e8-cde4-400e-9539-5e80e3449d54",
+    "title": "Tk 1.5tn in defaulted loans at 6 state-owned banks: Why recovery remains elusive",
+    "link": "https://en.prothomalo.com/business/local/w7akd99oep",
+    "description": "<p>The six state-owned banks have nearly Tk 1.5 trillion in defaulted loans, around 60 per cent of which is concentrated among a handful of major defaulters. </p><p>The banks have made very little progress in recovering these loans.</p><p>During the first six months of this year, the six banks recovered only 17 per cent of their annual targets for defaulted loan recovery. </p><p>As a result, they continue to struggle with their mounting non-performing loans.</p><p>The six banks—Sonali, Janata, Agrani, Rupali, BASIC and Bangladesh Development Bank Limited (BDBL)—set a recovery target of Tk 126.85 billion (12,685 crore) for the current year. </p><p>Between January and June, they recovered Tk 21.568 billion (2,156.80 crore).</p><p>Janata Bank performed the worst, recovering only 5.2 per cent of its annual target during the six-month period.</p><p>The Financial Institutions Division (FID) of the Ministry of Finance presented these figures in a report. </p><p>It presented the report at a coordination meeting with members of the boards of directors of the six banks at the Secretariat on 18 November. </p><p>Nazma Mobarek, secretary of the Financial Institutions Division, chaired the meeting.</p><p>Syed Abu Naser Bukhtear Ahmed, chairman of Agrani Bank, told Prothom Alo, \"All the observations made by the Financial Institutions Division are correct. However, I would like to look a little further back. What did not happen at this bank over the past 15 years? We must take the elections of 2014 and 2018 into account when considering the rise in defaulted loans at this bank. Political influence, weak boards of directors and other factors caused lending to surge to Tk 500 billion (50,000 crore) during that period, half of which is now classified as defaulted.\"</p><p>Asked about the bank's new plans, the Agrani Bank chairman said, \"We will no longer lend only to corporate clients. We will not repeat the mistakes of the past. Instead, we will extend loans to a wider range of borrowers, including SMEs, farmers and women. We have already focused on major defaulters to recover outstanding loans, and this effort will continue. We are also setting recovery targets for individual branches.\"</p><h3>Defaulted loans are an economic problem\n\n</h3><p>According to the Financial Institutions Division's report, the six banks had Tk 1525.09 billion (1,52,509 crore) in defaulted loans at the end of June 2026. </p><p>However, Bangladesh Bank's figures for September show that the amount fell slightly to Tk 1497.12 billion (1,49,712 crore) over the following three months. In contrast, defaulted loans across the banking sector as a whole increased.</p><p>At the end of June, defaulted loans across the banking sector stood at Tk 6065.55 billion (6,06,555 crore). </p><p>By the end of September, the figure had risen to Tk 6274.04 billion (6,27,404 crore). This represents an increase of Tk 208.49 billion (20,849 crore) in just three months.</p><p>At a seminar held at a hotel in Dhaka on Saturday, Eminent economist Rehman Sobhan identified the defaulted loan crisis as a problem for the country's economy. </p><p>The seminar was titled “The current state of the economy: What has the BNP inherited, what has it achieved and what lies ahead”. Finance Minister Amir Khasru Mahmud Chowdhury attended the event as the chief guest.</p><p>Addressing the finance minister, Rehman Sobhan asked, \"Can you really tackle the problem of loan defaulters effectively? Many discussions are based on the misconception that this is a new problem created solely by a handful of crony capitalists. In reality, however, this problem has persisted for 40 years. It has become so deeply embedded in the country's business model that borrowers do not have to repay all their debts immediately. I would not call them crony capitalists; I would simply call them large business groups.\"</p><p>Rehman Sobhan further told the finance minister, \"These large business groups are now saying that unless their loans are rescheduled, they will not be able to operate their industrial facilities properly. This, they argue, will have a negative impact on the economy. As a result, they are now holding a gun permanently to your head over the particular threat you are about to face. This has itself become part of the political process.\"</p><aside><a href=\"https://en.prothomalo.com/bangladesh/government/e582gqsfvq\">Banks to have 30 holidays next year, including 9-day break in March</a></aside><h3>Why are banks struggling to recover defaulted loans?\n\n</h3><p>The Financial Institutions Division identified six reasons behind the poor recovery of defaulted loans after holding a meeting with members of the banks' boards of directors.</p><h3>1. A huge volume of loans concentrated among a few borrowers\n\n</h3><p>Of the Tk 1.5 trillion in defaulted loans, the six banks are owed Tk 911.65 billion (91,165 crore) by their 20 largest defaulters alone. This accounts for 59.8 per cent of their total defaulted loans.</p><p>Janata Bank alone is owed Tk 586.4263 billion (58,642.63 crore) by its 20 largest defaulters, representing 77.47 per cent of the bank's total defaulted loans.</p><p>The Financial Institutions Division says it will be difficult to reduce defaulted loans across the banking sector unless banks recover money from these few major defaulters.</p><aside><a href=\"https://en.prothomalo.com/business/local/m0zj13odyp\">Waiver for defaulters with over Tk 10 billion in loans, 15 years to repay</a></aside><h3>2. Lengthy delays in resolving court cases\n\n</h3><p>As of June 2026, the six banks had 47,469 pending court cases involving Tk 1747.27 billion (1,74,727 crore). These included 13,973 cases in Artha Rin Adalats (money loan courts), 32,339 certificate cases and 1,157 other writ petitions.</p><p>Delays in resolving cases and difficulties in enforcing court verdicts have prevented banks from recovering substantial amounts of money.</p><h3>3. Weak recovery of written-off loans\n\n</h3><p>The six banks have a total outstanding balance of Tk 216.83 billion (21,683 crore) in written-off loans. However, they recovered only Tk 1.71 billion (171 crore) during the first six months of this year, equivalent to 29 per cent of the recovery target.</p><p>BASIC Bank performed the worst in recovering written-off loans, achieving only 0.78 per cent of its target. Rupali Bank recovered 8.28 per cent, BDBL 13.40 per cent and Janata Bank 14.35 per cent.</p><p>Agrani Bank performed comparatively well, recovering 64.52 per cent of its target in the six-month period.</p><p>The lack of special initiatives to recover money from major borrowers whose loans have been written off remains a significant obstacle.</p><h3>4. Failure to repatriate export proceeds\n\n</h3><p>The Financial Institutions Division reported that the proportion of overdue export bills at the six banks was also alarming.</p><p>In June 2026, the overdue export bill ratio stood at 81.76 per cent at Sonali Bank, 67.51 per cent at Janata Bank, 56.66 per cent at Agrani Bank, 49.40 per cent at BDBL, 40.51 per cent at BASIC Bank and 34.25 per cent at Rupali Bank.</p><p>Delays in bringing export earnings back into the country, weak monitoring of export activities and the risk of money laundering through fake or over-invoiced exports are among the main reasons behind the problem.</p><h3>5. Inadequate monitoring after loan disbursement\n\n</h3><p>Although banks must properly verify borrowers' identities, financial capacity and ability to repay before approving loans, they are not carrying out these assessments adequately.</p><p>Banks must also regularly monitor how borrowers use loan funds and whether they repay instalments on time. Inadequate monitoring in the case of large and high-risk loans increases the risk of further growth in defaulted loans.</p><h3>6. Weak internal controls and accountability\n\n</h3><p>As of June 2026, the six banks had 67,618 outstanding audit objections, of which they had resolved only 8,448.</p><p>Agrani Bank alone accounted for 46,329 audit objections, representing 68.5 per cent of the total across the six banks.</p><p>The Financial Institutions Division said this large number of audit objections primarily reflects weaknesses in the banks' internal controls, regulatory compliance and corporate governance.</p><p>Without ensuring accountability in these areas, banks will find it difficult to prevent irregularities in loan management and recover defaulted loans.</p><p>The report also identified inadequate borrower verification before loan approval, the practice of counting rescheduled loans as recoveries, and failures to enforce court verdicts as additional factors contributing to the problem.</p><h3>Recommendations for each bank\n\n</h3><p>The Financial Institutions Division has recommended that the six state-owned banks adopt time-bound plans to recover defaulted loans. It has asked each bank to set specific recovery targets for the 20 largest defaulters. </p><p>The division has also advised the banks to form special teams to recover loans from major defaulters and overdue export bills, expedite cases at Artha Rin Adalats (money loan courts) and speed up the enforcement of court verdicts.</p><p>In addition, the division has recommended reviewing older cases and considering legally permissible settlements and loan restructuring based on the realistic prospects of recovery. </p><p>It has also advised the banks to evaluate panel lawyers based on their performance in resolving cases and recovering money, strengthen borrower verification before loan disbursement and improve post-disbursement monitoring.</p><p>The recommendations also include setting monthly recovery targets for each branch and having the Financial Institutions Division review progress every three months.</p><p>The division has instructed the banks not to count loan rescheduling, restructuring or accounting adjustments as actual recoveries when assessing their loan recovery performance.</p><p>It has further stated that performance evaluations of boards of directors, managing directors and branch managers must include loan recovery, quality loan disbursement, case resolution, deposit collection and compliance with regulatory directives. The Financial Institutions Division has also issued separate recommendations for each bank.</p><h3>How much did each bank recover?\n\n</h3><p>According to a report by the Ministry of Finance, Janata Bank performed the worst in recovering defaulted loans. </p><p>The bank set an annual recovery target of Tk 65 billion (6,500 crore) but managed to recover only Tk 3.348 billion (334.80 crore) by June. </p><p>The Financial Institutions Division has instructed Janata Bank to adopt a time-bound recovery strategy targeting major loan defaulters.</p><p>BASIC Bank also performed poorly in recovering defaulted loans. Against a target of Tk 5.65 billion (565 crore), the bank recovered only Tk 640 million (64 crore). </p><p>The Financial Institutions Division has advised BASIC Bank to prioritise major defaulters, written-off loans and legally enforceable claims. It has also recommended setting monthly recovery targets for each branch.</p><p>Sonali Bank performed comparatively well in meeting its annual defaulted loan recovery target. Against a target of Tk 14 billion (1,400 crore), the bank recovered Tk 9.845 billion (984.50 crore). </p><p>The Financial Institutions Division has advised Sonali Bank to form special teams to recover loans from major defaulters and collect overdue export bills.</p><p>The division has also urged the bank to pay special attention to major borrowers and strengthen its ongoing efforts to recover written-off loans.</p><p>Rupali Bank recovered Tk 3.299 billion (329.90 crore) against its defaulted loan recovery target of Tk 23 billion (2,300 crore), achieving 14.3 per cent of its target. </p><p>The division has recommended setting borrower-specific recovery targets for major defaulters under the supervision of the bank's board of directors.</p><p>The Financial Institutions Division has advised BDBL to adopt special strategies to recover loans from its 20 largest defaulters and collect written-off loans.</p><p>It has also recommended setting quarterly targets for defaulted loan recovery, developing branch-level action plans for major defaulters and written-off loans, and introducing monthly performance reviews to assess progress in resolving cases and recovering loans.</p>",
+    "published": "Tue, 01 Dec 2026 22:39:37 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://media.prothomalo.com/prothomalo-english/2026-11-30/y6d62hxm/WhatsApp-Image-2026-11-30-at-11.07.25-AM.jpeg?w=280",
+    "thumbnail_type": "image/jpeg"
   }
 ]
