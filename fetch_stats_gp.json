@@ -1,35 +1,35 @@
 {
   "per_feed": {
     "https://evilgodfahim.github.io/gpd/daily_feed.xml": {
-      "fetched": 25,
-      "passed_age": 25,
-      "capped": 25
+      "fetched": 87,
+      "passed_age": 87,
+      "capped": 87
     },
     "https://evilgodfahim.github.io/cd/curated_feed.xml": {
       "fetched": 500,
-      "passed_age": 62,
-      "capped": 62
+      "passed_age": 144,
+      "capped": 100
     },
     "https://evilgodfahim.github.io/daily/daily_master.xml": {
-      "fetched": 0,
-      "passed_age": 0,
-      "capped": 0
+      "fetched": 55,
+      "passed_age": 55,
+      "capped": 55
     },
     "https://evilgodfahim.github.io/fpolicy/feed/geopolitics.xml": {
       "fetched": 500,
-      "passed_age": 121,
+      "passed_age": 101,
       "capped": 100
     }
   },
   "per_method": {
     "KL": 0,
-    "DIRECT": 1025
+    "DIRECT": 1142
   },
-  "total_fetched": 1025,
-  "total_passed_age": 208,
-  "total_new": 110,
-  "total_signal": 20,
-  "total_signal_deduped": 20,
-  "timestamp": "2026-12-04T01:37:04.458673",
-  "total_signal_mistral": 20
+  "total_fetched": 1142,
+  "total_passed_age": 387,
+  "total_new": 280,
+  "total_signal": 68,
+  "total_signal_deduped": 68,
+  "timestamp": "2026-12-05T08:38:46.668098",
+  "total_signal_mistral": 68
 }
