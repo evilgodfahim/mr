@@ -1,31 +1,31 @@
 {
   "per_feed": {
     "https://evilgodfahim.github.io/bdlb/final.xml": {
-      "fetched": 58,
-      "passed_age": 58,
-      "capped": 58
+      "fetched": 43,
+      "passed_age": 43,
+      "capped": 43
     },
     "https://evilgodfahim.github.io/bint/final.xml": {
-      "fetched": 19,
-      "passed_age": 19,
-      "capped": 19
+      "fetched": 25,
+      "passed_age": 25,
+      "capped": 25
     },
     "https://evilgodfahim.github.io/bdcdb/curated_feed.xml": {
       "fetched": 500,
-      "passed_age": 97,
-      "capped": 97
+      "passed_age": 151,
+      "capped": 100
     }
   },
   "per_method": {
     "KL": 0,
-    "DIRECT": 577
+    "DIRECT": 568
   },
-  "total_fetched": 577,
-  "total_passed_age": 174,
+  "total_fetched": 568,
+  "total_passed_age": 219,
   "total_new": 121,
-  "total_signal_mistral": 29,
-  "total_signal": 29,
-  "total_signal_deduped": 29,
-  "timestamp": "2026-12-04T01:48:16.141577",
+  "total_signal_mistral": 20,
+  "total_signal": 20,
+  "total_signal_deduped": 20,
+  "timestamp": "2026-12-05T08:51:08.716070",
   "total_signal_gemini": 35
 }
