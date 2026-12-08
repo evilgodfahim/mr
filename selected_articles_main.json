@@ -167654,5 +167654,453 @@
     "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
     "thumbnail": "https://ecdn.dhakatribune.net/contents/uploads/media/2026/12/05/827ef217fb0d9155394dddc3956c222e-6b1423e3907c5.png",
     "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://www.dhakatribune.com/bangladesh/foreign-affairs/426936/ispr-nine-suspected-indian-drones-violate",
+    "title": "ISPR: Nine suspected Indian drones violate Bangladesh airspace",
+    "link": "https://www.dhakatribune.com/bangladesh/foreign-affairs/426936/ispr-nine-suspected-indian-drones-violate",
+    "description": "<b>Importance:</b> 35.9 | <b>Covered by:</b> 3 feeds | <b>Reputation:</b> 11.8<br /><br /><b>Matched titles:</b><br />- <a href=\"https://thefinancialexpress.com.bd/economy/commission-aspires-full-autonomy-removes-govt-intervention-proviso\">9 Indian UAVs violate Bangladesh airspace</a><br />- <a href=\"https://thefinancialexpress.com.bd/national/9-indian-uavs-violate-bangladesh-airspace-air-force-takes-countermeasures\">9 Indian UAVs violate Bangladesh airspace</a><br />- <a href=\"https://www.tbsnews.net/bangladesh/air-force-detects-9-suspected-indian-uavs-trespassing-bangladeshs-airspace-ispr-1626306\">Air Force detects 9 suspected Indian UAVs trespassing into Bangladesh's airspace</a>",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.dhakatribune.com/business/426956/moody%E2%80%99s-rates-bd-macroeconomic-position-very-weak",
+    "title": "Moody’s rates Bangladesh’s macroeconomic position as ‘Very Weak+’",
+    "link": "https://www.dhakatribune.com/business/426956/moody%E2%80%99s-rates-bd-macroeconomic-position-very-weak",
+    "description": "<b>Importance:</b> 26.2 | <b>Covered by:</b> 2 feeds | <b>Reputation:</b> 12.5<br /><br /><b>Matched titles:</b><br />- <a href=\"https://www.tbsnews.net/economy/banking/moodys-slaps-very-weak-macro-rating-bangladesh-economic-woes-weigh-banks-1626496\">Moody's slaps 'Very Weak+' macro rating on Bangladesh as economic woes weigh on banks</a>",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/govt-plans-build-5000-mini-agricultural-cold-storages-17-districts-1625631",
+    "title": "Govt plans to build 5,000 mini agricultural cold storages in 17 districts",
+    "link": "https://www.tbsnews.net/bangladesh/govt-plans-build-5000-mini-agricultural-cold-storages-17-districts-1625631",
+    "description": "<b>Importance:</b> 23.2 | <b>Covered by:</b> 2 feeds | <b>Reputation:</b> 6.5<br /><br /><b>Matched titles:</b><br />- <a href=\"https://www.daily-sun.com/business/913549/govt-plans-to-build-5-000-mini-agri-cold-storages-in-17-districts\">Govt plans to build 5,000 mini agri cold storages in 17 districts</a>",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.dhakatribune.com/business/426955/inflation-eases-further-in-november-to-7.97%25",
+    "title": "Inflation eases further in November to 7.97%",
+    "link": "https://www.dhakatribune.com/business/426955/inflation-eases-further-in-november-to-7.97%25",
+    "description": "<b>Importance:</b> 16.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 13.0",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.dhakatribune.com/business/426958/private-sector-credit-growth-rises-by-4.48%25-in",
+    "title": "Private sector credit growth rises by 4.48% in October",
+    "link": "https://www.dhakatribune.com/business/426958/private-sector-credit-growth-rises-by-4.48%25-in",
+    "description": "<b>Importance:</b> 16.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 13.0",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.dhakatribune.com/business/426943/bids-private-spending-fuels-bulk-of-gdp-growth",
+    "title": "BIDS: Private spending fuels bulk of GDP growth",
+    "link": "https://www.dhakatribune.com/business/426943/bids-private-spending-fuels-bulk-of-gdp-growth",
+    "description": "<b>Importance:</b> 16.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 13.0",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/falling-inflation-rate-fails-ease-consumers-cost-living-burden-rehman-sobhan-1626471",
+    "title": "Falling inflation rate fails to ease consumers' cost-of-living burden: Rehman Sobhan",
+    "link": "https://www.tbsnews.net/economy/falling-inflation-rate-fails-ease-consumers-cost-living-burden-rehman-sobhan-1626471",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/banks-must-set-dedicated-hotlines-remittance-complaints-1626176",
+    "title": "Banks must set up dedicated hotlines for remittance complaints",
+    "link": "https://www.tbsnews.net/economy/banks-must-set-dedicated-hotlines-remittance-complaints-1626176",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/banking/cenbank-waives-300-card-payment-cap-admission-fees-hotel-bookings-1626136",
+    "title": "Cenbank waives $300 card payment cap for admission fees, hotel bookings",
+    "link": "https://www.tbsnews.net/economy/banking/cenbank-waives-300-card-payment-cap-admission-fees-hotel-bookings-1626136",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/banking/bb-ban-corporate-dollar-deals-may-raise-importers-costs-1626521",
+    "title": "BB ban on corporate dollar deals may raise importers’ costs",
+    "link": "https://www.tbsnews.net/economy/banking/bb-ban-corporate-dollar-deals-may-raise-importers-costs-1626521",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/stocks/banking-stocks-drag-blue-chip-index-lower-dsex-ends-three-day-slide-1626346",
+    "title": "Banking stocks drag blue-chip index lower as DSEX ends three-day slide",
+    "link": "https://www.tbsnews.net/economy/stocks/banking-stocks-drag-blue-chip-index-lower-dsex-ends-three-day-slide-1626346",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/stocks/dse-sme-index-jumps-5-bsec-cuts-investor-eligibility-threshold-tk10-lakh-1626286",
+    "title": "DSE SME index jumps 5% as BSEC cuts investor eligibility threshold to Tk10 lakh",
+    "link": "https://www.tbsnews.net/economy/stocks/dse-sme-index-jumps-5-bsec-cuts-investor-eligibility-threshold-tk10-lakh-1626286",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/import-surge-nearly-doubles-current-account-deficit-2b-4-months-1626251",
+    "title": "Import surge nearly doubles current account deficit to $2b in 4 months",
+    "link": "https://www.tbsnews.net/economy/import-surge-nearly-doubles-current-account-deficit-2b-4-months-1626251",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/debt-burden-emerging-bangladeshs-next-major-economic-vulnerability-debapriya-1626241",
+    "title": "Debt burden emerging as Bangladesh's next major economic vulnerability: Debapriya",
+    "link": "https://www.tbsnews.net/economy/debt-burden-emerging-bangladeshs-next-major-economic-vulnerability-debapriya-1626241",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/inflation-falls-797-nov-lowest-52-months-1625996",
+    "title": "Inflation falls to 7.97% in Nov, lowest in 52 months",
+    "link": "https://www.tbsnews.net/economy/inflation-falls-797-nov-lowest-52-months-1625996",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/foreign-policy/bangladesh-hopes-early-ganges-water-sharing-deal-india-titumir-1626506",
+    "title": "Bangladesh hopes for early Ganges water-sharing deal with India: Titumir",
+    "link": "https://www.tbsnews.net/foreign-policy/bangladesh-hopes-early-ganges-water-sharing-deal-india-titumir-1626506",
+    "description": "",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/world/myanmar-must-break-cycle-impunity-after-genocide-ruling-un-rights-chief-1626401",
+    "title": "Myanmar must break 'cycle of impunity' after genocide ruling: UN rights chief",
+    "link": "https://www.tbsnews.net/world/myanmar-must-break-cycle-impunity-after-genocide-ruling-un-rights-chief-1626401",
+    "description": "",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/air-force-detects-9-suspected-indian-uavs-trespassing-bangladeshs-airspace-ispr-1626306",
+    "title": "Air Force detects 9 suspected Indian UAVs violating Bangladesh airspace",
+    "link": "https://www.tbsnews.net/bangladesh/air-force-detects-9-suspected-indian-uavs-trespassing-bangladeshs-airspace-ispr-1626306",
+    "description": "",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/wastewater-surveillance-can-give-dhaka-early-warning-disease-outbreaks-study-1626266",
+    "title": "Wastewater surveillance can give Dhaka early warning of disease outbreaks: Study",
+    "link": "https://www.tbsnews.net/bangladesh/wastewater-surveillance-can-give-dhaka-early-warning-disease-outbreaks-study-1626266",
+    "description": "",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/hc-orders-removal-invasive-sucker-fish-dhakas-water-bodies-1625976",
+    "title": "HC orders removal of invasive sucker fish from Dhaka's water bodies",
+    "link": "https://www.tbsnews.net/bangladesh/hc-orders-removal-invasive-sucker-fish-dhakas-water-bodies-1625976",
+    "description": "",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/high-level-talks-underway-knf-secure-release-3-hostages-say-police-bgb-preparing-file",
+    "title": "High-level talks underway with KNF to secure release of 3 hostages, say police; BGB preparing to file case over ambush",
+    "link": "https://www.tbsnews.net/bangladesh/high-level-talks-underway-knf-secure-release-3-hostages-say-police-bgb-preparing-file",
+    "description": "",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/foreign-policy/top-un-rights-body-adopts-first-resolution-following-icj-judgment-rohingya-genocide",
+    "title": "Top UN rights body adopts first resolution following ICJ judgment on Rohingya genocide",
+    "link": "https://www.tbsnews.net/foreign-policy/top-un-rights-body-adopts-first-resolution-following-icj-judgment-rohingya-genocide",
+    "description": "",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/delhis-letter-ganges-treaty-dhaka-not-satisfied-response-1626411",
+    "title": "Delhi's letter on Ganges treaty: Dhaka not satisfied with response",
+    "link": "https://www.tbsnews.net/bangladesh/delhis-letter-ganges-treaty-dhaka-not-satisfied-response-1626411",
+    "description": "",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/iran-says-four-tankers-on-fire-after-hitting-mines-in-hormuz/article71789827.ece",
+    "title": "Iran says four tankers on fire after hitting mines in Hormuz",
+    "link": "https://www.thehindu.com/news/international/iran-says-four-tankers-on-fire-after-hitting-mines-in-hormuz/article71789827.ece",
+    "description": "",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/913661/bangladesh-hopes-india-will-take-effective-steps-to-finalise-ganges-water-sharing-deal",
+    "title": "Bangladesh hopes India will take effective steps to finalise Ganges water-sharing deal",
+    "link": "https://www.daily-sun.com/diplomacy/913661/bangladesh-hopes-india-will-take-effective-steps-to-finalise-ganges-water-sharing-deal",
+    "description": "",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/913344/dhaka-riyadh-discuss-bilateral-ties-pm-s-upcoming-saudi-visit",
+    "title": "Dhaka, Riyadh discuss bilateral ties, PM’s upcoming Saudi visit",
+    "link": "https://www.daily-sun.com/diplomacy/913344/dhaka-riyadh-discuss-bilateral-ties-pm-s-upcoming-saudi-visit",
+    "description": "",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://www.dawn.com/news/2049518/dhaka-delhi-tensions-deepen-over-ganges-treaty-hasinas-return",
+    "title": "Dhaka-Delhi tensions deepen over Ganges treaty, Hasina’s return",
+    "link": "https://www.dawn.com/news/2049518/dhaka-delhi-tensions-deepen-over-ganges-treaty-hasinas-return",
+    "description": "<p>DHAKA/NEW DELHI: Bangla­desh and India are facing growing diplomatic tensions over the poss­ible return of ousted prime minister Sheikh Hasina and uncertainty surrounding the <a href=\"https://www.dawn.com/news/2049430\">renewal</a> of a crucial water-sharing agreement governing the Ganges River.</p>\n<p>The disputes have added pressure to already strained bilateral rela­tions following Hasina’s <a href=\"https://www.dawn.com/news/1850450\">departure from Bangladesh</a> in August 2024, after a student-led uprising ended her 15-year-long rule.</p>\n<p>Sheikh Hasina, who had fled to India after nationwide protests against her regime, has <a href=\"https://www.dawn.com/news/2046735\">vowed to return home</a> in December despite being <a href=\"https://www.dawn.com/news/1955627\">sentenced to death</a> in absentia in November 2025 for crimes against humanity linked to the deadly crackdown on protesters. She denies the charges.</p>\n<p>In a statement relayed by her spok­e­sman, Hasina said she rema­ined determined to return. She had requested that Dhaka send an aircraft to bring her home on Dec 16, but the government rejected the request, insisting that her return must take place through formal extradition procedures.</p>\n<blockquote class=\"blockquote-level-1\">\n<p>Water-sharing treaty due to expire on 12th</p>\n</blockquote>\n<p>Her spokesman, Syed Mozammel Ali, said she had made alternative arrangements to return by other means. Her lawyers have also applied for a Bangladeshi passport through the country’s high commission in New Delhi after her diplomatic passport was revoked.</p>\n    <figure class=\"media  w-full sm:w-1/2  media--right  media--embed  media--uneven\">\n        <div class=\"media__item  media__item--newskitlink  \">    </div>\n        \n    </figure>\n<p>Bangladesh’s government has main­tained the self-exiled, ousted premier must be extradited rather than allowed to return using travel documents.</p>\n<p>Adviser to Prime Minister Tarique Rahman, Zahedur Rah­man, said Dhaka would not issue travel documents to facilitate the return of a convicted individual and reiterated that the government had formally requested her extradition.</p>\n<p>However, Bangladeshi authorities have confirmed that her passport application is under review.</p>\n<p>Home Minister Salahuddin Ahmed said officials were examining the legal basis of the application.</p>\n<p><strong>India maintains cautious position</strong></p>\n<p>India has so far avoided making a public commitment on Bangladesh’s extradition request.</p>\n<p>Indian Foreign Ministry spokesperson Randhir Jaiswal said on Nov 25 that the request was being examined in accordance with established legal procedures. He also clarified that Hasina’s possible voluntary ret­urn through a travel document was a separate matter from the extradition request.</p>\n<p>Violence flared in parts of Bangl­adesh after Hasina’s return annou­ncement. Authorities have accused supporters of her banned Awami League party of carrying out over 200 petrol bomb attacks in November. Rights group Ain o Salish Kendra has reported at least 17 deaths.</p>\n<p>Former Indian diplomat Dilip Sinha suggested that New Delhi might not intervene if Hasina chose to leave India voluntarily but the possibility of a move was dim.</p>\n<p>Meanwhile, another major dispute is threatening Bangladesh-India relations, as the 30-year Ganges water-sha­ring treaty is due to expire on Dec 12, with no agreement yet on its renewal.</p>\n    <figure class=\"media  w-full sm:w-1/2  media--right  media--embed  media--uneven\">\n        <div class=\"media__item  media__item--newskitlink  \">    </div>\n        \n    </figure>\n<p>Signed in 1996, the treaty regulat­es the sharing of Ganges waters at India’s Farakka Barrage in West Ben­gal before the river flows into Bangladesh.</p>\n<p>Bangladesh’s junior foreign mini­ster Humaiun Kobir said Dhaka had repeatedly approached New Delhi thr­ough diplomatic channels but formal negotiations had yet to begin. The deal renewal is important for Ban­gl­adesh’s dry-season irrigation, freshwater fisheries and water security.</p>\n<p>Without a renewed treaty or a replacement agreement, India will no longer be bound by the existing water-sharing formula guaranteeing downstream releases to Bangladesh.</p>\n<p>Adviser to PM on Finance and Pla­n­ning Rashed Al Mahmud Tit­umir said Bangladesh was eager to begin discussions with India to secure a fair agreement benefiting communities on both sides of the river.</p>\n<p>India claimed that discussions on water sharing should take place through the Joint Rivers Commission, though Bangladesh argues that the commission cannot independently conclude a legally binding agreement negotiated through diplomatic channels.</p>\n<p><em>Published in Dawn, December 7th, 2026</em></p>",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bangladesh/feed.xml",
+    "thumbnail": "https://i.dawn.com/large/2026/12/070318588528aa7.webp",
+    "thumbnail_type": "image/webp"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/court/hc-seeks-bangladesh-banks-explanation-suspension-mobile-banking-services-gopalganj",
+    "title": "HC seeks Bangladesh Bank's explanation on suspension of mobile banking services in Gopalganj",
+    "link": "https://www.tbsnews.net/bangladesh/court/hc-seeks-bangladesh-banks-explanation-suspension-mobile-banking-services-gopalganj",
+    "description": "The court directed the attorney general's office to consult relevant central bank officials and report back.",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/02/highcourt.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/graduate-unemployment-doubles-135-11-years-bids-study-1625356",
+    "title": "Graduate unemployment doubles to 13.5% in 11 years: BIDS study",
+    "link": "https://www.tbsnews.net/bangladesh/graduate-unemployment-doubles-135-11-years-bids-study-1625356",
+    "description": "Graduates now account for one-third of country’s unemployed.",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/11/30/unemployment_0.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/private-sector-credit-growth-remains-below-5-businesses-hold-back-borrowing-1625336",
+    "title": "Private sector credit growth remains below 5% as businesses hold back on borrowing",
+    "link": "https://www.tbsnews.net/bangladesh/private-sector-credit-growth-remains-below-5-businesses-hold-back-borrowing-1625336",
+    "description": "Credit growth edged up to 4.48% in October from 4.09% in September but remained well below the inflation rate, reflecting subdued investment demand.",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/07/06/private_sector_credit_growth.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/crime/400-sued-attack-joint-forces-gopalganj-1625306",
+    "title": "400 sued in attack on joint forces in Gopalganj",
+    "link": "https://www.tbsnews.net/bangladesh/crime/400-sued-attack-joint-forces-gopalganj-1625306",
+    "description": "According to the case statement, the attack took place in the Hiranyakandi area of the upazila on 30 November while joint forces members were removing a tree that had been felled and placed across a road.",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/11/19/untitled-1.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "7ebb672f-12f6-4a36-95a2-decc2401ba81",
+    "title": "Govt investigating whether any country is supplying arms to KNF: Humaiun Kobir",
+    "link": "https://en.prothomalo.com/bangladesh/rpz3mk9i0g",
+    "description": "<p>The government is investigating whether any country is supplying arms to the armed group Kuki-Chin National Front (KNF) in the hills, Foreign Affairs State Minister Humaiun Kobir has said.</p><p>He made the remarks while speaking to journalists at the Ministry of Foreign Affairs on Sunday evening.</p><p>In response to a question, Humaiun Kobir said the government, led by Prime Minister Tarique Rahman, would not tolerate any terrorist activities by the KNF on Bangladeshi territory under any circumstances.</p><p>The state minister urged the KNF to safely release the Border Guard Bangladesh (BGB) member and two drivers it abducted.</p><p>Stressing that no one had ever succeeded through terrorist or militant activities, he said, “There is still time. Return them. I urge the KNF terrorists to release those they have abducted from Bangladesh.”</p><p>Home Minister Salahuddin Ahmed said on Saturday that two countries had been named as possible supporters of the KNF.</p><p>Asked about the statement, the foreign affairs state minister said two countries suspected of seeking to destabilise Bangladesh had so far been identified, and the government was examining the information.</p><p>Humaiun Kobir added that the government was also investigating whether any country was providing the group with weapons.</p><p>The KNF launched a surprise attack on Thursday in the Hathichhara area, near the tri-junction of Bangladesh, India and Myanmar, between Bandarban and Rangamati. An army member and three BGB personnel were killed in the attack. The KNF also abducted a BGB member and two civilian drivers.</p><p>Efforts have been under way to rescue the three since the incident. However, their whereabouts remain unknown.</p><p>Speaking to Prothom Alo on Sunday, Bandarban Superintendent of Police (SP) Md Wahabul Islam Khandaker said discussions with the KNF were under way, alongside rescue efforts through various channels.</p><p>He expressed optimism about securing the safe release of the three hostages.</p><p>However, the SP declined to disclose who was conducting the negotiations or through whom they were being pursued.</p><p>Speaking to several leaders of the Bawm community, it was learnt that KNF leaders had acknowledged holding the three men in their custody.</p><p>Regarding their release, the KNF leaders said they had already outlined four demands in a Facebook post and had nothing further to add.</p><p>The four demands being circulated in the name of the KNF are: an end to security force operations; unconditional release of those arrested on allegations of involvement in KNF activities; negotiations over the group's demands with a view to reaching an understanding; and a decision on the release of the hostages through dialogue rather than the payment of ransom.</p>",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://media.prothomalo.com/prothomalo-english/2026-12-06/l8vbwo70/Humaiun-Kobir.avif?w=280",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/govt-targets-bringing-inflation-down-around-6-finance-minister-1624416",
+    "title": "Govt targets bringing inflation down to around 6%: Finance minister",
+    "link": "https://www.tbsnews.net/bangladesh/govt-targets-bringing-inflation-down-around-6-finance-minister-1624416",
+    "description": "",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/08/27/_julian_alvarez_1.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/knf-ambush-bodies-2-bgb-members-flown-home-1624411",
+    "title": "Bodies of 2 BGB members killed in KNF ambush flown home",
+    "link": "https://www.tbsnews.net/bangladesh/knf-ambush-bodies-2-bgb-members-flown-home-1624411",
+    "description": "",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/06/bgb_dead_body3.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/health/bangladesh-confirms-first-mpox-case-iedcr-1624276",
+    "title": "IEDCR confirms first mpox case in Bangladesh",
+    "link": "https://www.tbsnews.net/bangladesh/health/bangladesh-confirms-first-mpox-case-iedcr-1624276",
+    "description": "",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2022/11/29/25e7omhxejmtrkzc2yg2vm5oty.jpeg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/bgb-deploys-123-platoons-dhaka-7-other-districts-maintain-law-and-order-1624271",
+    "title": "BGB deploys 123 platoons in Dhaka, 7 other districts to maintain law and order",
+    "link": "https://www.tbsnews.net/bangladesh/bgb-deploys-123-platoons-dhaka-7-other-districts-maintain-law-and-order-1624271",
+    "description": "",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/09/8304771.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.thedailystar.net/news/power-and-energy/news/hc-stays-activities-bercs-lpg-tariff-recommendation-committee-six-months-4354246",
+    "title": "HC stays activities of BERC’s LPG tariff recommendation committee for six months",
+    "link": "https://www.thedailystar.net/news/power-and-energy/news/hc-stays-activities-bercs-lpg-tariff-recommendation-committee-six-months-4354246",
+    "description": "Issues rule asking why tariff fixation without public hearings should not be declared illegal",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.dhakatribune.com/bangladesh/426778/home-minister-vows-to-avenge-deaths-of-four",
+    "title": "Home minister vows to avenge deaths of four soldiers in KNF ambush",
+    "link": "https://www.dhakatribune.com/bangladesh/426778/home-minister-vows-to-avenge-deaths-of-four",
+    "description": "Home Minister Salahuddin Ahmed has vowed to avenge the deaths of 4 security personnel killed in an ambush by the armed terrorist group Kuki-Chin National Front (KNF) in the Hatichharapara area along the Bandarban-Rangamati border.\n\n“Our 4 brave soldiers – 3 members of the BGB and 1 from the Army – tried to defend every inch of our sacred land with their last drop of blood. We are a nation of heroes. We will not let the martyrs' blood go in vain; every drop of their blood will be avenged, Insha'Allah,” he said.\n\nThe minister made the remarks while briefing reporters ahead of the funeral prayers for Border Guard Bangladesh (BGB) members Lance Naik Md Rajib Zammaddar and Sepoy Mehedi Yasir, who were killed in the KNF ambush.\n\nThe funeral prayers were held at the training ground of the Force Support Wing at BGB Headquarters in Peelkhana, Dhaka, on Sunday.\n\nSenior Secretary of the Home Ministry Manzur Morshed Chowdhury and BGB Director General Major General Mohammad Ashrafuzzaman Siddiqui were present.\n\nDescribing the circumstances of the attack, Salahuddin said border road construction was underway in Hatichharapara, near the tri-junction of the Arakan, Mizoram and Bangladesh borders, under the supervision of the Bangladesh Army's Engineering Construction Battalion.\n\nHe said armed attackers suddenly ambushed security personnel who were assisting in transporting construction materials.\n\nFour members of the security forces were killed in the attack, while the assailants abducted 3 people – BGB Lance Naik Mofazzal Hossain and 2 civilian truck drivers.\n\nThe minister expressed determination to secure the safe release of the abducted individuals.\n\n“All-out efforts are underway to rescue the 3 abducted persons alive. We will continue our maximum efforts in whatever way necessary,” he said.\n\nCalling for national unity to protect the country's sovereignty, the minister alleged that attempts were being made to create instability through covert attacks and acts of arson inside the country, involving foreign conspiracies.\n\nHe described the border unrest as part of the same conspiracy.\n\nThe minister urged citizens to remain vigilant and united in safeguarding Bangladesh's independence, sovereignty, democracy and national unity.\n\n“The Bangladesh Army, BGB and all law enforcement agencies will fight to protect the country's independence and sovereignty, even with their last drop of blood,” he said.\n\nThe minister also assured the families of the deceased personnel of government support and rehabilitation.\n\nHe said the bereaved families would receive all financial benefits under government rules, along with special assistance from the BGB's own fund. The children of the deceased would also receive orphan allowances.\n\nIn keeping with BGB tradition, the force would take all possible steps to provide employment in the BGB or other government services to eligible and capable members of the bereaved families, both men and women, he added.\n\nSenior BGB officials, representatives of military and civilian departments, colleagues and family members of the deceased, and journalists from print and electronic media attended the funeral prayers.",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://ecdn.dhakatribune.net/contents/uploads/media/2026/12/06/ed530d5339659d0f2604b8bd554885e9-6b15301d66ff0.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/bangladesh/gross-forex-reserves-rise-to-3408b",
+    "title": "Gross forex reserves rise to $34.08b",
+    "link": "https://thefinancialexpress.com.bd/bangladesh/gross-forex-reserves-rise-to-3408b",
+    "description": "Gross forex reserves rise to $34.08b",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/913363/bhomra-customs-collects-tk816cr-revenue-in-five-months-amid-unrest",
+    "title": "Bhomra customs collects Tk816cr revenue in five months amid unrest",
+    "link": "https://www.daily-sun.com/business/913363/bhomra-customs-collects-tk816cr-revenue-in-five-months-amid-unrest",
+    "description": "Bhomra Customs House in Satkhira collected Tk816.01 crore in revenue during the first five months of FY2026-27 despite political unrest...",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/06/medium/Customs-6b153e5511370.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "0326877250cfce9b661fcdccffefd45d",
+    "title": "Remittance inflows rise 10.7% in nine months",
+    "link": "https://en.bonikbarta.com/bangladesh/GVD6u2ueYftNRzad/",
+    "description": "The sustained growth in remittance inflows is contributing to increased foreign currency supply and helping maintain economic stability.",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "7e7a311db8df8f9cbab380e74789a853",
+    "title": "Bangladesh adapts to Qatar LNG disruption with short-term deals",
+    "link": "https://en.bonikbarta.com/business/jB5LNHkdZftijuCb/",
+    "description": "The damaged Ras Laffan units will need another three years to resume production. Petrobangla, meanwhile, is meeting almost all domestic demand through alternative contracts and has all but exited the spot market, officials say.",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/913307",
+    "title": "RMG makers face Tk2,150cr bill for idle days: BGMEA",
+    "link": "https://www.daily-sun.com/business/913307",
+    "description": "Garment factories in Bangladesh face a Tk2,150 crore wage crisis after recent disruptions, heightened by a new minimum wage structure,",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/06/medium/13---06-12--26-ds-6b145c3ed6c87.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/913411/labour-unrest-damages-bangladesh-s-export-image-minister",
+    "title": "Labour unrest damages Bangladesh’s export image: Minister",
+    "link": "https://www.daily-sun.com/business/913411/labour-unrest-damages-bangladesh-s-export-image-minister",
+    "description": "",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://bdnews24.com/bangladesh/4vfp5o6qb0",
+    "title": "Bangladesh probing two countries' links to KNF: Humaiun",
+    "link": "https://bdnews24.com/bangladesh/4vfp5o6qb0",
+    "description": "[Bangladesh] Bangladesh probing two countries' links to KNF: Humaiun",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://media.assettype.com/bdnews24-english/2026-12-06/g4kwcqhl/humaiun_kabir_061226_01.jpg?w=300",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/last-page/rate-cuts-may-fail-to-revive-credit-hurt-small-savers-1796581402",
+    "title": "Rate cuts may fail to revive credit, hurt small savers",
+    "link": "https://today.thefinancialexpress.com.bd/last-page/rate-cuts-may-fail-to-revive-credit-hurt-small-savers-1796581402",
+    "description": "",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://today.thefinancialexpress.com.bd/uploads/1796581402.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/banking/moodys-slaps-very-weak-macro-rating-bangladesh-economic-woes-weigh-banks-1626496",
+    "title": "Moody's slaps 'Very Weak+' macro rating on Bangladesh as economic woes weigh on banks",
+    "link": "https://www.tbsnews.net/economy/banking/moodys-slaps-very-weak-macro-rating-bangladesh-economic-woes-weigh-banks-1626496",
+    "description": "Moody’s also downgraded Bangladesh’s economic strength by two notches, from Baa3 to Ba1.",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/09/15/moodys-and-bangladesh.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/nbr/nbr-introduces-automated-system-prevent-arbitrary-shipment-detention-1626491",
+    "title": "NBR introduces automated system to prevent arbitrary shipment detention",
+    "link": "https://www.tbsnews.net/nbr/nbr-introduces-automated-system-prevent-arbitrary-shipment-detention-1626491",
+    "description": "Consignment inspections will be conducted based on specific intelligence, with the system recording examination findings and the time taken to complete each inspection.",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/11/16/unf8rq1f.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://bdnews24.com/bangladesh/8jih0d24lw",
+    "title": "Sea depression may turn into cyclone",
+    "link": "https://bdnews24.com/bangladesh/8jih0d24lw",
+    "description": "[Bangladesh] Sea depression may turn into cyclone",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://media.assettype.com/bdnews24-english/2026-11-14/opz95l9k/weather_office_141024_03_1728905812.avif?w=300",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.dhakatribune.com/bangladesh/foreign-affairs/426906/official-india-responds-to-bangladesh%E2%80%99s-letter-on",
+    "title": "India responds to Bangladesh’s letter on Ganges treaty, offers no renewal hope",
+    "link": "https://www.dhakatribune.com/bangladesh/foreign-affairs/426906/official-india-responds-to-bangladesh%E2%80%99s-letter-on",
+    "description": "India has responded to Bangladesh’s request for talks on renewing the Ganges Water Sharing Treaty, reaffirming its commitment to a fruitful, mutually beneficial and forward-looking partnership but making no specific reference to the treaty’s renewal.\n\nState Minister for Water Resources Forhad Hossain Azad confirmed the development on Monday.\n\nAccording to sources, Water Resources Minister Shahiduddin Chowdhury Anee wrote to Indian Jal Shakti Minister CR Patil on November 17, inviting him to discuss the renewal of the treaty. India’s Ministry of Jal Shakti replied on Saturday.\n\nIn his response, Patil said India remained committed to a fruitful, mutually beneficial and forward-looking partnership with Bangladesh. He also expressed hope that the leadership of both countries would provide the necessary guidance to further strengthen bilateral cooperation.\n\nAzad said the reply contained no specific commitment or proposal concerning the treaty’s renewal, despite Bangladesh’s repeated requests for discussions. He described the language as diplomatic courtesy rather than a substantive response to Dhaka’s concerns.\n\nBangladesh had earlier sent another letter to India on November 15, seeking talks on the issue.\n\nThe state minister said Bangladesh had repeatedly pursued the matter and formed a high-level committee led by Dr Rashed Al Titu­mir to work on treaty renewal. However, he said, the committee had yet to receive any cooperation from India.\n\nNoting that work involving the Joint Rivers Commission was continuing, Azad expressed hope that India would agree to renew the treaty and demonstrate its commitment to friendly relations through such an agreement.\n\nHe said the treaty’s 30-year term expires on December 12, but its operational period extends until December 31 or January 1. Bangladesh therefore hopes to secure a renewal within the remaining period, even if the formal expiry date passes.",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://ecdn.dhakatribune.net/contents/uploads/media/2026/12/06/8abf195dbe18e5d184e8a4377edfc805-6b1570b023d9d.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.dhakatribune.com/bangladesh/426862/suspicious-drones-raise-alarm-along-bangladesh",
+    "title": "Suspicious drones raise alarm along Bangladesh borders",
+    "link": "https://www.dhakatribune.com/bangladesh/426862/suspicious-drones-raise-alarm-along-bangladesh",
+    "description": "Suspicious drone activity along Bangladesh’s borders is emerging as a new security concern, with sightings reported near settlements and security installations along the Indian and Myanmar borders.\n\nWhile one incident involved a drone identified as belonging to India’s Border Security Force (BSF), suspicions in other cases have centred on armed groups in the Chittagong Hill Tracts and Myanmar. However, the operators and purposes of several reported flights remain unconfirmed.\n\nThe latest incident occurred on the night of November 27 in Baghaichari, Rangamati, where members of Border Guard Bangladesh (BGB) fired at three suspicious drones spotted near the Mizoram border. The drones moved away after the shots were fired, and security was subsequently tightened in the area.\n\nLieutenant Colonel Md Zahidul Islam Zahid, commander of the 27 BGB Marishya Battalion, said the drones were spotted well inside Bangladesh, making it less likely that they had been operated from across the border. He suspected that a local armed group might have been behind the flights.\n\nArmed groups linked to the Parbatya Chattagram Jana Samhati Samiti (JSS) and the United People's Democratic Front (UPDF) are active in the area and sometimes use drones to monitor rival groups, he said. However, BGB has not established who operated the three drones or why.\n\nMajor Sakib Ishrak Apurbo, deputy commander of the Marishya Zone, said precautionary measures had been taken after the sighting. He also warned that parties could exploit the prevailing situation in the hills to create unrest.\n\nOn May 5, a drone belonging to India’s BSF fell into a cornfield inside Bangladesh near the Muglibari border in Burimari Union of Patgram, Lalmonirhat. BGB recovered the device and took it into custody.\n\nLieutenant Colonel Syed Fazle Muneem, then commander of the 61 BGB Teesta Battalion, said the BSF had contacted BGB and acknowledged ownership of the drone, which it said had fallen into Bangladesh because of a technical malfunction. The Indian force also sought its return, and the matter was reported to higher authorities.\n\nThe incident was significant because the drone was recovered and its ownership acknowledged. However, it was not established whether Bangladesh's airspace had been violated deliberately.\n\nOther sightings have also been reported along the Indian border. On May 30, 2025, four drones were seen flying over Bangladesh's airspace near the Baraibari border in Rowmari, Kurigram, reportedly circling for around half an hour. BGB confirmed the incident, but the BSF denied allegations that it had operated the drones.\n\nFurther allegations of Indian drone activity emerged near Patgram in July 2025.\n\nConcern has also spread to the Myanmar border and adjoining coastal areas. On April 2, two drones were seen flying over Saint Martin's Island in Cox's Bazar for nearly an hour.\n\nActing chairman of Saint Martin's Union Parishad Foyezul Islam said locals believed the drones had come from Myanmar and might have been part of surveillance by the Arakan Army, which is active along the border. Security agencies, however, have not confirmed any link to the group.\n\nThe ongoing conflict in Myanmar's Rakhine State and the activities of armed groups near the border have added to concerns over Bangladesh's coastal and border airspace.\n\nSecurity sources say not all drones seen near the borders are foreign or hostile. BGB also uses drones to monitor border conditions and prevent illegal crossings and cross-border crimes. However, unauthorised flights could be used to collect sensitive information about security installations and the movements of personnel.\n\nSecurity analyst and former military officer A R M Shahidul Islam, also known as Abu Rushd, told Dhaka Tribune that gathering information about the movements and activities of Bangladesh's security forces could be a key purpose of the suspicious flights.\n\nHe also claimed that a Middle Eastern country was providing technical assistance to Myanmar's military to manufacture drones, raising the possibility that such devices could be used to monitor Bangladesh. This claim has not been independently established.\n\nAt the 57th director general-level border conference between BGB and BSF, held in New Delhi from June 8 to 11 this year, Bangladesh was expected to raise concerns over India's use of drones near the border. The two forces later pledged to maintain peace and stability, prevent cross-border crimes and strengthen cooperation. However, no specific decision on preventing unauthorised drone incursions into Bangladesh's airspace was made public.\n\nBGB has been expanding its technological capacity to monitor and protect the borders. According to a home ministry report on implementation of its 180-day action plan, the force had procured 137 drones and 10 anti-drone systems using its own funds as of August 16.\n\nThe drones include 82 surveillance devices, 50 thermal-imaging drones and five medium-range drones. BGB has also established a Shimanto School of Surveillance and Drone Warfare in Sylhet to improve personnel's skills in technology-based border monitoring.\n\nColonel SM Shafiqul Rahman, deputy regional commander of BGB's South-West Region, said on Saturday that the force had increased manpower and patrols alongside introducing new technology.\n\nBGB Director (Operations) Lieutenant Colonel Md Mahbub Murshed Rahman said the deployment of BGB personnel to maintain law and order inside the country had not weakened the force's border surveillance capacity.\n\nAbu Rushd, however, questioned whether Bangladesh had sufficient capability to counter unauthorised drones. He said effective counter-drone systems required advanced technology and equipment, which Bangladesh should seek through stronger defence cooperation with technologically advanced countries.\n\nHe argued that political opposition to defence cooperation could hinder the acquisition of necessary capabilities, stressing the need for a pragmatic approach to foreign and defence relations in the interest of national security.\n\nUnder Article 1 of the 1944 Chicago Convention, every state has complete and exclusive sovereignty over the airspace above its territory. Article 3(c) says state aircraft cannot fly over another state's territory without authorisation, while Article 8 requires special permission for the operation of unmanned civil aircraft.\n\nAfter the 2025 drone incident in Rowmari, Supreme Court lawyer Ishrat Hasan said using another country's airspace without permission violated international law. She stressed the need for stronger diplomatic engagement and conclusive evidence to prevent such activity.\n\nSecurity analysts say traditional border measures, including fences, outposts and regular patrols, are no longer sufficient to address emerging aerial threats. Bangladesh needs the technology to detect and counter suspicious drones, identify their operators and determine what information they may be collecting.\n\nWhere foreign involvement is established, they say, diplomatic action will also be necessary to seek redress.",
+    "published": "Tue, 08 Dec 2026 17:17:44 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://ecdn.dhakatribune.net/contents/uploads/media/2026/12/07/ff95024b69b89ef5f7d2e6fda8048490-6b16660074117.jpg",
+    "thumbnail_type": "image/jpeg"
   }
 ]
