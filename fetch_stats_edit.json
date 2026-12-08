@@ -1,22 +1,22 @@
 {
   "per_feed": {
     "https://evilgodfahim.github.io/edit/daily_feed.xml": {
-      "fetched": 71,
-      "passed_age": 67,
-      "capped": 67
+      "fetched": 53,
+      "passed_age": 51,
+      "capped": 51
     }
   },
   "per_method": {
     "KL": 0,
-    "DIRECT": 71
+    "DIRECT": 53
   },
-  "total_fetched": 71,
-  "total_passed_age": 67,
-  "total_new": 67,
-  "total_english": 67,
+  "total_fetched": 53,
+  "total_passed_age": 51,
+  "total_new": 51,
+  "total_english": 51,
   "total_skipped_bangla": 0,
-  "total_signal": 10,
-  "total_signal_deduped": 10,
-  "timestamp": "2026-12-07T09:04:03.163202",
-  "total_signal_mistral": 10
+  "total_signal": 19,
+  "total_signal_deduped": 19,
+  "timestamp": "2026-12-08T11:21:34.691816",
+  "total_signal_mistral": 19
 }
