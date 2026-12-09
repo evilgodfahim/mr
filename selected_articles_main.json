@@ -168102,5 +168102,627 @@
     "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
     "thumbnail": "https://ecdn.dhakatribune.net/contents/uploads/media/2026/12/07/ff95024b69b89ef5f7d2e6fda8048490-6b16660074117.jpg",
     "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.dhakatribune.com/bangladesh/426973/minister-third-terminal-set-to-become-operational",
+    "title": "Minister: Third terminal set to become operational after deal with Japan",
+    "link": "https://www.dhakatribune.com/bangladesh/426973/minister-third-terminal-set-to-become-operational",
+    "description": "<b>Importance:</b> 34.3 | <b>Covered by:</b> 3 feeds | <b>Reputation:</b> 8.7<br /><br /><b>Matched titles:</b><br />- <a href=\"https://www.tbsnews.net/economy/aviation/third-terminal-set-become-operational-after-deal-japan-minister-1626846\">Third terminal set to become operational after deal with Japan: Minister</a><br />- <a href=\"https://www.daily-sun.com/bangladesh/913737/third-terminal-set-to-become-operational-after-deal-with-japan-minister\">Third terminal set to become operational after deal with Japan: Minister</a>",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/ecnec-approves-8-projects-involving-tk72745cr-1627191",
+    "title": "Ecnec approves 8 projects involving Tk72,745cr",
+    "link": "https://www.tbsnews.net/bangladesh/ecnec-approves-8-projects-involving-tk72745cr-1627191",
+    "description": "<b>Importance:</b> 33.7 | <b>Covered by:</b> 3 feeds | <b>Reputation:</b> 7.3<br /><br /><b>Matched titles:</b><br />- <a href=\"https://www.daily-sun.com/business/913748/ecnec-approves-eight-projects-involving-tk72-745cr\">ECNEC approves eight projects involving Tk72,745cr</a><br />- <a href=\"https://www.newagebd.net/post/country/325970/ecnec-approves-eight-projects-involving-tk-72745cr\">ECNEC approves eight projects involving Tk 72,745cr</a>",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/adb-lends-200m-upgrade-power-distribution-network-around-dhaka-1627006",
+    "title": "ADB lends $200m to upgrade power distribution network around Dhaka",
+    "link": "https://www.tbsnews.net/bangladesh/adb-lends-200m-upgrade-power-distribution-network-around-dhaka-1627006",
+    "description": "<b>Importance:</b> 24.0 | <b>Covered by:</b> 2 feeds | <b>Reputation:</b> 8.0<br /><br /><b>Matched titles:</b><br />- <a href=\"https://unb.com.bd/category/Business/adb-bangladesh-sign-200m-loan-deal-to-upgrade-power-distribution-network-around-dhaka/202305\">ADB, Bangladesh sign $200m loan deal to upgrade power distribution network around Dhaka</a>",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.thedailystar.net/business/economy/news/forex-market-stays-volatile-despite-12b-injection-4356086",
+    "title": "Forex market stays volatile despite $1.2b injection",
+    "link": "https://www.thedailystar.net/business/economy/news/forex-market-stays-volatile-despite-12b-injection-4356086",
+    "description": "<b>Importance:</b> 17.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 14.0",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/banking/bank-accounts-holding-over-tk1cr-rise-3918-three-months-1627421",
+    "title": "Crore-taka bank accounts rise by 3,918 in 3 months, deposits surge Tk29,000cr",
+    "link": "https://www.tbsnews.net/economy/banking/bank-accounts-holding-over-tk1cr-rise-3918-three-months-1627421",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/corporates/unesco-report-highlights-bangladeshs-progress-and-gaps-girls-education-1627041",
+    "title": "Unesco report highlights Bangladesh’s progress and gaps in girls’ education",
+    "link": "https://www.tbsnews.net/economy/corporates/unesco-report-highlights-bangladeshs-progress-and-gaps-girls-education-1627041",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/moodys-very-weak-assessment-exposes-bangladeshs-deep-banking-sector-crisis-says-economist",
+    "title": "Moody's 'Very Weak+' assessment exposes Bangladesh's deep banking sector crisis, says economist Selim Raihan",
+    "link": "https://www.tbsnews.net/economy/moodys-very-weak-assessment-exposes-bangladeshs-deep-banking-sector-crisis-says-economist",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/energy/gas-consumption-falls-11-year-low-domestic-production-drops-9-1627681",
+    "title": "Gas consumption falls to 11-year low as domestic production drops 9%",
+    "link": "https://www.tbsnews.net/economy/energy/gas-consumption-falls-11-year-low-domestic-production-drops-9-1627681",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/stocks/dhaka-stocks-extend-rally-insurance-bank-shares-drive-30-turnover-surge-1627576",
+    "title": "Dhaka stocks extend rally as insurance, bank shares drive 30% turnover surge",
+    "link": "https://www.tbsnews.net/economy/stocks/dhaka-stocks-extend-rally-insurance-bank-shares-drive-30-turnover-surge-1627576",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/stocks/bsec-fines-sonali-papers-former-board-tk1131cr-over-financial-irregularities-1627461",
+    "title": "BSEC fines Sonali Paper's former board Tk113.1cr over financial irregularities",
+    "link": "https://www.tbsnews.net/economy/stocks/bsec-fines-sonali-papers-former-board-tk1131cr-over-financial-irregularities-1627461",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/rmg/labour-leaders-say-2500-garment-workers-dismissed-suspended-after-wage-protests-1626906",
+    "title": "Labour leaders say 2,500 garment workers dismissed, suspended after wage protests",
+    "link": "https://www.tbsnews.net/economy/rmg/labour-leaders-say-2500-garment-workers-dismissed-suspended-after-wage-protests-1626906",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/far-right-afd-to-lead-german-state-for-first-time-since-world-war-ii/202314",
+    "title": "Far-right AfD to lead German state for first time since World War II",
+    "link": "https://unb.com.bd/category/World/far-right-afd-to-lead-german-state-for-first-time-since-world-war-ii/202314",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/europe/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down-1626671",
+    "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+    "link": "https://www.tbsnews.net/worldbiz/europe/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down-1626671",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+    "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/middle-east/houthi-drone-targets-saudi-gas-station-four-people-reported-injured-coalition",
+    "title": "Houthi drone targets Saudi gas station, four people reported injured, coalition says",
+    "link": "https://www.tbsnews.net/worldbiz/middle-east/houthi-drone-targets-saudi-gas-station-four-people-reported-injured-coalition",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/china/china-unveils-new-submarine-hunting-capabilities-it-seeks-protect-aircraft-carriers",
+    "title": "China unveils new submarine-hunting capabilities as it seeks to protect aircraft carriers",
+    "link": "https://www.tbsnews.net/worldbiz/china/china-unveils-new-submarine-hunting-capabilities-it-seeks-protect-aircraft-carriers",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/iran-says-three-oil-tankers-hit-mines-in-strait-of-hormuz-amid-rising-mideast-tensions/202276",
+    "title": "Iran says three oil tankers hit mines in Strait of Hormuz amid rising Mideast tensions",
+    "link": "https://unb.com.bd/category/World/iran-says-three-oil-tankers-hit-mines-in-strait-of-hormuz-amid-rising-mideast-tensions/202276",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/asia/world-bank-cuts-myanmar-growth-forecast-1-amid-conflict-inflation-1627486",
+    "title": "World Bank cuts Myanmar growth forecast to 1% amid conflict, inflation",
+    "link": "https://www.tbsnews.net/worldbiz/asia/world-bank-cuts-myanmar-growth-forecast-1-amid-conflict-inflation-1627486",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/world/south-asia/pakistan-says-it-killed-dozens-afghanistan-after-barrick-mine-attack-1627261",
+    "title": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack",
+    "link": "https://www.tbsnews.net/world/south-asia/pakistan-says-it-killed-dozens-afghanistan-after-barrick-mine-attack-1627261",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/china/chinas-trade-surplus-hits-record-116t-exports-remain-strong-1626611",
+    "title": "China's trade surplus hits record $1.16t as exports remain strong",
+    "link": "https://www.tbsnews.net/worldbiz/china/chinas-trade-surplus-hits-record-116t-exports-remain-strong-1626611",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/us-sanctions-global-network-accused-of-transporting-iranian-oil/202360",
+    "title": "US sanctions global network accused of transporting Iranian oil",
+    "link": "https://unb.com.bd/category/World/us-sanctions-global-network-accused-of-transporting-iranian-oil/202360",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/world/chinese-experts-installed-machinery-iranian-factory-run-us-sanctioned-aerospace-firm-sources",
+    "title": "Chinese experts installed machinery at Iranian factory run by US-sanctioned aerospace firm, sources say",
+    "link": "https://www.tbsnews.net/world/chinese-experts-installed-machinery-iranian-factory-run-us-sanctioned-aerospace-firm-sources",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
+    "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/world/uk-pm-burnham-and-openais-altman-discuss-international-ai-safeguards-1627446",
+    "title": "UK PM Burnham and OpenAI's Altman discuss international AI safeguards",
+    "link": "https://www.tbsnews.net/world/uk-pm-burnham-and-openais-altman-discuss-international-ai-safeguards-1627446",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/europe/uk-supply-ukraine-new-storm-shadow-missiles-zelenskiy-warns-russian-threats-1626531",
+    "title": "UK to supply Ukraine with new Storm Shadow missiles as Zelenskiy warns of Russian threats",
+    "link": "https://www.tbsnews.net/worldbiz/europe/uk-supply-ukraine-new-storm-shadow-missiles-zelenskiy-warns-russian-threats-1626531",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/us-news/us-envoy-jared-kushner-says-us-ukrainian-european-military-officials-to-hold-ukraine-talks-in-coming-days-101796768033483.html",
+    "title": "Kushner says US, Ukrainian, European military officials to hold Ukraine talks in coming days",
+    "link": "https://www.hindustantimes.com/world-news/us-news/us-envoy-jared-kushner-says-us-ukrainian-european-military-officials-to-hold-ukraine-talks-in-coming-days-101796768033483.html",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/politics/11-party-alliance-urges-govt-strengthen-airspace-security-over-reported-indian",
+    "title": "11-party alliance urges govt to strengthen airspace security over reported Indian drone incursions",
+    "link": "https://www.tbsnews.net/bangladesh/politics/11-party-alliance-urges-govt-strengthen-airspace-security-over-reported-indian",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/health/measles-death-toll-reaches-1432-7-more-children-die-1627196",
+    "title": "Measles: Death toll reaches 1,432 as 7 more children die",
+    "link": "https://www.tbsnews.net/bangladesh/health/measles-death-toll-reaches-1432-7-more-children-die-1627196",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/joint-forces-close-3-hostages-held-knf-near-border-army-1626856",
+    "title": "Joint forces close to location of 3 hostages held by KNF near border: Army",
+    "link": "https://www.tbsnews.net/bangladesh/joint-forces-close-3-hostages-held-knf-near-border-army-1626856",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/foreign-ministry-summons-indian-envoy-over-9-drones-violating-bangladesh-airspace-1626851",
+    "title": "Intrusion of Indian UAVs: Dhaka shares its concerns with Delhi",
+    "link": "https://www.tbsnews.net/bangladesh/foreign-ministry-summons-indian-envoy-over-9-drones-violating-bangladesh-airspace-1626851",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/874-killed-1485-injured-road-accidents-oct-nov-rsf-1626811",
+    "title": "874 killed, 1,485 injured in road accidents in Oct-Nov: RSF",
+    "link": "https://www.tbsnews.net/bangladesh/874-killed-1485-injured-road-accidents-oct-nov-rsf-1626811",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/un-rights-council-urges-myanmar-to-act-on-icj-genocide-ruling-as-rohingya-violence-continues-101796694766925.html",
+    "title": "UN rights council urges Myanmar to act on ICJ genocide ruling as Rohingya violence continues",
+    "link": "https://www.hindustantimes.com/world-news/un-rights-council-urges-myanmar-to-act-on-icj-genocide-ruling-as-rohingya-violence-continues-101796694766925.html",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
+    "title": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
+    "link": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/usa/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-congress",
+    "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
+    "link": "https://www.tbsnews.net/worldbiz/usa/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-congress",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/us-news/us-trade-deficit-jumps-15-to-120-3-billion-in-october-as-ai-data-centre-imports-drive-19-month-high-101796743852557.html",
+    "title": "US trade deficit jumps 15% to $120.3 billion in October as AI data centre imports drive 19-month high",
+    "link": "https://www.hindustantimes.com/world-news/us-news/us-trade-deficit-jumps-15-to-120-3-billion-in-october-as-ai-data-centre-imports-drive-19-month-high-101796743852557.html",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt?traffic_source=rss",
+    "title": "Far-right AfD’s Ulrich Siegmund elected premier in Germany’s Saxony-Anhalt",
+    "link": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt?traffic_source=rss",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.scmp.com/news/china/article/3377200/chinas-subsidies-fuel-global-industrial-policy-arms-race-report-finds",
+    "title": "China’s subsidies fuel global industrial policy arms race, report finds",
+    "link": "https://www.scmp.com/news/china/article/3377200/chinas-subsidies-fuel-global-industrial-policy-arms-race-report-finds",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/zelenskyy-urges-us-to-put-more-pressure-on-russia-amid-aid-uncertainty/202349",
+    "title": "Zelenskyy urges US to put more pressure on Russia amid aid uncertainty",
+    "link": "https://unb.com.bd/category/World/zelenskyy-urges-us-to-put-more-pressure-on-russia-amid-aid-uncertainty/202349",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/afghanistan-strikes-pakistans-balochistan-in-retaliation-for-airstrikes/article71793274.ece",
+    "title": "Afghanistan says it struck targets in Pakistan’s Balochistan in retaliation for airstrikes",
+    "link": "https://www.thehindu.com/news/international/afghanistan-strikes-pakistans-balochistan-in-retaliation-for-airstrikes/article71793274.ece",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/913730/bangladesh-condemns-attack-on-workers-camp-at-pakistan-s-reko-diq-mine",
+    "title": "Bangladesh condemns attack on workers’ camp at Pakistan’s Reko Diq mine",
+    "link": "https://www.daily-sun.com/diplomacy/913730/bangladesh-condemns-attack-on-workers-camp-at-pakistan-s-reko-diq-mine",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/913722/defence-adviser-stresses-stronger-bangladesh-china-defence-cooperation",
+    "title": "Defence Adviser stresses stronger Bangladesh-China defence cooperation",
+    "link": "https://www.daily-sun.com/diplomacy/913722/defence-adviser-stresses-stronger-bangladesh-china-defence-cooperation",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://daily-sun.com/diplomacy/913661/bangladesh-hopes-india-will-take-effective-steps-to-finalise-ganges-water-sharing-deal",
+    "title": "Bangladesh hopes India will take effective steps to finalise Ganges water-sharing deal",
+    "link": "https://daily-sun.com/diplomacy/913661/bangladesh-hopes-india-will-take-effective-steps-to-finalise-ganges-water-sharing-deal",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/913761/india-s-letter-makes-no-explicit-proposal-for-ganges-treaty-talks-humaiun",
+    "title": "India's letter makes no explicit proposal for Ganges treaty talks: Humaiun",
+    "link": "https://www.daily-sun.com/diplomacy/913761/india-s-letter-makes-no-explicit-proposal-for-ganges-treaty-talks-humaiun",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://news.un.org/feed/view/en/story/2026/12/1168955",
+    "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168955",
+    "description": "The first ever United Nations Youth Townhall kicked off on Tuesday in Heidelberg, Germany, with more than 1,300 youth and leaders from the UN, academia and the private sector from over 180 countries gathering to take action on the world’s most pressing issues.&nbsp;",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/org/daily_feed.xml"
+  },
+  {
+    "id": "https://news.un.org/feed/view/en/story/2026/12/1168963",
+    "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1168963",
+    "description": "Somalia is back in the top10 humanitarian appeals for 2027 as civilians face the “absolutely catastrophic consequences of funding cuts to the response,”&nbsp;Gemma Connel of the UN's Office for the Coordination of Humanitarian Affairs (OCHA) told journalists&nbsp;in New York on Tuesday,&nbsp;briefing from&nbsp;the country’s capital&nbsp;Mogadishu. &nbsp;",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/org/daily_feed.xml"
+  },
+  {
+    "id": "https://www.ipsnews.net/2026/12/come-january-will-the-un-remain-virtually-headless/",
+    "title": "Come January, Will the UN Remain Virtually Headless?",
+    "link": "https://www.ipsnews.net/2026/12/come-january-will-the-un-remain-virtually-headless/",
+    "description": "The 15-member Security Council, one of the most politically-powerful bodies at the UN, armed with veto powers, seems deadlocked, as of November 30, on the election of a new secretary-general (SG)–- despite 10 rounds of straw polls. Among the suggestions floating around the corridors of the UN and the delegate&#8217;s lounge: should the current Secretary-General [&#8230;]",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/org/daily_feed.xml"
+  },
+  {
+    "id": "https://www.dawn.com/news/2050063/heat-rain-drive-surge-in-dengue-in-bangladesh",
+    "title": "Heat, rain drive surge in dengue in Bangladesh",
+    "link": "https://www.dawn.com/news/2050063/heat-rain-drive-surge-in-dengue-in-bangladesh",
+    "description": "<p>Patients fill the corridors of a Bangladesh hospital, some sprawled on the floor, as mosquito-borne dengue infections surge after record-beating heat and rain.</p>\n<p>Experts say the unusual weather is helping the Aedes mosquito that transmits the virus to breed well into what is considered the winter season.</p>\n<p>The resulting rise in the number of patients suffering from dengue is straining hospital services in Bangladesh.</p>\n<p>The dengue virus is spread by the bites of infected mosquitoes, causing fevers, headaches, nausea, vomiting, muscle pain and, in the most serious cases, death.</p>\n<p>Schoolteacher Safia Khatun Sheuli rushed to hospital in early December with her only son, a 21-year-old college student, when his condition worsened in the middle of the night.</p>\n    <figure class=\"media  w-full  sm:w-full  media--  \">\n        <div class=\"media__item  \"><img alt=\"This photograph taken on November 4, 2024 shows a general view of dengue ward inside the Shaheed Suhrawardy Medical College and Hospital in Dhaka. In a children&rsquo;s ward for dengue in Bangladesh&rsquo;s capital, patients are squeezed two to a bed as cases rise well after the usual season for the potentially deadly mosquito-borne virus.  &mdash; AFP\" height=\"480\" src=\"https://i.dawn.com/large/2019/09/5d8b45b19e56f.jpg\" width=\"800\" /></div>\n        <figcaption class=\"media__caption  \">This photograph taken on November 4, 2024 shows a general view of dengue ward inside the Shaheed Suhrawardy Medical College and Hospital in Dhaka. In a children’s ward for dengue in Bangladesh’s capital, patients are squeezed two to a bed as cases rise well after the usual season for the potentially deadly mosquito-borne virus.  — AFP</figcaption>\n    </figure>\n<p>“I lost my husband a few years ago, and this boy is my only hope,” Sheuli, 35, told <em>AFP</em> this week as she clutched his hand at Dhaka’s Mugda Medical College and Hospital.</p>\n<p>“It is a dire situation. Dengue seems to have reached every household,” she added.</p>\n<p>While Sheuli managed to secure a bed in a dedicated dengue ward, many other patients were less fortunate, lying side by side on the floor in a facility running at three times its capacity.</p>\n    <figure class=\"media  w-full  sm:w-full  media--  \">\n        <div class=\"media__item  \"><img alt=\"In this photograph taken on November 4, 2024, an elderly woman suffering from dengue fever is being treated at the Shaheed Suhrawardy Medical College and Hospital in Dhaka. In a children&rsquo;s ward for dengue in Bangladesh&rsquo;s capital, patients are squeezed two to a bed as cases rise well after the usual season for the potentially deadly mosquito-borne virus. &mdash; AFP\" height=\"480\" src=\"https://i.dawn.com/large/2024/11/0716023350bc78a.jpg\" width=\"800\" /></div>\n        <figcaption class=\"media__caption  \">In this photograph taken on November 4, 2024, an elderly woman suffering from dengue fever is being treated at the Shaheed Suhrawardy Medical College and Hospital in Dhaka. In a children’s ward for dengue in Bangladesh’s capital, patients are squeezed two to a bed as cases rise well after the usual season for the potentially deadly mosquito-borne virus. — AFP</figcaption>\n    </figure>\n<p>The scenes underscore a growing reality for the low-lying South Asian nation of 170 million people: dengue is no longer confined to the regular monsoon season from June to September.</p>\n<p>While the country suffered its worst-ever dengue outbreak in 2023 with more than 321,000 cases, this year’s late-season surge has been unusually intense, too.</p>\n<p>Authorities recorded 44,691 dengue patients in November, compared with 40,716 during the same month in 2023.</p>\n<p>So far this year, a total of 187,270 dengue cases and 538 deaths have been recorded.</p>\n<p>Dengue virus infections used to ease by mid-October, said the hospital’s deputy director, Muhammad Nurul Islam.</p>\n<p>“That has changed,” he told <em>AFP.</em></p>\n<p>“The monsoon now starts earlier and although winter has officially arrived, we are still experiencing rainfall.”</p>\n<h2><a class=\"heading-permalink\" href=\"https://evilgodfahim.github.io/bangladesh/feed.xml#mosquitoes-thriving\" id=\"mosquitoes-thriving\" tabindex=\"-1\" title=\"Permalink\"></a>Mosquitoes thriving</h2>\n<p>A tropical depression brought fresh rain to parts of the country just weeks ago.</p>\n<p>“We see an upward trend in dengue cases whenever it rains,” Islam said.</p>\n<p>The World Health Organisation has warned that dengue and other mosquito-borne viruses are spreading faster due to erratic weather patterns driven by climate change.</p>\n    <figure class=\"media  w-full  sm:w-full  media--  \">\n        <div class=\"media__item  \"><img alt=\"This photograph taken on November 4, 2024 shows a general view of dengue ward inside the Shaheed Suhrawardy Medical College and Hospital in Dhaka. In a children&rsquo;s ward for dengue in Bangladesh&rsquo;s capital, patients are squeezed two to a bed as cases rise well after the usual season for the potentially deadly mosquito-borne virus.  &mdash; AFP\" height=\"480\" src=\"https://i.dawn.com/large/2024/11/071555330088029.jpg\" width=\"800\" /></div>\n        <figcaption class=\"media__caption  \">This photograph taken on November 4, 2024 shows a general view of dengue ward inside the Shaheed Suhrawardy Medical College and Hospital in Dhaka. In a children’s ward for dengue in Bangladesh’s capital, patients are squeezed two to a bed as cases rise well after the usual season for the potentially deadly mosquito-borne virus.  — AFP</figcaption>\n    </figure>\n<p>The length of the rainy season is directly linked to the breeding of Aedes mosquitoes, said entomologist Kabirul Bashar of Jahangirnagar University.</p>\n<p>Identifiable by its black-and-white striped legs, the Aedes mosquito breeds in stagnant pools of water.</p>\n<p>“Not only in November, but the number of patients will also be higher in December and January if the rain lingers,” Bashar told <em>AFP.</em></p>\n<p>“The density of mosquitoes has increased because of the rainfall this year,” he added.</p>\n<p>Bangladesh’s meteorological office said rainfall in November was more than twice the monthly average.</p>\n<p>Two bouts of rain associated with cyclones that month created fresh pools of stagnant water and were accompanied by unusual heat.</p>\n<p>Meteorologists recorded a peak temperature of 35.6C° — the highest November reading on record and 0.6C° above the previous mark.</p>\n<p>Typical November temperatures hover around 25-26C°.</p>\n<h2><a class=\"heading-permalink\" href=\"https://evilgodfahim.github.io/bangladesh/feed.xml#changing-climate\" id=\"changing-climate\" tabindex=\"-1\" title=\"Permalink\"></a>Changing climate</h2>\n<p>Hundreds of young patients were receiving treatment at Mugda Hospital, <em>AFP</em> reporters saw in early December.</p>\n<p>Some cried inconsolably, others tried to tug out intravenous lines, while a few lay attached to oxygen tubes.</p>\n<p>Doctors say a worrying number are battling measles and dengue simultaneously.</p>\n<p>“Almost every day, even now, we receive two to three children with measles-dengue co-infection,” said paediatrician Abu Sayeed Chowdhury.</p>\n<p>“When a child subsequently contracts dengue, managing the condition becomes much more complicated,” Chowdhury said.</p>\n<p>For Sheuli, the connection between a changing climate and worsening diseases feels obvious.</p>\n<p>“In our time, we did not see dengue or chikungunya on this scale,” the schoolteacher told <em>AFP.</em></p>\n<p>“We used to suffer from fever and cough, and my mother would pour water over my head, and we would recover. It was never this complicated,” she added.</p>\n<p>“The weather has changed so much now that we can feel the intense heat of summer but we barely experience the cold during winter.”</p>",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bangladesh/feed.xml",
+    "thumbnail": "https://i.dawn.com/large/2026/12/091041461726cbf.webp",
+    "thumbnail_type": "image/webp"
+  },
+  {
+    "id": "https://www.chathamhouse.org/2026/12/sheikh-hasinas-planned-return-bangladesh-has-upended-countrys-return-normalcy",
+    "title": "Sheikh Hasina’s planned return to Bangladesh has upended the country’s return to normalcy",
+    "link": "https://www.chathamhouse.org/2026/12/sheikh-hasinas-planned-return-bangladesh-has-upended-countrys-return-normalcy",
+    "description": "<span>Sheikh Hasina’s planned return to Bangladesh has upended the country’s return to normalcy</span>\n  <span>Expert comment</span>\n<span><span>jon.wallace</span></span>\n<span><time datetime=\"2026-12-08T15:47:25+00:00\" title=\"Tuesday, 8 December, 2026\">8 December 2026</time>\n</span>\n  <p>The former prime minister’s possible return is fuelling a new wave of political unrest. And it is not clear how the Rahman government would respond to her arrival in the country.</p>\n\n  \n\n\n\n  <div class=\"media media-teaser_landscape_rss media-image\">\n                        <img alt=\"Activists of the Awami League hold a torchlight procession in Gopalganj on 28 November 2026\" height=\"600\" src=\"https://www.chathamhouse.org/sites/default/files/styles/chat_social_twitter_1200_600/public/2026-12/2026-12-08-bangladesh-awami-league-2306703261.jpg?itok=VEDsaTYs\" width=\"1200\" />\n\n  \n\n\n\n\n            </div>\n  \n  <p>Sheikh Hasina, Bangladesh’s former prime minister, has pledged to return to Bangladesh this month. Hasina fled to India in August 2024, after being removed from power in the so-called ‘Monsoon Revolution’, a period of widespread demonstrations during which some 1,400 mainly youth demonstrators died, mainly as a result of actions by security forces <a href=\"https://news.un.org/en/story/2025/02/1160046\">according to the UN</a>. Her departure ended 15 years in power at the head of a government that faced growing scrutiny over its increasingly autocratic tendencies.</p><p>This year there were high hopes for Bangladesh’s return to normalcy. Elections in February saw the country revert to democratic rule following 18 months under an unelected interim government. However, that initial optimism has worn thin. The Iran conflict has had a devastating impact on Bangladesh’s economy. The country has suffered a number of health crises, including <a href=\"https://www.reuters.com/business/healthcare-pharmaceuticals/bangladesh-fights-worlds-worst-measles-outbreak-vaccination-gaps-fuel-spread-2026-09-09/\">a measles outbreak</a>. And strikes have gripped the country’s textile sector.</p><p>At the time of writing, Hasina’s return appears uncertain, given legal and political disagreements over the process. Hasina initially announced that she would travel to Bangladesh of her own volition on 16 December on a normal travel document and she has applied for a passport through the Bangladesh High Commission in New Delhi. She subsequently <a href=\"https://www.thehindu.com/news/international/hasina-delays-december-return-to-bangladesh-amid-unrest/article71771864.ece\">backtracked from this date</a>, stating that she would go back by the end of December.</p><p>However, Dhaka wants her to be extradited after she was handed a death sentence in absentia in November 2025 by the country’s International Crimes Tribunal (ICT). If Hasina does return, she will likely be arrested upon entering the country. Her death sentence would not be automatic: there is <a href=\"https://en.prothomalo.com/bangladesh/6capdyoe2w\">some ambiguity</a> about the right to appeal but there are additional powers in the constitution to pardon, suspend or commute such sentences. Dhaka would also need to consider how her execution would be perceived by the international community.</p><h2>Polarized politics</h2><p>Hasina’s return threatens to revive Bangladesh’s highly polarized politics, where power sways – often violently – between the country’s two main political parties: the ruling Bangladesh Nationalist Party (BNP) and Hasina’s Awami League. Even with Hasina’s removal from power and the ban on the Awami League, the party retains significant support. The country has seen recurring unrest by its supporters since November.</p><p>The initial proposed date of Hasina’s return, 16 December, is known as Victory Day in Bangladesh, commemorating the end of the country’s liberation war in 1971. This has added political symbolism given the role Hasina’s family played in Bangladesh’s independence struggle. Her father – Sheikh Mujibur Rahman – served as the country’s first leader and is widely regarded as father of the nation.</p><div class=\"align-right embedded-entity embed\"><figure class=\"media media-embed media-quote\">\n  \n  <blockquote class=\"media__wrapper\">\n          <div class=\"media__content\">\n        <svg class=\"icon icon--open-quote\" xmlns=\"http://www.w3.org/2000/svg\">\n          <use xlink:href=\"#icon-open-quote\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n        </svg>\n          <p><span>With efforts to find an alternative to the two main parties proving futile, the way forward will require some sort of rehabilitation of the Awami League.</span></p>\n\n      </div>\n            \n  </blockquote>\n</figure>\n</div>\n<p>In Bangladesh, the party in power has often sought to exclude or suppress the opposition.&nbsp;</p><p>The Sheikh Hasina government banned Jamaat-e-Islami, the country’s largest Islamist party, and several of its politicians were <a href=\"https://www.researchgate.net/publication/392862746_An_Analysis_of_the_International_Crimes_Tribunal_in_Bangladesh_Trials_and_Executions_of_Jamaat-e-Islami_Leaders\">executed under the ICT</a>. And under her government the BNP faced restrictions on its political activity, including the conviction of its then leader, Khaleda Zia, which prompted the party to boycott several elections.&nbsp;</p><p>The pendulum swung in the opposite direction after Hasina’s government was ousted in 2024. The Awami League was banned from contesting this year’s election and many of its leaders have been <a href=\"https://www.reuters.com/world/asia-pacific/bangladesh-deploys-army-ahead-anniversary-ousted-pm-hasinas-party-2026-06-22/\">arrested or have fled the country</a>.</p><p>There have been several efforts to overcome this vicious cycle by diluting the role of either or both parties in Bangladeshi politics. Under <a href=\"https://www.jstor.org/stable/resrep32227.5?seq=1\">the ‘minus-two’ project</a> of the military-led caretaker government from 2007-8, there was a short-lived (but ultimately failed) effort to prop up a third front, under the leadership of the Nobel laurate Mohammad Yunus – who also served as Chief Adviser of the interim government that assumed power following Hasina’s removal. More recently, the student-led National Citizen Party (NCP), formed in the aftermath of the ‘Monsoon Revolution’, performed poorly in February’s general election: its support-base split when the party aligned with Jamaat-e-Islami.</p><p>With efforts to find an alternative to the two main parties proving futile, the way forward will require some sort of rehabilitation of the Awami League. For this to happen the party would need to take responsibility for its abuses of power and possibly transition to a new generation of leadership (while taking account of the country’s well-entrenched dynastic politics).</p><p>In the absence of this, prospects for genuine national reconciliation remain slim. Banning a political party with a long history dating back to the country’s foundation, that maintains deep roots in Bangladesh’s political and social fabric, is not sustainable. Doing so risks disenfranchising its supporters and pushing them towards greater street mobilization to make their voices heard.</p><h2>India factor</h2><p>Hasina’s presence in India has also undermined efforts to renormalize relations between Dhaka and New Delhi. Relations deteriorated drastically after Hasina’s removal from power, amid claims by her opponents that New Delhi empowered her regime while overlooking its abuses.</p><div class=\"align-right embedded-entity embed\">\n\n\n\n\n\n  \n\n<article class=\"media media-embed teaser--embed teaser teaser--default\">\n  <a class=\"teaser__link no-external-link-icon\" href=\"https://www.chathamhouse.org/2026/02/bangladesh-election-reveals-transformed-political-landscape\">\n\n              \n          <div class=\"teaser__image-container\">\n          \n  \n\n\n  <div class=\"media media-teaser_landscape media-image aspect-ratio-16:9\">\n                        <img alt=\"alt\" height=\"422\" src=\"https://www.chathamhouse.org/sites/default/files/styles/16_9_media_small/public/2026-02/2026-02-10-bangladesh-election-2165625477.jpg?h=8c1344d8&amp;itok=knYG7kgK\" width=\"750\" />\n\n  \n\n\n\n\n            </div>\n  \n\n\n                          \n                          \n      </div>\n    \n\n    <div class=\"teaser__body\">\n      <header class=\"teaser__header\">\n\n          <p class=\"c-label\">Related work\n\n                  </p><h3 class=\"h5 teaser__title\"><span>Bangladesh election reveals a transformed political landscape</span>\n</h3>\n        \n        \n      </header>\n\n                    \n      \n              \n    </div>\n  </a>\n</article>\n</div>\n<p>Prime Minister Tarique Rahman, who assumed power in February, has yet to visit India. And Dhaka refused India’s invitation for Rahman to attend September’s BRICS Summit in New Delhi. India has yet to respond to Bangladesh’s extradition request. Although both countries have maintained an extradition treaty since 2013, New Delhi claims the right to refuse such requests if the offence if of a ‘political character’. And it has voiced concerns about Hasina’s return if it leads to her execution.</p><p>In theory, Hasina’s return should help to remove a key thorn in the bilateral relationship. (Delhi and Dhaka would probably prefer that Hasina not reside in either country). &nbsp;But in reality, bad blood between the countries extends beyond the question of Hasina’s return, with several fault lines across their 4,000km border – on issues from migration to water access. A key watchpoint is the approaching renewal of a water sharing agreement (<a href=\"https://leap.unep.org/en/countries/bd/national-legislation/treaty-sharing-ganges-waters-farakka\">Treaty on Sharing of the Ganga Waters at Farakka</a>) that has been in place since 1996 and is due to expire on 12 December.</p><p>Domestic politics in both countries has a tendency to deter progress in resetting relations. <a href=\"https://theprint.in/diplomacy/without-naming-india-bangladesh-pm-tarique-says-hasina-conspiring-to-please-masters-across-the-border/3103548/\">Rahman pointed the finger at India</a> following recent unrest in the country. In India, concerns over illegal migration often evolve into anti-Bangladesh rhetoric. This has been fuelled by the fact that four of the five states bordering Bangladesh are now led by Prime Minister Narendra Modi’s ruling BJP (Bharatiya Janata Party) or its allies.</p><h2>Outlook</h2><p>Whether Hasina ultimately returns to Bangladesh on 16 December and the process and route by which this happens – over land or by flight on the national carrier – is of secondary importance. The salient fact is that it has opened a pandora’s box for the country’s stability.</p><p>Awami League supporters had been on the backfoot since Hasina’s removal and the party marginalized from the country’s politics and public life. They have now been empowered to use her homecoming as a rallying cry for renewed anti-government demonstrations and unrest.</p><p>When and if Hasina returns, the government faces a predicament: commuting her death sentence will be seen as a betrayal of the spirit of the ‘Monsoon Revolution’. But going ahead with it will likely enflame anti-government unrest and will bring condemnation from other countries, including India.</p>",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bangladesh/feed.xml",
+    "thumbnail": "https://www.chathamhouse.org/sites/default/files/styles/chat_social_twitter_1200_600/public/2026-12/2026-12-08-bangladesh-awami-league-2306703261.jpg?itok=VEDsaTYs",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/hasina-key-factor-in-tensions-over-ganges-water-treaty-with-india-bangladesh/article71791848.ece",
+    "title": "Hasina ‘key factor’ in tensions over Ganges water treaty with India: Bangladesh",
+    "link": "https://www.thehindu.com/news/international/hasina-key-factor-in-tensions-over-ganges-water-treaty-with-india-bangladesh/article71791848.ece",
+    "description": "The 30-year pact, signed in December 1996 during Sheikh Hasina's first tenure as Prime Minister, provides a framework for sharing the river's waters between India and Bangladesh",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bangladesh/feed.xml",
+    "thumbnail": "https://th-i.thgim.com/public/incoming/bfmjff/article71791921.ece/alternates/LANDSCAPE_1200/Bangladesh_Sheikh_Hasina_6_786.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.dawn.com/news/2049884/bangladesh-summons-india-diplomat-over-alleged-drone-incursion",
+    "title": "Bangladesh summons India diplomat over alleged drone incursion",
+    "link": "https://www.dawn.com/news/2049884/bangladesh-summons-india-diplomat-over-alleged-drone-incursion",
+    "description": "<p>Bangladesh summoned one of New Delhi’s top diplomats in Dhaka on Tuesday over an alleged incursion into its airspace by nine Indian drones.</p>\n<p>Relations between the two countries have soured since Bangladesh’s former leader Sheikh Hasina, 79, <a href=\"https://www.dawn.com/news/1850450\">fled to India</a>, her longtime ally, following a <a href=\"https://www.dawn.com/news/1850245/bangladesh-pm-sheikh-hasina-has-resigned-interim-govt-to-run-country-army-chief\">2024 uprising</a>.</p>\n<p>Bangladesh’s military said on Monday that nine unmanned aerial vehicles (UAV) had entered the country’s airspace from the west and northwest, along the Bangladesh-India border.</p>\n<p>“An analysis of their speed, altitude, origin and flight paths suggested that the flying objects were Indian UAVs,” according to a statement from Bangladesh’s Inter-Services Public Relations.</p>\n<p>India’s acting high commissioner to Bangladesh, Pawankumar Tulshidas Badhe, was summoned to the foreign ministry on Tuesday.</p>\n<p>“We have raised our concerns with them,” junior foreign minister Humaiun Kobir told reporters after Badhe’s visit.</p>\n<p>Prime Minister Tarique Rahman’s adviser Zahedur Rahman said Dhaka hoped “no such thing will happen again”.</p>\n<p>“But if it recurs, a lot could happen,” he told reporters.</p>\n<p>Addressing Dhaka’s allegations in a press briefing, Indian foreign ministry spokesperson Randhir Jaiswal acknowledged the Bangladeshi military’s press release and said New Delhi had confirmed that no UAVs were operated by the Indian army or air force along the India-Bangladesh border.</p>\n<p>“It may be noted that radars have detected several pickups in this region over the past few days of low radar cross-section at an altitude of two to three kilometres,” Jaiswal said.</p>\n<p>“These parameters correspond to the movement pattern of migratory birds observed over this sector in December in earlier years.”</p>\n<p>“The Bangladesh side has been advised to consult us through regular channels before making such erroneous conclusions public,” he added.</p>\n    <figure class=\"media  w-full  w-full  media--  media--embed  media--uneven media--tweet\">\n        <div class=\"media__item  media__item--twitter  \"><span>\n    <blockquote class=\"twitter-tweet\" lang=\"en\">\n        <a href=\"https://twitter.com/MEAIndia/status/2130275953326846103\"></a>\n    </blockquote>\n</span></div>\n        \n    </figure>\n<p>Separately, Bangladesh’s security adviser AKM Shamsul Islam met China’s Charge d’Affaires Liu Yuyin at the Chinese embassy in Dhaka, an ISPR statement said on Tuesday.</p>\n<p>“They discussed expanding military cooperation, modernisation of the armed forces, military training and technical exchanges during the meeting,” it said.</p>\n<p>While Dhaka has traditionally balanced ties with the two Asian giants, China was one of the first countries Rahman visited after being elected prime minister this year. He has yet to visit India.</p>",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bangladesh/feed.xml",
+    "thumbnail": "https://i.dawn.com/large/2026/12/08182941ffcc006.webp",
+    "thumbnail_type": "image/webp"
+  },
+  {
+    "id": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss",
+    "title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
+    "link": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss",
+    "description": "The 30-year pact lapses this week, even as the neighbours have failed to talk about the future amid rising tensions.",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bangladesh/feed.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/bangladesh-garment-workers-fired-or-suspended-after-wage-protests/article71790356.ece",
+    "title": "Bangladesh garment workers fired or suspended after wage protests",
+    "link": "https://www.thehindu.com/news/international/bangladesh-garment-workers-fired-or-suspended-after-wage-protests/article71790356.ece",
+    "description": "Workers said they were notified of their suspension ‌or dismissal through mobile phone messages, followed by show-cause notices, soon after factories resumed normal operations",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bangladesh/feed.xml",
+    "thumbnail": "https://th-i.thgim.com/public/incoming/r7egl6/article71790413.ece/alternates/LANDSCAPE_1200/2026-11-30T060252Z_277551928_RC23UOAJNCL3_RTRMADP_3_BANGLADESH-GARMENTS.JPG",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/economy/commission-aspires-full-autonomy-removes-govt-intervention-proviso",
+    "title": "9 Indian UAVs violate Bangladesh airspace",
+    "link": "https://thefinancialexpress.com.bd/economy/commission-aspires-full-autonomy-removes-govt-intervention-proviso",
+    "description": "A new law stipulating full freedom for Bangladesh Securities and Exchange Commission (BSEC) comes under strict scrutiny as it seeks to remove a provision that allows occasional government intervention in governance of bourses. Bangladesh travel guide The BSEC has drafted t",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/bangladesh/remittance-inflows-push-up-farmland-prices-in-bangladesh-study",
+    "title": "Remittance inflows push up farmland prices in Bangladesh: Study",
+    "link": "https://thefinancialexpress.com.bd/bangladesh/remittance-inflows-push-up-farmland-prices-in-bangladesh-study",
+    "description": "Remittance inflows push up farmland prices in Bangladesh: Study",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/economy/private-consumption-may-push-gdp-growth-to-44pc-in-fy27",
+    "title": "Private consumption may push GDP growth to 4.4pc in FY27",
+    "link": "https://thefinancialexpress.com.bd/economy/private-consumption-may-push-gdp-growth-to-44pc-in-fy27",
+    "description": "A modest surge in aggregate private consumption may push Bangladesh's gross domestic product (GDP) growth to 4.40 per cent in the current fiscal year (FY27), up from 4.10 per cent in FY26, according to a new projection. If the trend contin...",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/national/prosecutors-move-to-charge-hasina-over-shootings-that-left-55-people-disabled",
+    "title": "Prosecutors move to charge Hasina over shootings that left 55 people disabled",
+    "link": "https://thefinancialexpress.com.bd/national/prosecutors-move-to-charge-hasina-over-shootings-that-left-55-people-disabled",
+    "description": "President Mirza Fakhrul Islam Alamgir has called for joint efforts to further strengthen bilateral relations between Bangladesh and Italy and expand cooperation in education, trade, investment, skilled manpower exports and defence. He made...",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/world/israels-eisenkot-announces-new-government-set-to-unseat-netanyahu",
+    "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+    "link": "https://thefinancialexpress.com.bd/world/israels-eisenkot-announces-new-government-set-to-unseat-netanyahu",
+    "description": "Gadi Eisenkot, the ex-military chief seeking to oust Prime Minister Benjamin Netanyahu, informed Israel's president on Sunday that he has ​formed a government, with a confidence vote on the new government expected within days. The confiden...",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/first-page/current-account-deficit-hits-20b-amid-rising-import-payments-1796667710",
+    "title": "Current account deficit hits $2.0b amid rising import payments",
+    "link": "https://today.thefinancialexpress.com.bd/first-page/current-account-deficit-hits-20b-amid-rising-import-payments-1796667710",
+    "description": "Bangladesh's current-account deficit (CAD) nearly doubled to $2.0 billion in...",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/last-page/bb-sells-70m-more-to-stabilise-exchange-rate-1796668612",
+    "title": "BB sells $70m more to stabilise exchange rate",
+    "link": "https://today.thefinancialexpress.com.bd/last-page/bb-sells-70m-more-to-stabilise-exchange-rate-1796668612",
+    "description": "The Bangladesh Bank (BB) intervened in the foreign exchange (forex)...",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/last-page/economists-warn-of-debt-distress-systemic-crisis-1796668719",
+    "title": "Economists warn of debt distress, systemic crisis",
+    "link": "https://today.thefinancialexpress.com.bd/last-page/economists-warn-of-debt-distress-systemic-crisis-1796668719",
+    "description": "Economists have warned that Bangladesh is facing mounting debt vulnerabilities...",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/last-page/energy-shortage-financing-constraints-and-weak-demand-impede-manufacturing-growth-bids-study-1796668774",
+    "title": "Energy shortage, financing constraints and weak demand impede manufacturing growth: BIDS Study",
+    "link": "https://today.thefinancialexpress.com.bd/last-page/energy-shortage-financing-constraints-and-weak-demand-impede-manufacturing-growth-bids-study-1796668774",
+    "description": "Power-and energy-supply disruptions, financing constraints and weak market demand have...",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "9c11ba9812a12e1d4329e44a627bbf5091b2e7fe",
+    "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy",
+    "link": "https://apnews.com/article/bangladesh-garment-factory-renewable-solar-1a448f937d2f3e9ab55617796ecb21ac",
+    "description": "<img alt=\"\" src=\"https://dims.apnews.com/dims4/default/1629ff9/2147483647/strip/true/crop/8256x5504+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F64%2Fe7%2F8a8c969b7f2b4750d2eb621c278f%2F14dfddb296924b8dafe8d2af76a10e2c\" /><br />Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dims.apnews.com/dims4/default/1629ff9/2147483647/strip/true/crop/8256x5504+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F64%2Fe7%2F8a8c969b7f2b4750d2eb621c278f%2F14dfddb296924b8dafe8d2af76a10e2c",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "6c57e9f7756e0147a96ca5918b0c14f986c7296b",
+    "title": "Why the Trump administration has barred South Africa from the G20 summit in Florida",
+    "link": "https://apnews.com/article/south-africa-g20-trump-united-states-53506d08b9c0f1f7cb14b89489b1de43",
+    "description": "<img alt=\"\" src=\"https://dims.apnews.com/dims4/default/ec022b3/2147483647/strip/true/crop/5857x3905+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F78%2F10%2F73db9c4f2bb8c34aca62b35ad883%2F7a8d301f344e441da8ad6c44c884eb6e\" /><br />Why the Trump administration has barred South Africa from the G20 summit in Florida",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dims.apnews.com/dims4/default/ec022b3/2147483647/strip/true/crop/5857x3905+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F78%2F10%2F73db9c4f2bb8c34aca62b35ad883%2F7a8d301f344e441da8ad6c44c884eb6e",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/world/913546/un-appeals-for-37b-for-humanitarian-aid-in-2027",
+    "title": "UN appeals for $37b for humanitarian aid in 2027",
+    "link": "https://www.daily-sun.com/world/913546/un-appeals-for-37b-for-humanitarian-aid-in-2027",
+    "description": "United Nations appeals for $37 billion to aid 148 million people amid conflicts, climate crises, and epidemics. Urgent humanitarian needs",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/07/medium/UN-Flag-6b1665b77232e.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "39256650fdc50e3686df89bc4684e91e",
+    "title": "Bangladesh’s exports to Turkey surge record 69.43% in July-November",
+    "link": "https://en.bonikbarta.com/business/WkjsezIup3SUhwAi/",
+    "description": "The robust growth comes at a time when Bangladesh’s export earnings from several major destinations have recorded comparatively modest growth or declines, highlighting Turkey’s growing importance as a destination for Bangladeshi products.",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/913425",
+    "title": "BIDS projects 4.4% GDP growth in FY27",
+    "link": "https://www.daily-sun.com/business/913425",
+    "description": "The country’s real GDP growth is projected to rise to 4.4% in FY27 from an",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "1ed05219-c662-464f-9788-b98aaebbd2e0",
+    "title": "Just 4 days left before Ganges treaty expires, India shows little interest in talks",
+    "link": "https://en.prothomalo.com/bangladesh/6sgjbjn0ou",
+    "description": "<p>A week before the expiration of the Ganges Water Sharing Treaty, New Delhi has replied to Dhaka’s letter. However, in his response to Bangladesh’s Water Resources Minister, India’s Jal Shakti Minister did not clarify whether the two countries will hold talks to renew the 30-year accord—nor did he mention the “Ganges Treaty” even once in the letter. Instead, the Indian minister expressed hope that “the leadership of the two countries will provide guidance to consolidate and strengthen our cooperation.”</p><p>India replied on 5 December to the letter sent on 17 November by Bangladesh’s Water Resources Minister Shahid Uddin Chowdhury Anee.&nbsp;</p><p>The response from Indian Water Resources Minister CR Paatil contains no clear statement regarding the future of the water-sharing treaty on the shared Ganges River, leaving uncertainty over whether renewal negotiations will begin before the treaty expires.</p><p>Ultimately, political decisions by the prime ministers of both countries—Tarique Rahman and Narendra Modi—may prove decisive in determining the fate of the Ganges waters.</p><aside><a href=\"https://en.prothomalo.com/bangladesh/city/wenf3owbzz\">Renewal of Ganges treaty or interim water sharing arrangement should be priority: Speakers</a></aside><p>Signed on 12 December 1996, the 30-year Ganges Water Sharing Treaty between Bangladesh and India expires on 12 December this year. For several months, the Bangladesh government has been taking initiatives to begin renewal talks prior to the expiry date, with letters exchanged between the two nations, yet no progress has been made toward launching formal negotiations.</p><blockquote>CR Paatil further stated that India is committed to a fruitful, mutually beneficial, and future-oriented partnership with Bangladesh. He said he was confident that the leadership of both countries, in a spirit of friendship and goodwill, will give directions to consolidate and strengthen the two countries’ cooperation in all spheres.</blockquote><p>According to diplomatic analysts, the Indian Water Resources Minister’s reply was sent merely out of diplomatic courtesy, as it omits any mention of the core issue—the Ganges Treaty or water sharing.</p><p>The analysts further said this suggests India may not be fully willing to hold discussions solely on water, or alternatively, that water may be linked to other bilateral issues. Given the current state of bilateral relations, there are no positive signals on the horizon.</p><h3>What the Indian minister wrote\n\n</h3><p>Referring to the 17 November letter from Bangladesh’s Water Resources Minister Shahid Uddin Chowdhury Anee, Indian Jal Shakti Minister CR Paatil wrote that India and Bangladesh share a long-standing, deep, and good-neighbour relationship. Under our multifaceted partnership, we enjoy broad cooperation across various sectors, including water resources. Keeping this in view, we established the Joint Rivers Commission (JRC), which has long been discharging its responsibilities in the mutual interest of both countries.</p><aside><a href=\"https://en.prothomalo.com/opinion/op-ed/gv978mdwzy\">How can Bangladesh prepare for renewal of Ganges Water-Sharing Treaty?</a></aside><p>CR Paatil further stated that India is committed to a fruitful, mutually beneficial, and future-oriented partnership with Bangladesh. He said he was confident that the leadership of both countries, in a spirit of friendship and goodwill, will give directions to consolidate and strengthen the two countries’ cooperation in all spheres.</p><h3>Bangladesh sent 4 letters\n\n</h3><p>Bangladesh has sent four letters to India seeking the commencement of treaty renewal talks. In his correspondence, Bangladesh’s Water Resources Minister cited Article XII of the 1996 treaty, which provides for renewal based on mutual consent. The letter also noted that, recognising the importance of initiating the renewal process well ahead of expiration, the Bangladesh government formed a high-level committee.</p><p>The names of the committee members were communicated to the Indian government in June 2026 and sent again in August, alongside a request for India to form a counterpart committee and a proposal to convene the first round of talks at a mutually agreed time and venue as soon as possible.</p><blockquote>Bangladesh’s Water Resources Minister reiterated in his letter that the waters of the Ganges are tied to the livelihoods, agriculture, ecology, and overall socioeconomic well-being of millions across both countries, making it imperative to continue equitable distribution through a mutually acceptable arrangement.</blockquote><p>Pointing out that limited time remained before the existing accord expires, the letter stressed the urgency of accelerating preparatory work so substantive negotiations could begin after reviewing both sides’ positions. The letter also requested India to notify Dhaka of its committee formation, member nominations, and readiness for the first round of talks.</p><p>Earlier last week, in response to a question on renewing the Ganges Treaty, the spokesperson for India’s Ministry of External Affairs also stated that the matter would be discussed at the Joint Rivers Commission (JRC), without providing details on when JRC talks would begin or what steps either side would take toward renewal.</p><aside><a href=\"https://en.prothomalo.com/opinion/op-ed/xsbjrrgqt5\">Ganges treaty: Prudent diplomacy needed as expiry looms</a></aside><p>The 1996 treaty underscored the fair and equitable sharing of Ganges waters as vital to both nations. Bangladesh’s Water Resources Minister reiterated in his letter that the waters of the Ganges are tied to the livelihoods, agriculture, ecology, and overall socioeconomic well-being of millions across both countries, making it imperative to continue equitable distribution through a mutually acceptable arrangement.</p><h3>What the treaty contains\n\n</h3><p>Once the Ganges Water Sharing Treaty expires, Bangladesh’s foremost concern will be losing the guaranteed share of water during the dry season. The 1996 accord established a sharing formula dividing the water flow at Farakka into 10-day periods from 1 January to 31 May each year.</p><aside><a href=\"https://en.prothomalo.com/opinion/interview/l8ru8hmljb\">Relations also influencing Ganges treaty talks</a></aside><aside><a href=\"https://en.prothomalo.com/opinion/op-ed/a1wpzczo4w\">An agreement needed before the Ganges Water Treaty expires</a></aside><p>Under the treaty, if the water flow at Farakka is 70,000 cusecs or less, both countries receive equal shares; if the flow is between 70,000 and 75,000 cusecs, Bangladesh receives 35,000 cusecs; and if the flow exceeds 75,000 cusecs, India retains 40,000 cusecs and releases the remainder to Bangladesh. Additionally, during three alternating 10-day periods between 11 March and 10 May, both countries were guaranteed 35,000 cusecs of water.</p><aside><cite>Mohammad Sufiur Rahman, Bangladesh’s former Permanent Representative to the UN Offices in Geneva and Senior Research Fellow at NSU’s SIPG</cite>India’s evasive reply to Bangladesh’s concrete proposals is a tactic aimed at exerting pressure even before negotiations begin.</aside><p>Article XI of the treaty stipulates that if the two countries fail to reach an agreement following a review of the water-sharing arrangement, India will continue to release at least 90 per cent of Bangladesh’s share according to the treaty formula until a new flow arrangement is determined. However, this safeguard applied only during the validity period of the treaty.</p><p>Once the treaty lapses, these fixed sharing mechanisms and safeguards will cease to be effective unless the two nations reach a new understanding—creating uncertainty over Bangladesh’s water availability during the dry season.</p><p>With no formal renewal talks initiated ahead of expiration, questions have arisen over how Ganges water sharing between the two countries will operate after 12 December.</p><aside><a href=\"https://en.prothomalo.com/opinion/interview/8i5bn02uxl\">New Ganges water-sharing treaty with a guarantee clause would be better</a></aside><aside><a href=\"https://en.prothomalo.com/bangladesh/r6wd3dn8y3\">Ganges treaty will be the first test of rebuilding ties: Khalilur Rahman</a></aside><p>Speaking to Prothom Alo on Monday evening, Mohammad Sufiur Rahman, Bangladesh’s former Permanent Representative to the UN Offices in Geneva and Senior Research Fellow at North South University’s South Asian Institute of Policy and Governance (SIPG), remarked that the letter from India’s Water Resources Minister is not a positive response, instead signalling potential complexities ahead in bilateral ties.</p><p>He observed that India’s evasive reply to Bangladesh’s concrete proposals is a tactic aimed at exerting pressure even before negotiations begin.</p>",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://media.prothomalo.com/prothomalo-english/2026-08-19/q0dvvc3b/prothomalo-bangla2026-05-21tbwslpvlpadmariver.avif?w=280",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/foreign-policy/ganges-treaty-india-says-ready-pursue-mutually-beneficial-partnership-1626046",
+    "title": "Ganges treaty: India says ready to pursue mutually beneficial partnership",
+    "link": "https://www.tbsnews.net/foreign-policy/ganges-treaty-india-says-ready-pursue-mutually-beneficial-partnership-1626046",
+    "description": "",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2025/09/29/farakka_barrage.jpeg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://bdnews24.com/economy/9r8097lsru",
+    "title": "Current account deficit nearly doubles to $2bn: BB",
+    "link": "https://bdnews24.com/economy/9r8097lsru",
+    "description": "[Economy] Current account deficit nearly doubles to $2bn: BB",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.dhakatribune.com/bangladesh/426950/ganges-treaty-expiry-leaves-bangladesh-s",
+    "title": "Ganges treaty expiry leaves Bangladesh's dry-season water share uncertain",
+    "link": "https://www.dhakatribune.com/bangladesh/426950/ganges-treaty-expiry-leaves-bangladesh-s",
+    "description": "The 30-year Ganges Water Sharing Treaty between Bangladesh and India will expire on December 12. If no new treaty or interim understanding is reached before then, uncertainty may arise over how much water Bangladesh will receive during the dry season. The effects could reach rivers in the southwestern region, agriculture, fisheries, navigation and the environment.\n\nAlongside efforts to secure an understanding with India, the question has also arisen of what steps the government should take to address the country's internal water crisis if the treaty is not renewed.\n\nOn Monday (December 7), India responded to Bangladesh's letter on starting discussions to renew the treaty. Sources said India's Jal Shakti Minister CR Patil reaffirmed New Delhi's commitment to a partnership based on the mutual interests of the two countries. Neither government has yet officially announced the matter.\n\nWater Resources Minister Shahiduddin Chowdhury Anee had earlier written to the Indian minister about the treaty signed on December 12, 1996, which is set to expire on December 12, 2026. The letter said formal discussions on renewal need to begin before then.\n\nIt described the Ganges water issue as linked to the lives and livelihoods, agriculture, environment and socioeconomic development of millions of people in both countries. It stressed that fair and equitable distribution of water through an acceptable agreement is extremely important. It also referred to Article 12 of the treaty, which provides for renewal with the consent of both parties.\n\nThose concerned say the Bangladesh government has already formed a high-level committee to advance the renewal discussions. India was informed about it in June 2026. Within two months, Dhaka also requested New Delhi to form a similar committee.\n\nA senior expert, who did not wish to be named, said expiry does not mean the flow will stop. Water flowed from India to Bangladesh even in earlier periods without a treaty, and it would not be correct to say the supply would stop.\n\nOthers say the real change would be the loss of the framework. If no new understanding is reached, the provisions for water sharing at the Farakka point under the existing treaty will no longer remain in effect during the 2027 dry season. That could leave uncertainty over how much water Bangladesh receives.\n\nExperts say a reduced flow would not be limited to the Padma River. It could also affect the flow and water quality of rivers connected to it. They point to the importance of Ganges water for agriculture, irrigation, fisheries, navigation and the environment in the southwestern region.\n\nKazi Shahidur Rahman, executive engineer of the Joint Rivers Commission (JRC), told Dhaka Tribune: \"If the water flow of the Ganges decreases, it will affect agriculture, fisheries resources and river navigability. If there is not enough water during the dry season, a water crisis will arise for irrigation. This could disrupt cultivation on agricultural land and also affect crop production. If the water flow in rivers decreases, suitable habitats for fish movement and breeding will shrink, which will affect fisheries resources. At the same time, the water level will fall, reducing river navigability. As a result, vessel movement and the natural flow of rivers may be obstructed. Overall, a decrease in the Ganges water flow will affect river-dependent agriculture, fisheries resources and people's lives and livelihoods.\"\n\nDr Rezaur Rahman, professor at the Institute of Water and Flood Management (IWFM) of BUET, said: \"Ganges water is extremely important for us. Even if we receive the amount of water stipulated in the treaty, it will benefit us greatly. However, receiving more water than that would be even better. Therefore, we must continue our efforts so that we can receive somewhat more water than the amount stipulated in the treaty. If we do not receive water, salinity will increase in the southwestern region of the country. Ensuring an adequate flow of fresh water is also essential to protecting the Sundarbans. Due to a lack of water, fish habitats will shrink. We are a fish-dependent country, so this will also affect fisheries resources. Agriculture will also be greatly affected.\"\n\nAt a roundtable titled \"Ganges Treaty 1996: Situation, Importance and Protection,\" held in Basila, Dhaka, on December 4, participants proposed an interim water-sharing arrangement in case the treaty is not renewed. The event was organised by Riverine People.\n\nParticipants included Malik Fida A Khan, executive director of the Centre for Science, Technology, Policy and Diplomacy; Gawhar Nayeem Wahra, member secretary of the Disaster Forum; writer and researcher Altaf Parvez; and Dhaka University Professor Sazzad Siddiqui.\n\nThe proposal was to continue water sharing until a new treaty is reached, following the precedent of the 1982 interim arrangement.\n\nAt an earlier discussion on December 1 at Dhaka University's Muzaffar Ahmed Chowdhury Auditorium, Asif Nazrul, a former adviser to the interim government and professor of law at the university, called for a guarantee clause or assurance of a minimum amount of water in the new treaty. He also called for water sharing based on the entire river basin.\n\nHe said the 1996 treaty gives Bangladesh no general guarantee of a minimum flow throughout the dry season if the water flow decreases. He added: \"If there is no treaty, Bangladesh's situation regarding receiving water may become worse.\"\n\nIf neither a new treaty nor an interim arrangement is reached, experts believe the government must take urgent measures to maintain water flow in the rivers of the southwestern region, control salinity, meet the water demands of the irrigation and fisheries sectors, and manage water in the Padma basin.\n\nSharif Jamil, coordinator of Waterkeepers Bangladesh, told Dhaka Tribune: \"Bangladesh and India both countries should consider issues concerning their bilateral interests separately. Bangladesh has interests in these matters, and India also has interests. India has also made many investments in Bangladesh. Therefore, the governments of both countries should quickly strengthen discussions and diplomatic efforts so that an understanding can be reached.\"\n\nHe added: \"If the treaty is delayed or Bangladesh does not receive the expected amount of water, it will be difficult to manage the situation internally. This is because the country's salinity situation, the availability of water on agricultural land and many other matters will depend on how much water comes from upstream. The Ganges is a shared river. If upstream water is not ensured, it is not possible to maintain the river's normal flow downstream. Its impact will not be limited to agriculture or the Sundarbans; it will also affect the country's overall economy, including the operation of nuclear power plants. Therefore, the Bangladesh government must hold discussions with India quickly to ensure the flow of upstream water.\"\n\nDiscussions on sharing the Ganges waters began after the Joint Rivers Commission was formed between Bangladesh and India in 1972. In 1975, a 41-day interim arrangement allowed the Farakka Barrage to begin trial operations.\n\nThe two countries then signed a five-year water-sharing treaty on November 5, 1977. After it expired, they signed a memorandum of understanding (MoU) on October 7, 1982, followed by another MoU on November 22, 1985, for a further three years.\n\nAfter the 1985 MoU expired in 1988, no new formal agreement was reached until 1996. Several rounds of discussions took place during this period, but an understanding was not finalised. The water flow, however, did not stop, as India continued to supply Bangladesh with a certain amount of water at all times.\n\nThe 30-year Ganges Water Sharing Treaty was finally signed on December 12, 1996.\n\nIt will expire on December 12, 2026. If no new arrangement is made after that, the treaty's provisions for water sharing at the Farakka point will no longer remain in effect during the 2027 dry season.",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://ecdn.dhakatribune.net/contents/uploads/media/2026/12/08/95485ce24e5e1352bcbc2bdf1acc95b1-6b170d7877a70.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://www.dhakatribune.com/bangladesh/426939/cabinet-approves-100%25-increase-in-judges-starting",
+    "title": "Cabinet approves 100% increase in judges' starting salaries",
+    "link": "https://www.dhakatribune.com/bangladesh/426939/cabinet-approves-100%25-increase-in-judges-starting",
+    "description": "The Cabinet has approved a 100% increase in the starting basic salaries of judges across all grades of the Bangladesh Judicial Service, along with a revised pay structure and allowances.\n\nThe approval came at a Cabinet meeting held at the Secretariat on Monday, chaired by Prime Minister Tarique Rahman. The Cabinet Division announced the decisions following the meeting.\n\nUnder the revised structure, District and Sessions Judges or equivalent judges will receive a fixed basic salary of Tk156,000 upon completing 5 years of service in the position of Senior District and Sessions Judge or equivalent position.\n\nThe decision was based on recommendations from a ministerial-level committee formed to review the report of the Bangladesh Judicial Service Pay Commission. The government will now formulate and issue the Bangladesh Judicial Service (Pay and Allowances) Order, 2026.\n\nThe new pay structure will take effect from July 1. However, the implementation of revised basic salaries, allowances, pensions and gratuities will take place in phases during the 2026-27 and 2027-28 fiscal years.\n\nAccording to the Cabinet Division, the starting basic salaries across all grades of the Judicial Service will increase by 100%, following the model of the National Pay Scale, 2026. The number of grades in the pay scale will remain unchanged.\n\nThe Cabinet has also approved the proposed annual salary increment rates following the initial stage. Under the revised structure, annual salaries will increase by 2.75% in the first grade, 3.50% in the second and third grades, 4% in the fourth grade, and 5% in the fifth and sixth grades.\n\nThe existing provision for 1 advance salary increment for newly recruited judges has also been retained, subject to obtaining a Bar Council certificate and enrolment. The salary determination method will follow a system similar to that of the National Pay Scale, 2026.\n\nThe government formed the National Pay Commission, 2025, the Bangladesh Judicial Service Pay Commission, 2025, and the Armed Forces Pay Committee, 2025, to review salaries and allowances for government employees in line with inflation and the rising cost of living.\n\nImplementation of the revised salaries and allowances for government employees and members of the armed forces, based on the reports of the National Pay Commission and the Armed Forces Pay Committee, has already begun. Those pay structures also took effect from July 1.\n\nMeanwhile, the government formed a 7-member ministerial-level committee on August 6, chaired by the finance minister, to review the Bangladesh Judicial Service Pay Commission's report and prepare recommendations.\n\nThe committee prepared its report on judges' salaries, allowances and retirement benefits, taking into consideration the current economic situation, the manpower of the Judicial Service, and a comparison between the Pay Commission's proposals and the National Pay Scale, 2026.\n\nThe report was approved at Monday's Cabinet meeting.",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://ecdn.dhakatribune.net/contents/uploads/media/2026/12/07/8a7ad1162ea9bac0b5f7438cdcadff9c-6b16eec35a60c.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/economy/inflation-drops-to-52-month-low-at-797pc",
+    "title": "Inflation drops to 52-month low at 7.97pc",
+    "link": "https://thefinancialexpress.com.bd/economy/inflation-drops-to-52-month-low-at-797pc",
+    "description": "Bangladesh saw overall inflation drop down to 7.97 per cent in November --the lowest in 52 months -- as a climb-down in non-food indices helped moderate the overall price pressure, latest official data showed. The inflation rate yet outstr...",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "8023ce7ef6882c552ed6e8a91f8442a970a49db3",
+    "title": "UN Human Rights Council adopts call for Myanmar to comply with court’s Rohingya genocide ruling",
+    "link": "https://apnews.com/article/myanmar-genocide-human-rights-china-8dde2f242da986dc2a0e73b902293734",
+    "description": "<img alt=\"\" src=\"https://dims.apnews.com/dims4/default/a19ac78/2147483647/strip/true/crop/5000x3335+0+0/resize/599x400!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fbd%2Fef%2F88b2bcf79278874f4e1f68ad7a3f%2Fa7231a1f39ba4a9b804af50ea84ef844\" /><br />UN Human Rights Council adopts call for Myanmar to comply with court’s Rohingya genocide ruling",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dims.apnews.com/dims4/default/a19ac78/2147483647/strip/true/crop/5000x3335+0+0/resize/599x400!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fbd%2Fef%2F88b2bcf79278874f4e1f68ad7a3f%2Fa7231a1f39ba4a9b804af50ea84ef844",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/bangladesh/913597/indian-uavs-intrude-into-bangladesh-s-airspace",
+    "title": "Indian UAVs intrude into Bangladesh’s airspace: ISPR",
+    "link": "https://www.daily-sun.com/bangladesh/913597/indian-uavs-intrude-into-bangladesh-s-airspace",
+    "description": "In response to the airspace violation, the BAF took appropriate defensive measures. As a result, the UAVs left Bangladesh’s airspace",
+    "published": "Wed, 09 Dec 2026 18:00:23 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/07/medium/ISPR-new-logo-6b16cd929fc33.jpg",
+    "thumbnail_type": "image/jpeg"
   }
 ]
