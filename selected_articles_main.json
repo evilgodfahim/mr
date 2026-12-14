@@ -170410,5 +170410,629 @@
     "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
     "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/08/knf_held_hostage.jpg",
     "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.dhakatribune.com/bangladesh/health/427475/bangladesh-plans-hiv-services-in-all-64-districts",
+    "title": "Bangladesh plans HIV services in all 64 districts as diagnoses rise 22%",
+    "link": "https://www.dhakatribune.com/bangladesh/health/427475/bangladesh-plans-hiv-services-in-all-64-districts",
+    "description": "<b>Importance:</b> 26.2 | <b>Covered by:</b> 2 feeds | <b>Reputation:</b> 12.5<br /><br /><b>Matched titles:</b><br />- <a href=\"https://www.tbsnews.net/economy/corporates/bangladesh-plans-expand-hiv-services-all-64-districts-1632411\">Bangladesh plans to expand HIV services to all 64 districts</a>",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/energy/shifting-20-fuel-use-electricity-could-save-tk15000cr-year-study-1631886",
+    "title": "Shifting 20% of fuel use to electricity could save Tk15,000cr a year: Study",
+    "link": "https://www.tbsnews.net/economy/energy/shifting-20-fuel-use-electricity-could-save-tk15000cr-year-study-1631886",
+    "description": "<b>Importance:</b> 25.8 | <b>Covered by:</b> 2 feeds | <b>Reputation:</b> 11.5<br /><br /><b>Matched titles:</b><br />- <a href=\"https://today.thefinancialexpress.com.bd/last-page/35pc-switch-from-fossil-fuels-to-electricity-may-save-tk-26764b-a-year-study-1797186692\">35pc switch from fossil fuels to electricity may save Tk 267.64b a year: Study</a>",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.dhakatribune.com/bangladesh/427469/cpd-bangladesh-needs-collective-action-to-secure",
+    "title": "CPD: Bangladesh needs collective action to secure climate finance",
+    "link": "https://www.dhakatribune.com/bangladesh/427469/cpd-bangladesh-needs-collective-action-to-secure",
+    "description": "<b>Importance:</b> 25.5 | <b>Covered by:</b> 2 feeds | <b>Reputation:</b> 11.0<br /><br /><b>Matched titles:</b><br />- <a href=\"https://www.newagebd.net/post/economy/326799/bangladesh-must-secure-climate-finance-before-ldc-graduation-cpd\">Bangladesh must secure climate finance before LDC graduation: CPD</a>",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/trade/bangladesh-can-no-longer-win-garment-orders-on-low-wages-hatem",
+    "title": "Bangladesh can no longer win garment orders on low wages: Hatem",
+    "link": "https://thefinancialexpress.com.bd/trade/bangladesh-can-no-longer-win-garment-orders-on-low-wages-hatem",
+    "description": "<b>Importance:</b> 25.2 | <b>Covered by:</b> 2 feeds | <b>Reputation:</b> 10.5<br /><br /><b>Matched titles:</b><br />- <a href=\"https://bdnews24.com/business/va0tiobmpg\">Cheap labour no longer sells Bangladesh garments: Hatem</a>",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.newagebd.net/post/economy/326795/canada-india-agree-to-slash-or-eliminate-most-tariffs-carney",
+    "title": "Canada, India agree to slash or eliminate most tariffs: Carney",
+    "link": "https://www.newagebd.net/post/economy/326795/canada-india-agree-to-slash-or-eliminate-most-tariffs-carney",
+    "description": "<b>Importance:</b> 22.5 | <b>Covered by:</b> 2 feeds | <b>Reputation:</b> 5.0<br /><br /><b>Matched titles:</b><br />- <a href=\"https://archive.is/o/A5nuz/https://www.washingtonpost.com/world/2026/12/13/canada-carney-hails-historic-trade-deal-with-india/\">Canada and India reach trade deal to eliminate almost all tariffs</a>",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.thedailystar.net/business/news/bb-signals-further-policy-rate-cut-boost-business-4360031",
+    "title": "Bangladesh Bank signals further policy rate cut to boost business",
+    "link": "https://www.thedailystar.net/business/news/bb-signals-further-policy-rate-cut-boost-business-4360031",
+    "description": "<b>Importance:</b> 17.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 14.0",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.dhakatribune.com/business/427515/govt-unveils-draft-wage-structure-for-rmg-workers",
+    "title": "Govt unveils draft wage structure for RMG workers",
+    "link": "https://www.dhakatribune.com/business/427515/govt-unveils-draft-wage-structure-for-rmg-workers",
+    "description": "<b>Importance:</b> 16.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 13.0",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.dhakatribune.com/business/banks/427513/slow-credit-growth-in-industry-declines-in",
+    "title": "Slow credit growth in industry, declines in agriculture and trade",
+    "link": "https://www.dhakatribune.com/business/banks/427513/slow-credit-growth-in-industry-declines-in",
+    "description": "<b>Importance:</b> 16.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 13.0",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/uk-launches-transform-support-financial-sector-reforms-bangladesh-1632731",
+    "title": "UK launches TRANSFORM to support financial sector reforms in Bangladesh",
+    "link": "https://www.tbsnews.net/economy/uk-launches-transform-support-financial-sector-reforms-bangladesh-1632731",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0<br /><br /><b>Matched titles:</b><br />- <a href=\"https://www.tbsnews.net/economy/corporates/uk-launches-transform-project-support-financial-sector-reforms-bangladesh-1632656\">UK launches TRANSFORM project to support financial sector reforms in Bangladesh</a>",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/rmg/hrw-finds-sweeping-retaliation-against-rmg-workers-bangladesh-1632496",
+    "title": "HRW finds sweeping retaliation against RMG workers in Bangladesh",
+    "link": "https://www.tbsnews.net/economy/rmg/hrw-finds-sweeping-retaliation-against-rmg-workers-bangladesh-1632496",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/energy/rooftop-solar-capacity-reaches-576mwp-far-below-4000mw-target-1632386",
+    "title": "Rooftop solar capacity reaches 576MWp, far below 4,000MW target",
+    "link": "https://www.tbsnews.net/economy/energy/rooftop-solar-capacity-reaches-576mwp-far-below-4000mw-target-1632386",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/corporates/bangladesh-considers-legal-curbs-social-media-use-under-16s-1632371",
+    "title": "Bangladesh considers legal curbs on social media use by under-16s",
+    "link": "https://www.tbsnews.net/economy/corporates/bangladesh-considers-legal-curbs-social-media-use-under-16s-1632371",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/stocks/auditor-questions-oimex-electrodes-tk238cr-suspicious-revenue-1632236",
+    "title": "Auditor questions Oimex Electrode's Tk238cr suspicious revenue",
+    "link": "https://www.tbsnews.net/economy/stocks/auditor-questions-oimex-electrodes-tk238cr-suspicious-revenue-1632236",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/banking/five-banks-hold-over-half-bangladeshs-defaulted-loans-1632086",
+    "title": "Five banks hold over half of Bangladesh's defaulted loans",
+    "link": "https://www.tbsnews.net/economy/banking/five-banks-hold-over-half-bangladeshs-defaulted-loans-1632086",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/stocks/dse-recommends-three-ipos-worth-tk51265cr-defers-scandex-1632001",
+    "title": "DSE recommends three IPOs worth Tk512.65cr, defers Scandex",
+    "link": "https://www.tbsnews.net/economy/stocks/dse-recommends-three-ipos-worth-tk51265cr-defers-scandex-1632001",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/banking/banks-face-triple-threat-bad-loans-capital-erosion-and-deposit-flight-bb-report",
+    "title": "Banks face triple threat of bad loans, capital erosion and deposit flight: BB report",
+    "link": "https://www.tbsnews.net/economy/banking/banks-face-triple-threat-bad-loans-capital-erosion-and-deposit-flight-bb-report",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/bb-warns-banks-against-buying-dollars-inflated-rates-1632346",
+    "title": "BB warns banks against buying dollars at inflated rates",
+    "link": "https://www.tbsnews.net/economy/bb-warns-banks-against-buying-dollars-inflated-rates-1632346",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/energy/payment-settlement-rules-key-hurdles-merchant-power-bankability-stakeholders-1632336",
+    "title": "Payment, settlement rules key hurdles to merchant power bankability: Stakeholders",
+    "link": "https://www.tbsnews.net/economy/energy/payment-settlement-rules-key-hurdles-merchant-power-bankability-stakeholders-1632336",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/uk-blames-russia-for-june-cyberattack-on-its-energy-infrastructure/202764",
+    "title": "UK blames Russia for June cyberattack on its energy infrastructure",
+    "link": "https://unb.com.bd/category/World/uk-blames-russia-for-june-cyberattack-on-its-energy-infrastructure/202764",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/environment/climate-change/ecuador-declares-90-day-national-emergency-over-el-nino-1632721",
+    "title": "Ecuador declares 90-day national emergency over El Niño",
+    "link": "https://www.tbsnews.net/environment/climate-change/ecuador-declares-90-day-national-emergency-over-el-nino-1632721",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/middle-east/iran-claims-strike-us-military-communications-centre-kuwaits-ali-al-salem-air",
+    "title": "Iran claims strike on US military communications centre at Kuwait’s Ali Al Salem air base",
+    "link": "https://www.tbsnews.net/worldbiz/middle-east/iran-claims-strike-us-military-communications-centre-kuwaits-ali-al-salem-air",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/world/uk-pm-burnham-confront-putin-g20-summit-rules-out-walkout-1632416",
+    "title": "UK PM Burnham to confront Putin at G20 summit, rules out walkout",
+    "link": "https://www.tbsnews.net/world/uk-pm-burnham-confront-putin-g20-summit-rules-out-walkout-1632416",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/zelenskyy-warns-allies-against-restoring-russias-global-status-as-trump-urges-ukraine-to-strike-deal/202713",
+    "title": "Zelenskyy warns allies against restoring Russia's global status as Trump urges Ukraine to strike deal",
+    "link": "https://unb.com.bd/category/World/zelenskyy-warns-allies-against-restoring-russias-global-status-as-trump-urges-ukraine-to-strike-deal/202713",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/article71811522.ece",
+    "title": "Iran says five tankers hit naval mines in Strait of Hormuz",
+    "link": "https://www.thehindu.com/news/international/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/article71811522.ece",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown/202734",
+    "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
+    "link": "https://unb.com.bd/category/World/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown/202734",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+    "title": "Race to find survivors as dozens feared trapped in India coal mine",
+    "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/gopalganj-eye-hospital-shut-after-attack-director-brought-dhaka-health-minister-1632216",
+    "title": "Gopalganj Eye Hospital shut after attack, director brought to Dhaka: Health Minister",
+    "link": "https://www.tbsnews.net/bangladesh/gopalganj-eye-hospital-shut-after-attack-director-brought-dhaka-health-minister-1632216",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/health/hiv-testing-facilities-be-introduced-all-64-districts-muhit-1632166",
+    "title": "HIV testing facilities to be introduced in all 64 districts: Muhit",
+    "link": "https://www.tbsnews.net/bangladesh/health/hiv-testing-facilities-be-introduced-all-64-districts-muhit-1632166",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/education/mbbs-bds-entry-tests-18-dec-govt-issues-guidelines-1632156",
+    "title": "MBBS, BDS entry tests on 18 Dec, govt issues guidelines",
+    "link": "https://www.tbsnews.net/bangladesh/education/mbbs-bds-entry-tests-18-dec-govt-issues-guidelines-1632156",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/govt-review-increased-drug-prices-pharmaceutical-companies-health-minister-1631941",
+    "title": "Govt to review increased drug prices with pharmaceutical companies: Health minister",
+    "link": "https://www.tbsnews.net/bangladesh/govt-review-increased-drug-prices-pharmaceutical-companies-health-minister-1631941",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/health/dengue-death-toll-reaches-550-3-more-die-1631891",
+    "title": "Dengue: Death toll reaches 550 as 3 more die",
+    "link": "https://www.tbsnews.net/bangladesh/health/dengue-death-toll-reaches-550-3-more-die-1631891",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/pm-joins-family-card-farmers-card-distribution-programme-ctg-1631721",
+    "title": "PM launches Family, Farmers' Cards distribution in Ctg",
+    "link": "https://www.tbsnews.net/bangladesh/pm-joins-family-card-farmers-card-distribution-programme-ctg-1631721",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-101797218843780.html",
+    "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+    "link": "https://www.hindustantimes.com/world-news/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-101797218843780.html",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/how-a-bungled-attack-on-a-u-k-air-base-signaled-a-new-phase-in-iran-s-covert-war-101797218401166.html",
+    "title": "How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
+    "link": "https://www.hindustantimes.com/world-news/how-a-bungled-attack-on-a-u-k-air-base-signaled-a-new-phase-in-iran-s-covert-war-101797218401166.html",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/after-standing-up-to-trump-carney-arrives-at-g20-with-global-clout/article71811931.ece",
+    "title": "After standing up to Trump, Carney arrives at G20 with global clout",
+    "link": "https://www.thehindu.com/news/international/after-standing-up-to-trump-carney-arrives-at-g20-with-global-clout/article71811931.ece",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/pm-modi-arrives-in-miami-for-g20-meeting-trump-tete-a-tete-also-on-cards/article71811807.ece",
+    "title": "PM Modi arrives in Miami for G20 meeting, Trump tete-a-tete also on cards",
+    "link": "https://www.thehindu.com/news/international/pm-modi-arrives-in-miami-for-g20-meeting-trump-tete-a-tete-also-on-cards/article71811807.ece",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/iran-wont-bow-to-us-sanctions-blockade-says-foreign-minister-abbas-araghchi-101797228070169.html",
+    "title": "Iran won't bow to US sanctions, blockade, says foreign minister Abbas Araghchi",
+    "link": "https://www.hindustantimes.com/world-news/iran-wont-bow-to-us-sanctions-blockade-says-foreign-minister-abbas-araghchi-101797228070169.html",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/us-news/trump-says-the-us-may-go-offensive-and-finish-it-all-off-in-the-war-against-iran-101797212538380.html",
+    "title": "Trump says the US 'may go offensive' and 'finish it all off' in the war against Iran",
+    "link": "https://www.hindustantimes.com/world-news/us-news/trump-says-the-us-may-go-offensive-and-finish-it-all-off-in-the-war-against-iran-101797212538380.html",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/houthi-attacks-strain-saudi-economy-as-crown-prince-skips-g20-summit/202763",
+    "title": "Houthi attacks strain Saudi economy as crown prince skips G20 summit",
+    "link": "https://unb.com.bd/category/World/houthi-attacks-strain-saudi-economy-as-crown-prince-skips-g20-summit/202763",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/europe/russia-intensify-ukraine-attacks-and-hybrid-warfare-2027-uk-military-chief-warn",
+    "title": "Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn",
+    "link": "https://www.tbsnews.net/worldbiz/europe/russia-intensify-ukraine-attacks-and-hybrid-warfare-2027-uk-military-chief-warn",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/will-nato-intercept-putin-s-missiles-101797218544624.html",
+    "title": "Will NATO Intercept Putin’s Missiles?",
+    "link": "https://www.hindustantimes.com/world-news/will-nato-intercept-putin-s-missiles-101797218544624.html",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
+    "title": "India and Canada strike landmark trade deal after years of tensions",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.middleeasteye.net/live-blog/live-blog-update/un-chief-calls-new-israeli-government-allow-gaza-aid",
+    "title": "UN chief calls for new Israeli government to allow Gaza aid in",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/un-chief-calls-new-israeli-government-allow-gaza-aid",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/914592/un-urges-bangladesh-india-to-resolve-outstanding-issues-through-dialogue",
+    "title": "UN urges Bangladesh, India to resolve outstanding issues through dialogue",
+    "link": "https://www.daily-sun.com/diplomacy/914592/un-urges-bangladesh-india-to-resolve-outstanding-issues-through-dialogue",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/914586/bangladesh-maldives-likely-to-sign-mous-on-shipping-and-defence-cooperation",
+    "title": "Bangladesh, Maldives likely to sign MoUs on shipping and defence cooperation",
+    "link": "https://www.daily-sun.com/diplomacy/914586/bangladesh-maldives-likely-to-sign-mous-on-shipping-and-defence-cooperation",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/914571/bangladesh-condemns-houthi-attack-in-saudi-arabia-that-killed-two-nationals",
+    "title": "Dhaka condemns Houthi attack in Saudi that killed two Bangladeshi nationals",
+    "link": "https://www.daily-sun.com/diplomacy/914571/bangladesh-condemns-houthi-attack-in-saudi-arabia-that-killed-two-nationals",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/914337",
+    "title": "No treaty, no stopgap: Ganges sharing in limbo from today",
+    "link": "https://www.daily-sun.com/diplomacy/914337",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/914301/former-indian-envoy-warns-of-refugee-risk-if-hasina-tries-border-entry",
+    "title": "Hasina risks becoming a 'refugee' if she attempts to enter Bangladesh: Former Indian envoy",
+    "link": "https://www.daily-sun.com/diplomacy/914301/former-indian-envoy-warns-of-refugee-risk-if-hasina-tries-border-entry",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://asiatimes.com/2026/12/birds-or-drones-dangerous-politics-on-the-india-bangladesh-border/",
+    "title": "Birds or drones? Dangerous politics on the India-Bangladesh border",
+    "link": "https://asiatimes.com/2026/12/birds-or-drones-dangerous-politics-on-the-india-bangladesh-border/",
+    "description": "<figure><img alt=\"\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"496\" src=\"https://i0.wp.com/asiatimes.com/wp-content/uploads/2026/12/India-Drone-1.jpg?fit=881%2C496&amp;ssl=1\" width=\"881\" /></figure>\n<p>It takes something unusual for migratory birds to spark a diplomatic row, yet Bangladesh and India have reached that point, where an ambiguous radar reading along their 4,096-kilometer frontier now carries the risk of military escalation. On December 7, Bangladesh’s armed forces reported that nine aerial objects had breached its airspace. Judging them to be [&#8230;]</p>\n<p>The post <a href=\"https://asiatimes.com/2026/12/birds-or-drones-dangerous-politics-on-the-india-bangladesh-border/\">Birds or drones? Dangerous politics on the India-Bangladesh border</a> appeared first on <a href=\"https://asiatimes.com\">Asia Times</a>.</p>",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bangladesh/feed.xml",
+    "thumbnail": "https://i0.wp.com/asiatimes.com/wp-content/uploads/2026/12/India-Drone-1.jpg?fit=881%2C496&amp;ssl=1",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/914186",
+    "title": "Bangladesh, Chile eye FTA to unlock trade, investment potentials",
+    "link": "https://www.daily-sun.com/business/914186",
+    "description": "Bangladesh, Chile eye FTA to unlock trade, investment potentials",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/unilateral-withdrawal-upstream-water-pushing-bangladesh-towards-desertification-minister",
+    "title": "Unilateral withdrawal of upstream water pushing Bangladesh towards desertification: Minister Dulu",
+    "link": "https://www.tbsnews.net/bangladesh/unilateral-withdrawal-upstream-water-pushing-bangladesh-towards-desertification-minister",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/12/asadul_habib_dulu.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/parliamentary-body-suggests-tough-action-if-knf-hostage-rescue-delayed-1630841",
+    "title": "Parliamentary body suggests tough action if KNF hostage rescue delayed",
+    "link": "https://www.tbsnews.net/bangladesh/parliamentary-body-suggests-tough-action-if-knf-hostage-rescue-delayed-1630841",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/08/knf_held_hostage.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/thoughts/bangladeshs-energy-crisis-deepening-its-fiscal-burden-1630836",
+    "title": "Bangladesh’s energy crisis is deepening its fiscal burden",
+    "link": "https://www.tbsnews.net/thoughts/bangladeshs-energy-crisis-deepening-its-fiscal-burden-1630836",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/12/reuters.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/us-firm-seeks-17b-deal-scan-containers-four-major-bangladesh-ports-1630496",
+    "title": "US firm seeks $1.7b deal to scan containers at four major Bangladesh ports",
+    "link": "https://www.tbsnews.net/bangladesh/us-firm-seeks-17b-deal-scan-containers-four-major-bangladesh-ports-1630496",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/12/us-firms_2.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/usa/us-senate-passes-bill-avert-government-shutdown-sending-it-trump-1630481",
+    "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+    "link": "https://www.tbsnews.net/worldbiz/usa/us-senate-passes-bill-avert-government-shutdown-sending-it-trump-1630481",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/12/usa_.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/bsf-shoots-bangladeshi-youth-along-haluaghat-border-1630426",
+    "title": "BSF shoots Bangladeshi youth along Haluaghat border",
+    "link": "https://www.tbsnews.net/bangladesh/bsf-shoots-bangladeshi-youth-along-haluaghat-border-1630426",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2022/02/15/border-india_and_bangladesh.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.thedailystar.net/news/news/talks-free-bgb-member-two-drivers-knf-hostage-situation-progress-pms-adviser-4358841",
+    "title": "Talks to free BGB member, two drivers from KNF hostage situation progress: PM’s adviser",
+    "link": "https://www.thedailystar.net/news/news/talks-free-bgb-member-two-drivers-knf-hostage-situation-progress-pms-adviser-4358841",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://bdnews24.com/bangladesh/k0zr0e57cj",
+    "title": "Bangladesh to locally assemble US military radios",
+    "link": "https://bdnews24.com/bangladesh/k0zr0e57cj",
+    "description": "[Bangladesh] Bangladesh to locally assemble US military radios",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://fea.assettype.com/bdnews24/assets/thumb-B88vr1JV.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.dhakatribune.com/bangladesh/427385/will-the-padma-pay-the-price-of-a-treaty-less",
+    "title": "Will the Padma pay the price of a treaty-less Ganges?",
+    "link": "https://www.dhakatribune.com/bangladesh/427385/will-the-padma-pay-the-price-of-a-treaty-less",
+    "description": "Bangladesh is heading towards its first dry-season water-sharing cycle in three decades without a formal agreement with India, reviving memories of severe water shortages during the treaty-less years of the early 1990s.\n\nWith the next water-sharing cycle due to begin on January 1, experts warn that prolonged uncertainty over freshwater flows could accelerate river degradation, increase salinity and threaten agriculture, fisheries and the livelihoods of millions of people, particularly in southwestern Bangladesh.\n\nWater Resources Minister Shahiduddin Chowdhury Anee acknowledged that Bangladesh already struggles to secure its entitled share under the existing arrangement.\n\n“Even under the treaty, it is difficult to get the water we are entitled to. If there is no agreement, there is doubt over whether we will receive even the amount we currently get,” he said.\n\nFor Bangladesh, the absence of a water-sharing treaty is not an unfamiliar experience.\n\nFollowing the expiry of the five-year agreement signed in 1977, Bangladesh and India reached temporary arrangements in 1982 and 1985. However, from 1989 until the signing of the 1996 treaty, the countries remained without a formal water-sharing arrangement.\n\nInternational water expert Malik Fida A Khan said research showed that Bangladesh failed to receive its expected share during that period, with water flows near the Hardinge Bridge reaching particularly low levels in 1991-92.\n\nHe warned that a return to such conditions could have far-reaching consequences.\n\n“If water flow at Farakka declines, Bangladesh will face the consequences. If such uncertainty continues for a prolonged period, the southwestern region of the country will be exposed to major risks,” he said.\n\nProlonged shortages could increase salinity in rivers and agricultural land, causing lasting environmental and economic damage.\n\nWhile the expiry of the treaty does not mean water will immediately stop flowing into Bangladesh, it removes the agreed framework for determining the country’s dry-season allocation.\n\nArticle XII of the 1996 treaty provides for renewal by mutual consent but contains no provision for automatic extension.\n\nFar from the diplomatic negotiations in Dhaka and New Delhi, communities along the Padma are already struggling with declining water availability.\n\nIn Rajshahi, large stretches of the river become shallow during the dry months, disrupting fishing, navigation and everyday life.\n\n“Even now, the river is beginning to dry up. We are already struggling with water. Where will we get it?” said local resident Nur U Zaman.\n\nFisherman Mohammad Tuhin said fish populations in the Padma had declined compared with previous years.\n\nAbdul Malek, a resident in his sixties, recalled a time when the river remained full throughout the year.\n\n“Water is life. We cannot survive without it. We need water,” he said, fearing the river could become almost completely dry during the Bengali month of Chaitra.\n\nMahbub Siddiqui, vice-president of the central committee of the Bangladesh River Protection Movement, said declining river flows had also disrupted traditional occupations, including boat-building and fishing net production.\n\nHe estimated that around 2,000 kilometres of navigable waterways had been lost and more than 30 tributaries of the Ganges-Padma system had deteriorated.\n\nThe consequences of reduced freshwater flows could extend well beyond river-dependent communities.\n\nThe Padma supports irrigation in the Barind region, drinking water supply projects in Rajshahi and operations at the Rooppur Nuclear Power Plant.\n\nFurther reductions in river flows could put additional pressure on these water-dependent activities, while increased salinity could threaten agricultural productivity and biodiversity in southwestern Bangladesh, including the Sundarbans.\n\nExperts believe the cumulative economic and environmental consequences could become increasingly difficult to reverse if uncertainty persists over successive dry seasons.\n\nDespite repeated diplomatic efforts, Bangladesh has yet to secure a specific commitment from India on a future water-sharing arrangement.\n\nDhaka has sent four letters seeking discussions. India’s December 4 response referred to continued cooperation through the Joint Rivers Commission but offered no specific proposal for a new treaty.\n\nState Minister for Foreign Affairs Humaiun Kobir has said Bangladesh could consider international mediation or arbitration if necessary.\n\nHowever, Dr Mostafizur Rahman, distinguished fellow at the Centre for Policy Dialogue, stressed that the issue must be viewed within the broader context of bilateral relations, with diplomatic engagement remaining the principal avenue for resolution.\n\nBangladesh is seeking a stronger agreement incorporating a guarantee clause to protect its share during periods of exceptionally low water flow.\n\nWith the next allocation cycle approaching, the immediate challenge is to secure at least an interim arrangement while negotiations on a long-term treaty continue.\n\nFor communities along the Padma, however, the outcome will ultimately be measured not by diplomatic assurances but by how much water reaches the river during the coming dry season.",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://ecdn.dhakatribune.net/contents/uploads/media/2026/12/10/d0b4661b93bf70b0b8eca856bf737628-6b1adf258a6bb.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://www.dhakatribune.com/world/north-america/427364/india-pm-to-meet-carney-eyeing-canada-trade-deal",
+    "title": "India PM to meet Carney eyeing Canada trade deal as ties warm",
+    "link": "https://www.dhakatribune.com/world/north-america/427364/india-pm-to-meet-carney-eyeing-canada-trade-deal",
+    "description": "Indian Prime Minister Narendra Modi will head to Ottawa on Saturday looking to wrap up a trade deal with Canadian leader Mark Carney, as the countries seek broader economic ties after a diplomatic rupture.\n\nCanada-India relations broke down after the 2023 killing of Sikh separatist Hardeep Singh Nijjar near Vancouver, a crime Ottawa linked to Modi’s government.\n\nBut Carney has worked to repair ties since taking office last year, arguing Canada needs to trade with the world’s most populous country to diversify its economy and reduce dependence on the United States.\n\nCarney will greet Modi in Ottawa with military honors before a welcome ceremony in parliament.\n\nThe leaders will then hold direct talks before a signing ceremony, likely to finalize the new trade agreement.\n\nTwo-way India-Canada trade in goods and services amounted to CAN$30.3 billion ($21 billion) last year.\n\nThe sides have committed to trying to more than double trade to CAN$70 billion by 2030.\n\nAgricultural products, critical minerals and energy are major areas of focus.\n\nCarney has pursued new trade deals in Europe, the Middle East and Asia, and has said Canada urgently needs new partners to reduce a vulnerability created by excessive dependence on the US market.\n\nModi began his trip in Toronto, where he addressed thousands of supporters at the city’s baseball stadium.\n\nThe crowd erupted and shouted his name as he entered through an open gate in the right-field fence.\n\n“Today, we can feel a new energy, a new momentum in the partnership between India and Canada,” Modi said, crediting Carney’s “visionary leadership” for the improved ties.\n\n“Your warmth and affection have made even the winter chill of Toronto melt away,” he told the adoring crowd.\n\nOutside the stadium before the speech, Shiv Tiwari told AFP he came “just for a glance (at) Modi.”\n\n“I’m speechless (at) how happy I am to see him,” the 30-year-old said.\n\nBut the hundreds of Sikh separatist protesters outside the stadium near Lake Ontario denounced Carney’s outreach to Modi.\n\n“It was disturbing and shocking” for Carney to welcome Modi to Canada, said Inderjeet Singh Gosal of Sikhs for Justice, a separatist group.\n\n“Sikhs are not going to forget this,” he told AFP, vowing his community would punish Carney’s Liberals politically.\n\nCanadian security services have accused New Delhi of intimidation, threats and violence targeting Modi critics inside Canada, particularly Sikh separatists.\n\nBut the Nijjar killing near Vancouver thrust allegations about Indian repression within Canada into the open.\n\nFormer prime minister Justin Trudeau said there was credible evidence linking the murder to the highest levels of Modi’s government.\n\nIndia furiously rejected the allegations, setting off a diplomatic fight that saw both sides recall ambassadors.\n\nCarney has said talks with India on expanding ties have involved “frank conversations,” including with Modi, “on the importance of avoiding foreign interference.”\n\nBut Sikh community leaders say repression by Indian government agents or their proxies is continuing.\n\nCanadian officials and the Royal Canadian Mounted Police have avoided commenting when asked directly if the repression has stopped.",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://ecdn.dhakatribune.net/contents/uploads/media/2026/12/12/0a3377c32363363b9e4f931e4411b292-6b1d328c38351.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/national/bd-india-ties-in-fresh-tension-as-ganges-treaty-expires-today",
+    "title": "BD-India ties in fresh tension as Ganges treaty expires today",
+    "link": "https://thefinancialexpress.com.bd/national/bd-india-ties-in-fresh-tension-as-ganges-treaty-expires-today",
+    "description": "BD-India ties in fresh tension as Ganges treaty expires today",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/national/118-bgb-platoons-deployed-across-dhaka-eight-other-districts",
+    "title": "118 BGB platoons deployed across Dhaka, eight other districts",
+    "link": "https://thefinancialexpress.com.bd/national/118-bgb-platoons-deployed-across-dhaka-eight-other-districts",
+    "description": "118 BGB platoons deployed across Dhaka, eight other districts",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/national/bangladesh-to-set-limit-of-5-sims-per-nid-putting-45mn-connections-at-risk",
+    "title": "Bangladesh to set limit of 5 SIMs per NID, putting 45mn connections at risk",
+    "link": "https://thefinancialexpress.com.bd/national/bangladesh-to-set-limit-of-5-sims-per-nid-putting-45mn-connections-at-risk",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/185475/phonesim11122602jpg.avif",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/trade/new-vaccine-plant-likely-to-save-tk-5000cr-in-annual-import-costs-state-minister-tuku",
+    "title": "New vaccine plant likely to save Tk 5,000cr in annual import costs: State Minister Tuku",
+    "link": "https://thefinancialexpress.com.bd/trade/new-vaccine-plant-likely-to-save-tk-5000cr-in-annual-import-costs-state-minister-tuku",
+    "description": "New vaccine plant likely to save Tk 5,000cr in annual import costs: State Minister Tuku",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/analysis/what-icjs-rohingya-ruling-means-for-bangladesh",
+    "title": "What ICJ's Rohingya ruling means for Bangladesh?",
+    "link": "https://thefinancialexpress.com.bd/analysis/what-icjs-rohingya-ruling-means-for-bangladesh",
+    "description": "What ICJ's Rohingya ruling means for Bangladesh?",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/world/japan-deploys-long-range-missiles-near-russia-1797003289",
+    "title": "Japan deploys long-range missiles near Russia",
+    "link": "https://today.thefinancialexpress.com.bd/world/japan-deploys-long-range-missiles-near-russia-1797003289",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://today.thefinancialexpress.com.bd/uploads/1797003289.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/world/iran-closes-schools-in-19-provinces-amid-fuel-crisis-1797003337",
+    "title": "Iran closes schools in 19 provinces amid fuel crisis",
+    "link": "https://today.thefinancialexpress.com.bd/world/iran-closes-schools-in-19-provinces-amid-fuel-crisis-1797003337",
+    "description": "TEHRAN, Dec 11 (Reuters): Iran has closed schools, colleges and...",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "529800c74f534110f603e2bc863ce47b3f56c2b5",
+    "title": "Brazil’s Congress approves another fiscal package by Lula to curb spending",
+    "link": "https://apnews.com/article/brazil-economy-markets-d9a2a06bfcf34df5585f93ddc763c89b",
+    "description": "<img alt=\"\" src=\"https://dims.apnews.com/dims4/default/4a65603/2147483647/strip/true/crop/5616x3744+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F26%2F3f%2F5e6a7adbf0f174764ac635267195%2F27ee9edeb4254381b4f265dd7a87c38b\" /><br />Brazil’s Congress approves another fiscal package by Lula to curb spending",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dims.apnews.com/dims4/default/4a65603/2147483647/strip/true/crop/5616x3744+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F26%2F3f%2F5e6a7adbf0f174764ac635267195%2F27ee9edeb4254381b4f265dd7a87c38b",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/bangladesh-must-secure-climate-finance-ldc-graduation-cpd-1631671",
+    "title": "Bangladesh must secure climate finance before LDC graduation: CPD",
+    "link": "https://www.tbsnews.net/economy/bangladesh-must-secure-climate-finance-ldc-graduation-cpd-1631671",
+    "description": "Government budgetary resources account for 88% of current adaptation finance flows, while international sources contribute only around 10%.",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/13/cpd_1_0.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/bgb-foils-bsf-push-attempt-kushtia-1631581",
+    "title": "BGB foils BSF push-in attempt in Kushtia",
+    "link": "https://www.tbsnews.net/bangladesh/bgb-foils-bsf-push-attempt-kushtia-1631581",
+    "description": "According to BGB sources, BSF members tried to push the two unidentified men into Bangladesh. BGB personnel on border patrol detected the attempt and immediately took the necessary steps to prevent it.",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/13/bgb_push_in.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/914351",
+    "title": "Big black hole created in economy: Finance minister",
+    "link": "https://www.daily-sun.com/business/914351",
+    "description": "He said the prime minister had made ambitious commitments in the social sector, including the Family Card, Farmer Card and",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/12/medium/Amir-Khosru-BSS-6b1c858bb499d.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/914563/draft-gazette-sets-new-minimum-wages-for-rmg-workers",
+    "title": "Draft gazette sets new minimum wages for RMG workers",
+    "link": "https://www.daily-sun.com/business/914563/draft-gazette-sets-new-minimum-wages-for-rmg-workers",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.thedailystar.net/news/crime-justice/news/knf-halts-hostage-talks-seeks-icrc-mediation-4359386",
+    "title": "KNF halts hostage talks, seeks ICRC mediation",
+    "link": "https://www.thedailystar.net/news/crime-justice/news/knf-halts-hostage-talks-seeks-icrc-mediation-4359386",
+    "description": "",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/dhaka-pursues-talks-ganges-treaty-expires-4359246",
+    "title": "Dhaka pursues talks as Ganges treaty expires",
+    "link": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/dhaka-pursues-talks-ganges-treaty-expires-4359246",
+    "description": "'So far, there has been no new development on this issue. We are waiting for their response,' says Shahiduddin Chowdhury Anee",
+    "published": "Mon, 14 Dec 2026 20:55:34 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
   }
 ]
