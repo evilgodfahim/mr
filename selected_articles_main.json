@@ -176998,5 +176998,633 @@
     "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
     "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/27/screenshot_2026-12-27_221051.png",
     "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/banking/bb-eases-lawsuit-rule-bad-loan-write-offs-above-tk5-lakh-1645461",
+    "title": "BB eases lawsuit rule for bad loan write-offs above Tk5 lakh",
+    "link": "https://www.tbsnews.net/economy/banking/bb-eases-lawsuit-rule-bad-loan-write-offs-above-tk5-lakh-1645461",
+    "description": "<b>Importance:</b> 34.8 | <b>Covered by:</b> 3 feeds | <b>Reputation:</b> 9.5<br /><br /><b>Matched titles:</b><br />- <a href=\"https://thefinancialexpress.com.bd/economy/bb-relaxes-lawsuit-rule-for-writing-off-defaulted-loans-over-tk-5-lakh\">BB relaxes lawsuit rule for writing off defaulted loans over Tk 5 lakh</a><br />- <a href=\"https://unb.com.bd/category/Business/bb-relaxes-lawsuit-rule-for-writing-off-defaulted-loans-over-tk-5-lakh/203778\">BB relaxes lawsuit rule for writing off defaulted loans over Tk 5 lakh</a><br />- <a href=\"https://today.thefinancialexpress.com.bd/trade-market/bb-relaxes-lawsuit-rule-for-writing-off-defaulted-loans-over-tk-500000-1798475149\">BB relaxes lawsuit rule for writing off defaulted loans over Tk 500,000</a>",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.thedailystar.net/business/economy/news/bb-eases-rules-help-banks-clean-books-4372266",
+    "title": "BB eases rules to help banks clean up books",
+    "link": "https://www.thedailystar.net/business/economy/news/bb-eases-rules-help-banks-clean-books-4372266",
+    "description": "<b>Importance:</b> 17.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 14.0",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.thedailystar.net/business/news/india-slaps-anti-subsidy-duties-bangladeshi-jute-goods-4372041",
+    "title": "India slaps anti-subsidy duties on Bangladeshi jute goods",
+    "link": "https://www.thedailystar.net/business/news/india-slaps-anti-subsidy-duties-bangladeshi-jute-goods-4372041",
+    "description": "<b>Importance:</b> 17.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 14.0",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/banking/remittance-dollar-rate-stays-above-tk126-despite-bangladesh-bank-intervention",
+    "title": "Remittance dollar rate stays above Tk126 despite Bangladesh Bank intervention",
+    "link": "https://www.tbsnews.net/economy/banking/remittance-dollar-rate-stays-above-tk126-despite-bangladesh-bank-intervention",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/fresh-political-uncertainty-again-sparks-concerns-business-investment-1645766",
+    "title": "Fresh political uncertainty again sparks concerns for business, investment",
+    "link": "https://www.tbsnews.net/economy/fresh-political-uncertainty-again-sparks-concerns-business-investment-1645766",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/no-business-can-thrive-13-14-interest-loans-commerce-minister-1645706",
+    "title": "No business can thrive on 13-14% interest loans: Commerce minister",
+    "link": "https://www.tbsnews.net/economy/no-business-can-thrive-13-14-interest-loans-commerce-minister-1645706",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/stocks/stocks-turn-positive-concerns-ease-after-hasinas-failed-return-bid-1645696",
+    "title": "Stocks turn positive as concerns ease after Hasina's failed return bid",
+    "link": "https://www.tbsnews.net/economy/stocks/stocks-turn-positive-concerns-ease-after-hasinas-failed-return-bid-1645696",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/stocks/ipo-drought-set-ease-bsec-clears-tk43965cr-fundraising-1645336",
+    "title": "IPO drought set to ease as BSEC clears Tk439.65cr fundraising",
+    "link": "https://www.tbsnews.net/economy/stocks/ipo-drought-set-ease-bsec-clears-tk43965cr-fundraising-1645336",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/corporates/bangladesh-bank-actionaid-sign-deal-expand-rural-renewable-energy-financing",
+    "title": "Bangladesh Bank, ActionAid sign deal to expand rural renewable energy financing",
+    "link": "https://www.tbsnews.net/economy/corporates/bangladesh-bank-actionaid-sign-deal-expand-rural-renewable-energy-financing",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/dollar-prices-rise-formal-informal-markets-amid-strong-demand-1644886",
+    "title": "Dollar prices rise in formal, informal markets amid strong demand",
+    "link": "https://www.tbsnews.net/economy/dollar-prices-rise-formal-informal-markets-amid-strong-demand-1644886",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/stocks/bsec-approves-ipos-confidence-power-alliance-finance-brain-station-1645336",
+    "title": "BSEC approves IPOs of Confidence Power, Alliance Finance, Brain Station",
+    "link": "https://www.tbsnews.net/economy/stocks/bsec-approves-ipos-confidence-power-alliance-finance-brain-station-1645336",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/economy/remittance-inflow-declines-by-247pc-in-december",
+    "title": "Remittance inflow declines by 24.7pc in December",
+    "link": "https://thefinancialexpress.com.bd/economy/remittance-inflow-declines-by-247pc-in-december",
+    "description": "<b>Importance:</b> 15.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 11.0",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/usa/trump-claims-us-strike-destroyed-cuban-military-facility-and-naval-shipyard-havana",
+    "title": "Trump says US military launched precision strike against Cuba",
+    "link": "https://www.tbsnews.net/worldbiz/usa/trump-claims-us-strike-destroyed-cuban-military-facility-and-naval-shipyard-havana",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/middle-east/palestinian-death-toll-gaza-war-reaches-75000-health-ministry-1645651",
+    "title": "Palestinian death toll in Gaza war reaches 75,000: Health Ministry",
+    "link": "https://www.tbsnews.net/worldbiz/middle-east/palestinian-death-toll-gaza-war-reaches-75000-health-ministry-1645651",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/putin-admits-russian-missile-entered-finnish-airspace-unintentionally/203813",
+    "title": "Putin admits Russian missile entered Finnish airspace unintentionally",
+    "link": "https://unb.com.bd/category/World/putin-admits-russian-missile-entered-finnish-airspace-unintentionally/203813",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/usa/trump-will-not-sign-china-ai-chip-bill-will-let-it-become-law-1645111",
+    "title": "Trump will not sign China AI chip bill but will let it become law",
+    "link": "https://www.tbsnews.net/worldbiz/usa/trump-will-not-sign-china-ai-chip-bill-will-let-it-become-law-1645111",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/usa/trump-calls-taiwan-part-china-social-media-post-1645581",
+    "title": "Trump calls Taiwan part of China in social media post",
+    "link": "https://www.tbsnews.net/worldbiz/usa/trump-calls-taiwan-part-china-social-media-post-1645581",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/us-launches-strikes-on-cuba-trump-says/203756",
+    "title": "US launches strikes on Cuba, Trump says",
+    "link": "https://unb.com.bd/category/World/us-launches-strikes-on-cuba-trump-says/203756",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+    "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+    "link": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+    "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+    "link": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+    "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist-101798509221483.html",
+    "title": "US removes Chinese memory linchpin CXMT from Pentagon blacklist",
+    "link": "https://www.hindustantimes.com/world-news/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist-101798509221483.html",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+    "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/russian-attacks-kill-4-in-ukraine-trigger-fresh-power-cuts-in-kyiv/203761",
+    "title": "Russian attacks kill 4 in Ukraine, trigger fresh power cuts in Kyiv",
+    "link": "https://unb.com.bd/category/World/russian-attacks-kill-4-in-ukraine-trigger-fresh-power-cuts-in-kyiv/203761",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+    "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/us-cuba-relations-timeline-from-1950s-revolution-to-2026-strikes/article71864685.ece",
+    "title": "U.S.-Cuba tensions escalate: Timeline of key events from 1950s revolution to 2026 strikes",
+    "link": "https://www.thehindu.com/news/international/us-cuba-relations-timeline-from-1950s-revolution-to-2026-strikes/article71864685.ece",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-101798444273852.html",
+    "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+    "link": "https://www.hindustantimes.com/world-news/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-101798444273852.html",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
+    "title": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-1645001",
+    "title": "US asked Iran for direct talks, says senior Iranian official",
+    "link": "https://www.tbsnews.net/worldbiz/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-1645001",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+    "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+    "link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+    "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/men-own-or-manage-65-land-women-only-14-survey-1645546",
+    "title": "Men own or manage 65% of land, women only 14%: Survey",
+    "link": "https://www.tbsnews.net/bangladesh/men-own-or-manage-65-land-women-only-14-survey-1645546",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/mashrafe-bin-mortaza-his-father-arrested-dhaka-1645616",
+    "title": "Mashrafe, father arrested in Dhaka; DB says ex-MP went to Gopalganj for 'terrorist activities'",
+    "link": "https://www.tbsnews.net/bangladesh/mashrafe-bin-mortaza-his-father-arrested-dhaka-1645616",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/foreign-policy/bangladesh-can-uphold-national-solidarity-stability-china-1645481",
+    "title": "Bangladesh can uphold national solidarity, stability: China",
+    "link": "https://www.tbsnews.net/foreign-policy/bangladesh-can-uphold-national-solidarity-stability-china-1645481",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/army-officers-get-magistracy-powers-padma-jamuna-bridges-six-months-1645436",
+    "title": "Army officers get magistracy powers at Padma, Jamuna bridges for six months",
+    "link": "https://www.tbsnews.net/bangladesh/army-officers-get-magistracy-powers-padma-jamuna-bridges-six-months-1645436",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/middle-east/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military",
+    "title": "Israel launches wave of strikes on eastern Lebanon after killing Hezbollah military commander",
+    "link": "https://www.tbsnews.net/worldbiz/middle-east/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+    "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+    "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/political-parties-criticise-india-for-facilitating-hasinas-attempt-to-enter-bangladesh-bnp/article71866237.ece",
+    "title": "Political parties criticise India for facilitating Hasina's attempt to enter Bangladesh: BNP",
+    "link": "https://www.thehindu.com/news/international/political-parties-criticise-india-for-facilitating-hasinas-attempt-to-enter-bangladesh-bnp/article71866237.ece",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/cuban-president-rejects-us-justification-for-strike-says-military-ready-to-respond/article71865035.ece",
+    "title": "Cuban President rejects U.S. justification for strike, says military ready to respond",
+    "link": "https://www.thehindu.com/news/international/cuban-president-rejects-us-justification-for-strike-says-military-ready-to-respond/article71865035.ece",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/japan-education-minister-quits-over-fundraising-scandal-setback-for-takaichi/203811",
+    "title": "Japan education minister quits over fundraising scandal, setback for Takaichi",
+    "link": "https://unb.com.bd/category/World/japan-education-minister-quits-over-fundraising-scandal-setback-for-takaichi/203811",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+    "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.scmp.com/news/china/diplomacy/article/3379618/china-says-it-supports-cuba-defending-its-national-sovereignty-and-dignity",
+    "title": "China says it supports Cuba in ‘defending its national sovereignty and dignity’",
+    "link": "https://www.scmp.com/news/china/diplomacy/article/3379618/china-says-it-supports-cuba-defending-its-national-sovereignty-and-dignity",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.scmp.com/news/china/diplomacy/article/3379581/us-chip-bill-poised-test-china-ties-or-without-trumps-signature-analysts",
+    "title": "US chip bill poised to test China ties, with or without Trump’s signature: analysts",
+    "link": "https://www.scmp.com/news/china/diplomacy/article/3379581/us-chip-bill-poised-test-china-ties-or-without-trumps-signature-analysts",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/us-news/faa-restricts-us-flights-over-cuba-cites-safety-risks-linked-to-military-activity-101798450320913.html",
+    "title": "FAA restricts US flights over Cuba, cites safety risks linked to military activity",
+    "link": "https://www.hindustantimes.com/world-news/us-news/faa-restricts-us-flights-over-cuba-cites-safety-risks-linked-to-military-activity-101798450320913.html",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://asiatimes.com/2026/12/japans-new-defense-strategy-full-of-muscle-and-contradiction/",
+    "title": "Japan’s new defense strategy full of muscle and contradiction",
+    "link": "https://asiatimes.com/2026/12/japans-new-defense-strategy-full-of-muscle-and-contradiction/",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/ukrainian-drone-strikes-injure-nine-in-southern-russia-officials-say/article71864048.ece",
+    "title": "Ukrainian drone strikes injure nine in southern Russia, officials say",
+    "link": "https://www.thehindu.com/news/international/ukrainian-drone-strikes-injure-nine-in-southern-russia-officials-say/article71864048.ece",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
+    "title": "UN Security Council to hold emergency meeting on Cuba on December 29",
+    "link": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627",
+    "title": "Slovak PM Fico, Putin Discuss Ukraine and Energy Supplies in Moscow",
+    "link": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.themoscowtimes.com/2026/12/28/finland-confirms-downed-object-was-russian-cruise-missile-briefs-ukraine-a812625",
+    "title": "Finland Confirms Downed Object Was Russian Cruise Missile, Briefs Ukraine",
+    "link": "https://www.themoscowtimes.com/2026/12/28/finland-confirms-downed-object-was-russian-cruise-missile-briefs-ukraine-a812625",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/916964",
+    "title": "Pakistan proposes tank supply to Bangladesh Army",
+    "link": "https://www.daily-sun.com/diplomacy/916964",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/916703",
+    "title": "Hasina’s return announcements put Dhaka-Delhi ties at  crossroads",
+    "link": "https://www.daily-sun.com/diplomacy/916703",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://passblue.com/2026/12/28/us-attack-on-cuba-violates-international-law-says-outgoing-un-chief/",
+    "title": "US Attack on Cuba Violates International Law, Says Outgoing UN Chief",
+    "link": "https://passblue.com/2026/12/28/us-attack-on-cuba-violates-international-law-says-outgoing-un-chief/",
+    "description": "United Nations Secretary-General António Guterres on Monday condemned the United States’ bombing of Cuba, calling the military strikes a violation of international law. He called on all parties to “exercise maximum restraint,” although Cuba has not taken any retaliatory steps so far. Guterres, whose term as secretary-general ends on Dec. 31, warned that the last ... <a class=\"read-more\" href=\"https://passblue.com/2026/12/28/us-attack-on-cuba-violates-international-law-says-outgoing-un-chief/\" title=\"US Attack on Cuba Violates International Law, Says Outgoing UN Chief\">Read more</a>",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/org/daily_feed.xml"
+  },
+  {
+    "id": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+    "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+    "description": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.&nbsp;",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/org/daily_feed.xml"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+    "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+    "description": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bangladesh/feed.xml",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1451/live/4c9f2620-031d-11f2-b8b3-d573479f85cd.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://economictimes.indiatimes.com/news/international/world-news/why-dhaka-blocked-sheikh-hasinas-return-what-lies-ahead-for-bangladesh/videoshow/137113591.cms",
+    "title": "Why Dhaka blocked Sheikh Hasinas return: What lies ahead for Bangladesh?",
+    "link": "https://economictimes.indiatimes.com/news/international/world-news/why-dhaka-blocked-sheikh-hasinas-return-what-lies-ahead-for-bangladesh/videoshow/137113591.cms",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bangladesh/feed.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/nbr/dmtcl-reports-tk64654cr-revenue-against-tk16878cr-expenditure-fy26-1644786",
+    "title": "DMTCL reports Tk646.54cr revenue against Tk168.78cr expenditure in FY26",
+    "link": "https://www.tbsnews.net/nbr/dmtcl-reports-tk64654cr-revenue-against-tk16878cr-expenditure-fy26-1644786",
+    "description": "Passenger fare receipts remain classified as deferred revenue pending the formal transfer of MRT Line-6 assets to the company.",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/07/15/metro-rail.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/cabinet-approves-exclusion-rape-firearms-explosives-drug-cases-speedy-trial-law-1644716",
+    "title": "Cabinet approves exclusion of rape, firearms, explosives, drug cases from speedy trial law",
+    "link": "https://www.tbsnews.net/bangladesh/cabinet-approves-exclusion-rape-firearms-explosives-drug-cases-speedy-trial-law-1644716",
+    "description": "Under another provision of the proposed amendment, the government will be able to transfer cases involving offences specified in the law to speedy trial tribunals through a notification in the official gazette.",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/27/4618bbe7-f170-4b3d-83c3-e15206f22446.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "5757021f-8638-4828-adbe-b39a4d4f2bfd",
+    "title": "Rooppur plant gets trial operation licence, eyes 600MW grid supply",
+    "link": "https://en.prothomalo.com/bangladesh/ia6mddcuo9",
+    "description": "<p>The Rooppur Nuclear Power Plant has received a licence to begin trial operation of its first unit today, paving the way for supplying around 600 megawatts (MW) of electricity to the national grid.</p><p>The Bangladesh Atomic Energy Regulatory Authority (BAERA) issued the licence to the Nuclear Power Plant Company Bangladesh Limited (NPCBL) today, Sunday, allowing the unit to advance from Stage-C to Stage-D of its commissioning process.</p><p>NPCBL Managing Director Zahedul Hasan confirmed the development.</p><p>BAERA Chairman Mahmudul Hasan formally handed over the licence at a ceremony held at the NPCBL auditorium in Biggan Bhaban, Agargaon, Dhaka, around 11:00 am.</p><p>Science and Technology Minister Faqir Mahbub Anam, Ministry Secretary Anwar Hossain, Bangladesh Atomic Energy Commission Chairman Moinul Hossain, Rooppur project director Kabir Hossain and senior officials were present.</p><p>Zahedul Hasan said the licence permits the first unit to generate electricity at up to 50 per cent of its installed capacity of 1,200MW, enabling it to supply around 600MW to the national grid.</p><p>He said power generation would be increased gradually, subject to technical and regulatory requirements.</p><p>As part of grid-integrated operations, the authorities planned to run the reactor continuously for seven days from December 23. Generation is expected to reach 50 per cent of capacity after 2 January, although temporary shutdowns may be required at different stages for technical adjustments.</p><p>A five-member BAERA delegation, led by its chairman, inspected the plant on 26 December, three days ahead of the previously scheduled licensing date of 30 December.</p><p>During the inspection, the team visited the main and electrical control rooms, observed power generation and grid-supply activities, and examined safety parameters and operational standards.</p><p>Following a meeting with NPCBL officials, the delegation found the trial operations satisfactory and reported no deviations from the prescribed safety standards, project sources said. The authority subsequently decided to issue the licence ahead of schedule.</p><p>Trial operation is a vital regulatory and technical phase before commercial electricity generation. During this period, the plant’s systems, equipment, operational stability, reliability, safety measures, emergency preparedness and coordination with the national grid will be thoroughly assessed.</p><p>The reactor’s power generation capacity will be raised in phases to 40, 50, 75, 90 and eventually 100 per cent. Turbine-generator performance, power ascension and safety systems will also be tested.</p><p>According to NPCBL sources, the first unit is scheduled to undergo around 10 months of trial operation under an agreement with the Russian contractor.</p><p>Commercial operation will begin only after all required tests and safety assessments are completed satisfactorily and the necessary approval is obtained from BAERA.</p><p>The first unit achieved its first nuclear chain reaction, known as criticality, on 11 October. It began supplying trial electricity to the national grid on 17 November, generating up to 375MW.</p><p>The second and third rounds of trial electricity supply were conducted on 23 November and 23 December, respectively. During the latest round, the plant supplied around 362MW to the national grid.</p><p>The Rooppur Nuclear Power Plant has two units, each with an installed generation capacity of 1,200MW. Once fully operational, the two units are expected to contribute a combined 2,400MW of electricity to the national grid.</p>",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://media.prothomalo.com/prothomalo-english/2026-12-27/renbcxhk/Rooppur-Nuclear-Power-Plant.avif?w=280",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/hasina-can-return-only-through-extradition-process-dhaka-tells-delhi-1644091",
+    "title": "Hasina can return only through extradition process, Dhaka writes to Delhi",
+    "link": "https://www.tbsnews.net/bangladesh/hasina-can-return-only-through-extradition-process-dhaka-tells-delhi-1644091",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2022/05/14/pm_hasina.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/singapore-kuwait-hiring-costs-surge-tk2-lakh-tk16-lakh-under-syndicate-grip-1643796",
+    "title": "Singapore, Kuwait hiring costs surge from Tk2 lakh to Tk16 lakh under syndicate grip",
+    "link": "https://www.tbsnews.net/bangladesh/singapore-kuwait-hiring-costs-surge-tk2-lakh-tk16-lakh-under-syndicate-grip-1643796",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/27/p1.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://www.tbsnews.net/foreign-policy/malaysia-eyes-deeper-collaboration-bangladesh-1644856",
+    "title": "Malaysia eyes deeper collaboration with Bangladesh",
+    "link": "https://www.tbsnews.net/foreign-policy/malaysia-eyes-deeper-collaboration-bangladesh-1644856",
+    "description": "The diplomat also acknowledged the longstanding support of the Malaysian High Commission and the contributions of the Chamber's past leadership.",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/28/bd-malaysia.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/ctg-port-congestion-threatens-vessel-surcharges-yard-occupancy-reaches-80-1644431",
+    "title": "Ctg Port yard occupancy reaches 80%, congestion threatens vessel surcharges",
+    "link": "https://www.tbsnews.net/bangladesh/ctg-port-congestion-threatens-vessel-surcharges-yard-occupancy-reaches-80-1644431",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/03/12/ctg_port_photo2.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/metro-news/cabinet-drops-rape-arms-drug-cases-from-speedy-trial-law-1798390536",
+    "title": "Cabinet drops rape, arms, drug cases from speedy trial law",
+    "link": "https://today.thefinancialexpress.com.bd/metro-news/cabinet-drops-rape-arms-drug-cases-from-speedy-trial-law-1798390536",
+    "description": "The Cabinet on Sunday approved a draft amendment to the...",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/last-page/adb-plans-46b-bangladesh-railway-network-overhaul-1798391801",
+    "title": "ADB plans $4.6b Bangladesh railway network overhaul",
+    "link": "https://today.thefinancialexpress.com.bd/last-page/adb-plans-46b-bangladesh-railway-network-overhaul-1798391801",
+    "description": "The Asian Development Bank (ADB) is likely to provide nearly...",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/world/trumps-warnings-raise-questions-over-prospects-for-us-iran-war-in-2027-1798389613",
+    "title": "Trump's warnings raise questions over prospects for US-Iran war in 2027",
+    "link": "https://today.thefinancialexpress.com.bd/world/trumps-warnings-raise-questions-over-prospects-for-us-iran-war-in-2027-1798389613",
+    "description": "WASHINGTON, Dec 27 (Reuters): US President Donald Trump has renewed...",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/world/israeli-forces-kill-11-in-gaza-including-top-hamas-commander-1798389626",
+    "title": "Israeli forces kill 11 in Gaza, including top Hamas commander",
+    "link": "https://today.thefinancialexpress.com.bd/world/israeli-forces-kill-11-in-gaza-including-top-hamas-commander-1798389626",
+    "description": "GAZA CITY, Dec 27 (AFP): Israeli forces eliminated a senior...",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/trade-market/1643b-in-remittances-received-so-far-in-fy27-1798387981",
+    "title": "$16.43b in remittances received so far in FY27",
+    "link": "https://today.thefinancialexpress.com.bd/trade-market/1643b-in-remittances-received-so-far-in-fy27-1798387981",
+    "description": "Bangladesh has received US$16.43 billion in workers' remittances so far...",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "69b510800048c4fcd4543ade465fd9120d42c90d",
+    "title": "Ebola in Congo tops 14,000 confirmed cases",
+    "link": "https://apnews.com/article/congo-ebola-outbreak-340a0d0c71874f7caeff21def06ea418",
+    "description": "Ebola in Congo tops 14,000 confirmed cases",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "caa24ec134e372aff9c40af70b44080e72c3027c",
+    "title": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+    "link": "https://apnews.com/article/britain-vodafone-cyberattack-cc2facd4cbe91853f9dfa14572ae3614",
+    "description": "<img alt=\"\" src=\"https://dims.apnews.com/dims4/default/0d7465b/2147483647/strip/true/crop/7487x4991+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F07%2Fe3%2Ff8cc7c61c9b2db079fd30a359f91%2F536dc7333d5c40dc93c3778d16af208a\" /><br />UK telecommunications company Vodafone says digital business hit by a cyberattack",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dims.apnews.com/dims4/default/0d7465b/2147483647/strip/true/crop/7487x4991+0+0/resize/240x160!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F07%2Fe3%2Ff8cc7c61c9b2db079fd30a359f91%2F536dc7333d5c40dc93c3778d16af208a",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/hasina-appears-public-first-time-two-years-1645046",
+    "title": "Hasina to stay in India, heads back from Petrapole: NDTV",
+    "link": "https://www.tbsnews.net/bangladesh/hasina-appears-public-first-time-two-years-1645046",
+    "description": "Earlier, ousted prime minister Sheikh Hasina, sentenced to death for crimes against humanity during the 2024 July Uprising, addressed the media at Petrapole in India's West Bengal in her first public appearance in 28 months since her ouster in August 2024.",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/28/screenshot_2026-12-28_at_12-07-50_ousted_bangladesh_pm_hasina_reaches_indian_side_of_border_for_risky_return_amid_unrest_reuters.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/national/poor-households-cut-protein-intake-to-prioritise-rice",
+    "title": "Poor households cut protein intake to prioritise rice",
+    "link": "https://thefinancialexpress.com.bd/national/poor-households-cut-protein-intake-to-prioritise-rice",
+    "description": "Poor households cut protein intake to prioritise rice",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/world/south-asia/india-slaps-140-tonne-countervailing-duty-bangladeshi-jute-products-5yrs-1645671",
+    "title": "India slaps up to $140-per-tonne countervailing duty on Bangladeshi jute products for 5yrs",
+    "link": "https://www.tbsnews.net/world/south-asia/india-slaps-140-tonne-countervailing-duty-bangladeshi-jute-products-5yrs-1645671",
+    "description": "The countervailing duty (CVD) has also been imposed on Nepal for the same reason.",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/11/14/jute_products_pavilion.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/violence-spreads-parts-bangladesh-amid-hasinas-unsuccessful-return-bid-11-killed-1645586",
+    "title": "Violence spreads in parts of Bangladesh amid Hasina's unsuccessful return bid; 12 killed",
+    "link": "https://www.tbsnews.net/bangladesh/violence-spreads-parts-bangladesh-amid-hasinas-unsuccessful-return-bid-11-killed-1645586",
+    "description": "The clashes left five people dead in Narail, two each in Chattogram and Rajbari, and one each in Kishoreganj, Cox’s Bazar and Gazipur.",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/28/clash_awami_league.jpeg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/govt-introduce-vertical-pay-scale-armed-forces-1645231",
+    "title": "Govt to introduce vertical pay scale for armed forces",
+    "link": "https://www.tbsnews.net/bangladesh/govt-introduce-vertical-pay-scale-armed-forces-1645231",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/04/ispr.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/nbr/nbr-mulls-one-month-extension-tax-return-submission-deadline-amid-server-glitches-1644966",
+    "title": "NBR mulls one-month extension of tax return submission deadline amid server glitches",
+    "link": "https://www.tbsnews.net/nbr/nbr-mulls-one-month-extension-tax-return-submission-deadline-amid-server-glitches-1644966",
+    "description": "",
+    "published": "Tue, 29 Dec 2026 13:41:35 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/16/unf8rq1f.jpg",
+    "thumbnail_type": "image/jpeg"
   }
 ]
