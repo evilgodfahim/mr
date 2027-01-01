@@ -178358,5 +178358,823 @@
     "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
     "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/30/cuba_us_strike_aftermath.jpg",
     "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.thedailystar.net/business/news/nbr-extends-tax-return-deadline-jan-31-4374466",
+    "title": "NBR extends tax return deadline to Jan 31",
+    "link": "https://www.thedailystar.net/business/news/nbr-extends-tax-return-deadline-jan-31-4374466",
+    "description": "<b>Importance:</b> 54.2 | <b>Covered by:</b> 5 feeds | <b>Reputation:</b> 8.4<br /><br /><b>Matched titles:</b><br />- <a href=\"https://www.daily-sun.com/business/917573/nbr-extends-income-tax-return-deadline-to-31-jan\">NBR extends income tax return deadline to 31 Jan</a><br />- <a href=\"https://thefinancialexpress.com.bd/bangladesh/nbr-extends-income-tax-return-deadline-by-one-month\">NBR extends income tax return deadline by one month</a><br />- <a href=\"https://www.tbsnews.net/nbr/nbr-extends-income-tax-return-submission-deadline-31-january-1648006\">NBR extends income tax return submission deadline to 31 January</a><br />- <a href=\"https://unb.com.bd/category/Business/nbr-extends-income-tax-return-submission-deadline-to-jan-31/204035\">NBR extends income tax return submission deadline to Jan 31</a>",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/corporates/us-bangla-airlines-launches-direct-flights-dhaka-penang-1647821",
+    "title": "US-Bangla Airlines launches direct flights from Dhaka to Penang",
+    "link": "https://www.tbsnews.net/economy/corporates/us-bangla-airlines-launches-direct-flights-dhaka-penang-1647821",
+    "description": "<b>Importance:</b> 25.8 | <b>Covered by:</b> 2 feeds | <b>Reputation:</b> 11.5<br /><br /><b>Matched titles:</b><br />- <a href=\"https://today.thefinancialexpress.com.bd/trade-market/us-bangla-launches-first-ever-dhaka-penang-direct-flights-1798735544\">[TRADE & MARKET] US-Bangla launches first-ever Dhaka-Penang direct flights</a>",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.thedailystar.net/business/news/bangladeshs-economic-and-business-landscape-10-developments-watch-2027-4374576",
+    "title": "Bangladesh's economic and business landscape: 10 developments to watch in 2027",
+    "link": "https://www.thedailystar.net/business/news/bangladeshs-economic-and-business-landscape-10-developments-watch-2027-4374576",
+    "description": "<b>Importance:</b> 25.5 | <b>Covered by:</b> 2 feeds | <b>Reputation:</b> 11.0<br /><br /><b>Matched titles:</b><br />- <a href=\"https://en.prothomalo.com/business/local/0zr4gfdoou\">2026 in Review: The defining moments of Bangladesh economy</a>",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/economy/bangladesh-bank-cuts-policy-rate-drops-credit-growth-targets",
+    "title": "BB cuts policy rate, drops loan targets",
+    "link": "https://thefinancialexpress.com.bd/economy/bangladesh-bank-cuts-policy-rate-drops-credit-growth-targets",
+    "description": "<b>Importance:</b> 25.2 | <b>Covered by:</b> 2 feeds | <b>Reputation:</b> 10.5",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.thedailystar.net/business/economy/news/bb-sees-fragile-recovery-warns-inflation-risks-4374836",
+    "title": "BB sees fragile recovery, warns of inflation risks",
+    "link": "https://www.thedailystar.net/business/economy/news/bb-sees-fragile-recovery-warns-inflation-risks-4374836",
+    "description": "<b>Importance:</b> 17.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 14.0",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.thedailystar.net/business/news/bb-eases-monetary-policy-further-support-fragile-recovery-4374381",
+    "title": "BB eases monetary policy further to support fragile recovery",
+    "link": "https://www.thedailystar.net/business/news/bb-eases-monetary-policy-further-support-fragile-recovery-4374381",
+    "description": "<b>Importance:</b> 17.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 14.0",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/long-road-1t-economy-1648641",
+    "title": "The long road to $1t economy",
+    "link": "https://www.tbsnews.net/economy/long-road-1t-economy-1648641",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/bangladesh-repays-150-every-100-foreign-loan-disbursements-july-november-1648181",
+    "title": "Bangladesh repays $150 for every $100 in foreign loan disbursements in Jul-Nov",
+    "link": "https://www.tbsnews.net/economy/bangladesh-repays-150-every-100-foreign-loan-disbursements-july-november-1648181",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/corporates/govt-plans-recruit-5835-doctors-within-two-months-health-minister-1648056",
+    "title": "Govt plans to recruit 5,835 doctors within two months: Health minister",
+    "link": "https://www.tbsnews.net/economy/corporates/govt-plans-recruit-5835-doctors-within-two-months-health-minister-1648056",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/banking/bb-sells-445m-three-days-remittance-dollar-rate-stays-above-tk126-1647731",
+    "title": "BB sells $445m in three days, but remittance dollar rate stays above Tk126",
+    "link": "https://www.tbsnews.net/economy/banking/bb-sells-445m-three-days-remittance-dollar-rate-stays-above-tk126-1647731",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/weaker-across-all-fronts-economy-ends-2026-key-challenges-unresolved-1647691",
+    "title": "'Weaker across all fronts': Economy ends 2026 with key challenges unresolved",
+    "link": "https://www.tbsnews.net/economy/weaker-across-all-fronts-economy-ends-2026-key-challenges-unresolved-1647691",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/banking/cenbank-statement-creates-confusion-over-foreign-currency-deposits-1648551",
+    "title": "Cenbank statement creates confusion over foreign currency deposits",
+    "link": "https://www.tbsnews.net/economy/banking/cenbank-statement-creates-confusion-over-foreign-currency-deposits-1648551",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/stocks/foreign-investors-retreat-continues-share-dse-turnover-falls-3-1648521",
+    "title": "Foreign investors' retreat continues, share in DSE turnover falls to 3%",
+    "link": "https://www.tbsnews.net/economy/stocks/foreign-investors-retreat-continues-share-dse-turnover-falls-3-1648521",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/stocks/dse-may-climb-6500-points-2027-market-recovery-gathers-pace-1648516",
+    "title": "DSE may climb to 6,500 points in 2027 as market recovery gathers pace",
+    "link": "https://www.tbsnews.net/economy/stocks/dse-may-climb-6500-points-2027-market-recovery-gathers-pace-1648516",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/economy/policy-rate-cut-fails-boost-private-credit-growth-lending-rate-remains-1171-1648046",
+    "title": "Policy rate cut fails to boost private credit growth, lending rate remains at 11.71%",
+    "link": "https://www.tbsnews.net/economy/policy-rate-cut-fails-boost-private-credit-growth-lending-rate-remains-1171-1648046",
+    "description": "<b>Importance:</b> 16.0 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 12.0",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/economy/bangladeshs-foreign-aid-commitments-rise-to-295b-in-5-months-disbursement-falls-31pc",
+    "title": "Bangladesh’s foreign aid commitments rise to $2.95b in 5 months; disbursement falls 31pc",
+    "link": "https://thefinancialexpress.com.bd/economy/bangladeshs-foreign-aid-commitments-rise-to-295b-in-5-months-disbursement-falls-31pc",
+    "description": "<b>Importance:</b> 15.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 11.0",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/economy/bangladesh-bank-decides-to-liquidate-padma-bank",
+    "title": "Bangladesh Bank decides to liquidate Padma Bank",
+    "link": "https://thefinancialexpress.com.bd/economy/bangladesh-bank-decides-to-liquidate-padma-bank",
+    "description": "<b>Importance:</b> 15.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 11.0",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/economy/bangladesh-earns-1681b-in-remittances-in-july-december-registers-36pc-growth",
+    "title": "Bangladesh earns $16.81b in remittances in July-December, registers 3.6pc growth",
+    "link": "https://thefinancialexpress.com.bd/economy/bangladesh-earns-1681b-in-remittances-in-july-december-registers-36pc-growth",
+    "description": "<b>Importance:</b> 15.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 11.0",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/economy/unrest-at-home-and-beyond-casts-shadow-on-economic-outlook",
+    "title": "Unrest at home and beyond casts shadow on economic outlook",
+    "link": "https://thefinancialexpress.com.bd/economy/unrest-at-home-and-beyond-casts-shadow-on-economic-outlook",
+    "description": "<b>Importance:</b> 15.5 | <b>Covered by:</b> 1 feeds | <b>Reputation:</b> 11.0",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdl/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/world/south-asia/dozens-feared-buried-under-avalanche-indian-kashmir-official-1648011",
+    "title": "Around 60 feared dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+    "link": "https://www.tbsnews.net/world/south-asia/dozens-feared-buried-under-avalanche-indian-kashmir-official-1648011",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/trump-raises-tariffs-on-canadian-cars-and-parts-to-35/204084",
+    "title": "Trump raises tariffs on Canadian cars and parts to 35%",
+    "link": "https://unb.com.bd/category/World/trump-raises-tariffs-on-canadian-cars-and-parts-to-35/204084",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/russia-ukraine-begin-new-year-ceasefire-prepare-for-further-prisoner-swap/204021",
+    "title": "Russia, Ukraine begin New Year ceasefire, prepare for further prisoner swap",
+    "link": "https://unb.com.bd/category/World/russia-ukraine-begin-new-year-ceasefire-prepare-for-further-prisoner-swap/204021",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/world/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes-1648356",
+    "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+    "link": "https://www.tbsnews.net/world/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes-1648356",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/cuba-open-to-dialogue-with-us-amid-heightened-military-presence-after-strikes/204080",
+    "title": "Cuba open to dialogue with US amid heightened military presence after strikes",
+    "link": "https://unb.com.bd/category/World/cuba-open-to-dialogue-with-us-amid-heightened-military-presence-after-strikes/204080",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+    "title": "Trump announces 15 percent tariff on copper imports to US",
+    "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/world/south-asia/muizzu-accuses-neighbouring-country-trying-control-maldives-hints-india-1648426",
+    "title": "Muizzu accuses neighbouring country of trying to control Maldives, hints at India",
+    "link": "https://www.tbsnews.net/world/south-asia/muizzu-accuses-neighbouring-country-trying-control-maldives-hints-india-1648426",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/un-peacekeeping-mandate-in-lebanon-ends-after-nearly-50-years/204073",
+    "title": "UN peacekeeping mandate in Lebanon ends after nearly 50 years",
+    "link": "https://unb.com.bd/category/World/un-peacekeeping-mandate-in-lebanon-ends-after-nearly-50-years/204073",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+    "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+    "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/18-pakistani-soldiers-killed-in-militant-attack-in-balochistan/204074",
+    "title": "18 Pakistani soldiers killed in militant attack in Balochistan",
+    "link": "https://unb.com.bd/category/World/18-pakistani-soldiers-killed-in-militant-attack-in-balochistan/204074",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/seven-oil-tankers-catch-fire-after-hitting-mines-in-strait-of-hormuz-iran/204072",
+    "title": "Seven oil tankers catch fire after hitting mines in Strait of Hormuz: Iran",
+    "link": "https://unb.com.bd/category/World/seven-oil-tankers-catch-fire-after-hitting-mines-in-strait-of-hormuz-iran/204072",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/world/turkey-expects-us-start-lifting-sanctions-restrictions-russian-made-s-400s-removed-1648421",
+    "title": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed",
+    "link": "https://www.tbsnews.net/world/turkey-expects-us-start-lifting-sanctions-restrictions-russian-made-s-400s-removed-1648421",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party/article71878018.ece",
+    "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+    "link": "https://www.thehindu.com/news/international/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party/article71878018.ece",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece",
+    "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+    "link": "https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/foreign-policy/pm-tarique-sends-jamdani-kurta-narendra-modi-new-year-gift-amid-bilateral-tensions",
+    "title": "PM Tarique sends Jamdani kurta to Narendra Modi as New Year gift amid bilateral tensions: Report",
+    "link": "https://www.tbsnews.net/foreign-policy/pm-tarique-sends-jamdani-kurta-narendra-modi-new-year-gift-amid-bilateral-tensions",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/politics/jamaat-will-not-compromise-july-charter-referendum-verdict-porwar-1648381",
+    "title": "Jamaat will not compromise on July Charter, referendum verdict: Porwar",
+    "link": "https://www.tbsnews.net/bangladesh/politics/jamaat-will-not-compromise-july-charter-referendum-verdict-porwar-1648381",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/89-padma-bank-depositors-get-full-deposits-back-january-bb-1648076",
+    "title": "89% of Padma Bank depositors to get full deposits back by January: BB",
+    "link": "https://www.tbsnews.net/bangladesh/89-padma-bank-depositors-get-full-deposits-back-january-bb-1648076",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/info-ministry-takes-initiatives-protect-media-freedom-modernise-state-media-1647866",
+    "title": "Info Ministry takes initiatives to protect media freedom, modernise state media",
+    "link": "https://www.tbsnews.net/bangladesh/info-ministry-takes-initiatives-protect-media-freedom-modernise-state-media-1647866",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://unb.com.bd/category/World/xi-putin-exchange-new-year-greetings-vow-to-strengthen-bilateral-ties/204070",
+    "title": "Xi, Putin exchange New Year greetings, vow to strengthen bilateral ties",
+    "link": "https://unb.com.bd/category/World/xi-putin-exchange-new-year-greetings-vow-to-strengthen-bilateral-ties/204070",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+    "title": "Cuba deploys military vehicle in Havana after US strike",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+    "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
+    "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+    "title": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
+    "link": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
+    "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/worldbiz/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-1647841",
+    "title": "China reliant on foreign chipmaking gear as US curbs loom, records show",
+    "link": "https://www.tbsnews.net/worldbiz/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-1647841",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/no-american-strikes-in-iran-tonight-us-military-after-blasts-reported-in-bandar-abbas-qeshm-101798768773237.html",
+    "title": "‘No American strikes in Iran tonight’: US military after blasts reported in Bandar Abbas, Qeshm",
+    "link": "https://www.hindustantimes.com/world-news/no-american-strikes-in-iran-tonight-us-military-after-blasts-reported-in-bandar-abbas-qeshm-101798768773237.html",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/us-news/china-used-cuba-to-gather-intelligence-on-us-new-pentagon-report-says-after-trumps-strike-101798702632320.html",
+    "title": "China used Cuba to gather intelligence on US, new Pentagon report says after Trump's strike",
+    "link": "https://www.hindustantimes.com/world-news/us-news/china-used-cuba-to-gather-intelligence-on-us-new-pentagon-report-says-after-trumps-strike-101798702632320.html",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/us-news/us-embassy-in-havana-issues-security-alert-urges-americans-in-cuba-to-limit-public-visibility-and-consider-departure-101798691969378.html",
+    "title": "US Embassy in Havana issues security alert, urges Americans in Cuba to limit public visibility and consider departure",
+    "link": "https://www.hindustantimes.com/world-news/us-news/us-embassy-in-havana-issues-security-alert-urges-americans-in-cuba-to-limit-public-visibility-and-consider-departure-101798691969378.html",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/us-news/cia-finds-cuba-s-drones-could-not-reach-continental-us-despite-trump-s-direct-threat-claim-report-101798689649621.html",
+    "title": "CIA finds Cuba’s drones could not reach continental US, despite Trump’s ‘direct threat’ claim: Report",
+    "link": "https://www.hindustantimes.com/world-news/us-news/cia-finds-cuba-s-drones-could-not-reach-continental-us-despite-trump-s-direct-threat-claim-report-101798689649621.html",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.hindustantimes.com/world-news/household-contact-of-mers-patient-in-china-xinjiang-tests-positive-says-who-101798726479406.html",
+    "title": "Household contact of MERS patient in China’s Xinjiang tests positive, says WHO",
+    "link": "https://www.hindustantimes.com/world-news/household-contact-of-mers-patient-in-china-xinjiang-tests-positive-says-who-101798726479406.html",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+    "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+    "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/us-intelligence-has-not-found-cuba-developing-missiles-cited-by-trump-report/article71875622.ece",
+    "title": "U.S. intelligence has not found Cuba developing missiles cited by Trump: report",
+    "link": "https://www.thehindu.com/news/international/us-intelligence-has-not-found-cuba-developing-missiles-cited-by-trump-report/article71875622.ece",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+    "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+    "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+    "title": "Trump signs order banning money transfers to Somalia from or through US",
+    "link": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-says-475m-iranian-linked-cryptocurrency-seized-2026",
+    "title": "US Centcom says $475m in Iranian-linked cryptocurrency seized in 2026",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-says-475m-iranian-linked-cryptocurrency-seized-2026",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-accuses-houthis-deploying-mines-red-sea",
+    "title": "Saudi-led coalition accuses Houthis of deploying mines in Red Sea",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-accuses-houthis-deploying-mines-red-sea",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals",
+    "title": "Sudan: Ukraine helped genocidal paramilitaries capture el-Fasher, report reveals",
+    "link": "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/int/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/917393/bangladesh-condemns-houthi-cruise-missile-attack-in-riyadh",
+    "title": "Bangladesh condemns Houthi cruise missile attack in Riyadh",
+    "link": "https://www.daily-sun.com/diplomacy/917393/bangladesh-condemns-houthi-cruise-missile-attack-in-riyadh",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/917379/india-denies-allowing-anti-bangladesh-activities-from-its-territory",
+    "title": "India denies allowing anti-Bangladesh activities from its territory",
+    "link": "https://www.daily-sun.com/diplomacy/917379/india-denies-allowing-anti-bangladesh-activities-from-its-territory",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/917603/dhaka-attaches-high-importance-to-bimstec-chairmanship-fs",
+    "title": "Dhaka attaches high importance to BIMSTEC chairmanship: FS",
+    "link": "https://www.daily-sun.com/diplomacy/917603/dhaka-attaches-high-importance-to-bimstec-chairmanship-fs",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/917261/bangladesh-expresses-deep-concern-over-us-strikes-against-cuba",
+    "title": "Bangladesh expresses deep concern over US strikes against Cuba",
+    "link": "https://www.daily-sun.com/diplomacy/917261/bangladesh-expresses-deep-concern-over-us-strikes-against-cuba",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/917257/india-says-hasina-s-voluntary-homecoming-was-more-appropriate-than-extradition",
+    "title": "India says Hasina’s voluntary homecoming was more convenient than extradition",
+    "link": "https://www.daily-sun.com/diplomacy/917257/india-says-hasina-s-voluntary-homecoming-was-more-appropriate-than-extradition",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/diplomacy/917557/us-envoy-calls-on-pm-tarique-rahman",
+    "title": "US envoy calls on PM Tarique Rahman",
+    "link": "https://www.daily-sun.com/diplomacy/917557/us-envoy-calls-on-pm-tarique-rahman",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/fp/final.xml"
+  },
+  {
+    "id": "https://news.un.org/feed/view/en/story/2026/12/1169093",
+    "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169093",
+    "description": "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its&nbsp;budget committee reached consensus following many late nights and “gruelling negotiations”.",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/org/daily_feed.xml"
+  },
+  {
+    "id": "https://www.thehindu.com/news/international/bangladesh-police-halt-islamist-march-toward-indian-mission-in-dhaka/article71877610.ece",
+    "title": "Bangladesh anti-India protest: Dhaka Police halt Islamist march toward Indian mission",
+    "link": "https://www.thehindu.com/news/international/bangladesh-police-halt-islamist-march-toward-indian-mission-in-dhaka/article71877610.ece",
+    "description": "Supporters of Islami Andolan Bangladesh march to protest against India’s alleged ‘interference’ in Bangladesh’s internal affairs; protesters accuse India of sheltering Hasina",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bangladesh/feed.xml",
+    "thumbnail": "https://th-i.thgim.com/public/incoming/u1yqtz/article71877652.ece/alternates/LANDSCAPE_1200/2026-12-31T091559Z_168495524_RC2UIPAZELMY_RTRMADP_3_BANGLADESH-INDIA-PROTESTS.JPG",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.eurasiantimes.com/t-129-atak-helicopter-why-pakistan/",
+    "title": "T-129 ATAK Helicopter: Why Pakistan Failed To Acquire Turkish Choppers While Bangladesh Signs Pact For Six?",
+    "link": "https://www.eurasiantimes.com/t-129-atak-helicopter-why-pakistan/",
+    "description": "<p>After signing a deal to acquire J-10CE jets from China, which Pakistan also operates, Bangladesh has now inked a government-to-government pact with Turkey to acquire six T129 ATAK helicopters. According to Turkish state media and official communication, Bangladesh would become the third export customer of the ATAK helicopters after the Philippines and Nigeria. However, Bangladesh [&#8230;]</p>\n<p>The post <a href=\"https://www.eurasiantimes.com/t-129-atak-helicopter-why-pakistan/\">T-129 ATAK Helicopter: Why Pakistan Failed To Acquire Turkish Choppers While Bangladesh Signs Pact For Six?</a> appeared first on <a href=\"https://www.eurasiantimes.com\">EURASIAN TIMES</a>.</p>",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bangladesh/feed.xml",
+    "thumbnail": "https://www.eurasiantimes.com/wp-content/uploads/2026/12/T-129-e1798690679773.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://bdnews24.com/world/middle-east/xoabp21c46",
+    "title": "Houthis claim attacks on Saudi energy sites",
+    "link": "https://bdnews24.com/world/middle-east/xoabp21c46",
+    "description": "[West Asia] Houthis claim attacks on Saudi energy sites",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://media.assettype.com/bdnews24-english/2026-12-30/fpykn639/saudi-oil-facility-301226.jpg?w=300",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://bdnews24.com/world/9d6s3963gq",
+    "title": "France, UK make rare break with NATO-ally US",
+    "link": "https://bdnews24.com/world/9d6s3963gq",
+    "description": "[World] France, UK make rare break with NATO-ally US",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://media.assettype.com/bdnews24-english/2026-12-30/bi1zff7l/cuba-crisis-un-301226-01.jpg?w=300",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/trade/electronic-platform-soon-for-banks-to-trade-dollar",
+    "title": "Electronic platform soon for banks to trade dollar",
+    "link": "https://thefinancialexpress.com.bd/trade/electronic-platform-soon-for-banks-to-trade-dollar",
+    "description": "Electronic platform soon for banks to trade dollar",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/trade/government-publishes-revised-minimum-pay-structure-for-garment-workers",
+    "title": "Govt publishes revised minimum pay structure for garment workers",
+    "link": "https://thefinancialexpress.com.bd/trade/government-publishes-revised-minimum-pay-structure-for-garment-workers",
+    "description": "Govt publishes revised minimum pay structure for garment workers",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/917436/new-rmg-wage-structure-takes-effect-minimum-pay-set-at-tk17-000",
+    "title": "New RMG wage structure takes effect, minimum pay set at Tk17,000",
+    "link": "https://www.daily-sun.com/business/917436/new-rmg-wage-structure-takes-effect-minimum-pay-set-at-tk17-000",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.daily-sun.com/business/917426/lithium-ion-batteries-rice-cookers-to-require-mandatory-bsti-certification",
+    "title": "Lithium-ion batteries, rice cookers to require mandatory BSTI certification",
+    "link": "https://www.daily-sun.com/business/917426/lithium-ion-batteries-rice-cookers-to-require-mandatory-bsti-certification",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/corruption/acc-sends-128-legal-assistance-requests-27-countries-recover-laundered-funds",
+    "title": "ACC sends 128 legal assistance requests to 27 countries to recover laundered funds",
+    "link": "https://www.tbsnews.net/bangladesh/corruption/acc-sends-128-legal-assistance-requests-27-countries-recover-laundered-funds",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2025/11/10/acc-tbs_0.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/agriculture/ccgp-approves-import-70000-tonnes-urea-1647286",
+    "title": "CCGP approves import of 70,000 tonnes of urea",
+    "link": "https://www.tbsnews.net/agriculture/ccgp-approves-import-70000-tonnes-urea-1647286",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/09/15/urea.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/2-inmates-killed-kushtia-prison-unrest-1000-prisoners-named-case-jail-officials",
+    "title": "2 inmates killed in Kushtia prison unrest, 1,000 prisoners named in case; jail officials transferred",
+    "link": "https://www.tbsnews.net/bangladesh/2-inmates-killed-kushtia-prison-unrest-1000-prisoners-named-case-jail-officials",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/30/kushtia_jail.png",
+    "thumbnail_type": "image/png"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/situation-returns-normal-gopalganj-after-army-deployment-1647236",
+    "title": "Situation returns to normal in Gopalganj after army deployment",
+    "link": "https://www.tbsnews.net/bangladesh/situation-returns-normal-gopalganj-after-army-deployment-1647236",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/30/gopalganj_army.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/law-order/army-deployed-khulna-curb-terrorism-recover-illegal-arms-1647206",
+    "title": "Army deployed in Khulna to curb terrorism, recover illegal arms",
+    "link": "https://www.tbsnews.net/bangladesh/law-order/army-deployed-khulna-curb-terrorism-recover-illegal-arms-1647206",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/30/khula_sena_1.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.thedailystar.net/news/news/bangladeshi-man-shot-dead-bsf-along-lalmonirhat-border-4373466",
+    "title": "Bangladeshi man shot dead by BSF along Lalmonirhat border",
+    "link": "https://www.thedailystar.net/news/news/bangladeshi-man-shot-dead-bsf-along-lalmonirhat-border-4373466",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "a6d8804f304342c9acab718f7071eabece950033",
+    "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets",
+    "link": "https://apnews.com/article/turkey-us-russia-missile-systems-fighter-jets-b685fdc39d6bb59ed51bd9c34d0d2cd6",
+    "description": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "b6875f144840f2d2382129ead4d5f218ce0f3430",
+    "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
+    "link": "https://apnews.com/article/china-us-military-report-taiwan-pentagon-report-28b02624fff6da232ee2d16468519cfe",
+    "description": "<img alt=\"\" src=\"https://dims.apnews.com/dims4/default/1d9675e/2147483647/strip/true/crop/5808x3872+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fc9%2F6a%2F22325fdcee5672d7684e93909be6%2F3b3a5d50bf16497e9b4e63761b8596ec\" /><br />Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dims.apnews.com/dims4/default/1d9675e/2147483647/strip/true/crop/5808x3872+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fc9%2F6a%2F22325fdcee5672d7684e93909be6%2F3b3a5d50bf16497e9b4e63761b8596ec",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/bangladesh/917434/rooppur-s-first-unit-begins-trial-commercial-operation",
+    "title": "Rooppur’s first unit begins trial commercial operation",
+    "link": "https://www.daily-sun.com/bangladesh/917434/rooppur-s-first-unit-begins-trial-commercial-operation",
+    "description": "Russia’s state-owned nuclear energy corporation Rosatom’s engineering division, Atomstroyexport, has described the development as one of the project’s major...",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/30/medium/Rooppur-nuclear-power-plant-RNPP--BSS-6b35202ff2ad3.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.thedailystar.net/news/politics/news/nahid-warns-street-protests-over-plan-recruit-700-officers-through-special-bcs-4373671",
+    "title": "Nahid warns of street protests over plan to recruit 700 officers through special BCS",
+    "link": "https://www.thedailystar.net/news/politics/news/nahid-warns-street-protests-over-plan-recruit-700-officers-through-special-bcs-4373671",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.thedailystar.net/slow-reads/geopolitical-insights/news/the-knf-and-the-arakan-army-dilemma-why-bangladesh-must-rethink-its-south-eastern-border-security-4373821",
+    "title": "The KNF and the Arakan Army dilemma: Why Bangladesh must rethink its south-eastern border security",
+    "link": "https://www.thedailystar.net/slow-reads/geopolitical-insights/news/the-knf-and-the-arakan-army-dilemma-why-bangladesh-must-rethink-its-south-eastern-border-security-4373821",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/politics/jamaat-demands-accountability-over-bsf-killing-of-bangladeshi-youth",
+    "title": "Jamaat demands accountability over BSF killing of Bangladeshi youth",
+    "link": "https://thefinancialexpress.com.bd/politics/jamaat-demands-accountability-over-bsf-killing-of-bangladeshi-youth",
+    "description": "Jamaat demands accountability over BSF killing of Bangladeshi youth",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/trade/bangladesh-to-import-9-lng-cargoes-in-january",
+    "title": "Bangladesh to import 9 LNG cargoes in January",
+    "link": "https://thefinancialexpress.com.bd/trade/bangladesh-to-import-9-lng-cargoes-in-january",
+    "description": "Bangladesh to import 9 LNG cargoes in January",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://thefinancialexpress.com.bd/national/russia-steps-up-recruitment-of-bangladeshis-as-battlefield-losses-mount-guardian",
+    "title": "Russia steps up recruitment of Bangladeshis as battlefield losses mount: Guardian",
+    "link": "https://thefinancialexpress.com.bd/national/russia-steps-up-recruitment-of-bangladeshis-as-battlefield-losses-mount-guardian",
+    "description": "The Anti-Corruption Commission (ACC) has taken a coordinated initiative involving banks and customs authorities to expedite the recovery of laundered money and assets from abroad and prevent future money laundering. Dr Jahangir Alam Khan,...",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "4f80d74a523a3712df07705dee18b77ba112623d",
+    "title": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
+    "link": "https://apnews.com/article/un-secretarygeneral-caretaker-us-russia-powers-council-beb1a6df4eab2ab4e82f7cd784f725e7",
+    "description": "<img alt=\"\" src=\"https://dims.apnews.com/dims4/default/e36fde7/2147483647/strip/true/crop/4514x3009+0+0/resize/727x485!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F59%2F2c%2F3a55e06ef2e8bf0bc34c7444b800%2F2d08d21690cd4ea482016360c1ec1a89\" /><br />UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dims.apnews.com/dims4/default/e36fde7/2147483647/strip/true/crop/4514x3009+0+0/resize/727x485!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F59%2F2c%2F3a55e06ef2e8bf0bc34c7444b800%2F2d08d21690cd4ea482016360c1ec1a89",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.daily-sun.com/world/917534/ukrainian-drone-attack-kills-18-in-russia-s-border-kursk-region",
+    "title": "Ukrainian drone attack kills 18 in Russia's border Kursk region",
+    "link": "https://www.daily-sun.com/world/917534/ukrainian-drone-attack-kills-18-in-russia-s-border-kursk-region",
+    "description": "A Ukrainian drone attack on Russia's Kursk region on Wednesday killed at least 18 people and injured 40, with rescue",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/31/medium/ukraine-russia-kursk-strike-6b3583a7b0fba.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://daily-sun.com/bangladesh/917387/bangladeshi-man-shot-dead-by-bsf-at-burimari-border",
+    "title": "Bangladeshi man shot dead by BSF at Burimari border",
+    "link": "https://daily-sun.com/bangladesh/917387/bangladeshi-man-shot-dead-by-bsf-at-burimari-border",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.thedailystar.net/news/bangladesh/news/tk-423cr-public-money-bureaucrats-luxury-4374201",
+    "title": "Tk 423cr public money for bureaucrats’ luxury",
+    "link": "https://www.thedailystar.net/news/bangladesh/news/tk-423cr-public-money-bureaucrats-luxury-4374201",
+    "description": "A luxury club for senior bureaucrats, built with Tk 423.45 crore in taxpayers’ money under the previous government, is seeking another Tk 48 crore, even as the government resorts to bank borrowing to meet its financial needs.",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/first-page/lending-framework-prods-reforms-in-banking-fiscal-energy-fields-1798655119",
+    "title": "Lending framework prods reforms in banking, fiscal, energy fields",
+    "link": "https://today.thefinancialexpress.com.bd/first-page/lending-framework-prods-reforms-in-banking-fiscal-energy-fields-1798655119",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://today.thefinancialexpress.com.bd/uploads/1798655119.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/metro-news/nearly-39pc-of-elderly-people-left-out-of-financial-support-bbs-1798655833",
+    "title": "Nearly 39pc of elderly people left out of financial support: BBS",
+    "link": "https://today.thefinancialexpress.com.bd/metro-news/nearly-39pc-of-elderly-people-left-out-of-financial-support-bbs-1798655833",
+    "description": "Nearly four in 10 elderly people in Bangladesh receive no...",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/metro-news/workplace-accidents-kill-991-in-2026-report-1798655909",
+    "title": "Workplace accidents kill 991 in 2026: Report",
+    "link": "https://today.thefinancialexpress.com.bd/metro-news/workplace-accidents-kill-991-in-2026-report-1798655909",
+    "description": "Workplace accidents claimed at least 991 lives across Bangladesh in...",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/last-page/bangladesh-to-contest-us-proposal-for-up-to-18-per-cent-tariff-1798656110",
+    "title": "Bangladesh to contest US proposal for up to 18 per cent tariff",
+    "link": "https://today.thefinancialexpress.com.bd/last-page/bangladesh-to-contest-us-proposal-for-up-to-18-per-cent-tariff-1798656110",
+    "description": "",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://today.thefinancialexpress.com.bd/uploads/1798656110.jpg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/last-page/traceability-gaps-threaten-up-to-116b-in-annual-exports-1798656227",
+    "title": "Traceability gaps threaten up to $1.16b in annual exports",
+    "link": "https://today.thefinancialexpress.com.bd/last-page/traceability-gaps-threaten-up-to-116b-in-annual-exports-1798656227",
+    "description": "Bangladesh risks losing $0.35-$1.16 billion in annual export earnings unless...",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/last-page/bangladeshs-1st-govt-sukuk-successfully-redeemed-1798656274",
+    "title": "Bangladesh's 1st govt Sukuk successfully redeemed",
+    "link": "https://today.thefinancialexpress.com.bd/last-page/bangladeshs-1st-govt-sukuk-successfully-redeemed-1798656274",
+    "description": "Bangladesh has successfully completed the maturity and redemption of its...",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://today.thefinancialexpress.com.bd/last-page/cabinet-approves-ppp-projects-for-2-bridges-purchase-of-urea-1798656315",
+    "title": "Cabinet approves PPP projects for 2 bridges, purchase of urea",
+    "link": "https://today.thefinancialexpress.com.bd/last-page/cabinet-approves-ppp-projects-for-2-bridges-purchase-of-urea-1798656315",
+    "description": "The Cabinet Committee on Economic Affairs has approved in principal...",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/bangladesh-must-cut-logistics-costs-attract-investment-finance-minister-1648111",
+    "title": "Bangladesh must cut logistics costs to attract investment: Finance minister",
+    "link": "https://www.tbsnews.net/bangladesh/bangladesh-must-cut-logistics-costs-attract-investment-finance-minister-1648111",
+    "description": "The government aims to bring logistics costs down from around 14% to 7-8% of GDP, while the National Single Window will eventually integrate services from 37 government agencies.",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/31/received_1924109768617330.jpeg",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://www.tbsnews.net/bangladesh/bangladesh-bank-decides-shut-down-padma-bank-governor-1648076",
+    "title": "Bangladesh Bank decides to shut down Padma Bank: Governor",
+    "link": "https://www.tbsnews.net/bangladesh/bangladesh-bank-decides-shut-down-padma-bank-governor-1648076",
+    "description": "The decision means Padma Bank will be closed, he said.",
+    "published": "Fri, 01 Jan 2027 13:44:29 +0600",
+    "source": "https://evilgodfahim.github.io/bdcd/curated_feed.xml",
+    "thumbnail": "https://www.tbsnews.net/sites/default/files/styles/medium/public/images/2026/12/20/padma-bank-bb.jpg",
+    "thumbnail_type": "image/jpeg"
   }
 ]
